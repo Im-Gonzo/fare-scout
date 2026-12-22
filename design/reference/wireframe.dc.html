@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fare Scout · Warsaw to Guadalajara</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./farescout.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0;font-family:var(--font-sans)}
+a{color:var(--route)}a:hover{color:var(--ink)}
+</style>
+</helmet>
+<div class="fs-theme" data-theme="{{ theme }}">
+<main class="fs-wrap">
+
+  <header style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px">
+    <h1 style="margin: 0; font: 600 32px/38px var(--font-sans); letter-spacing: -0.01em">Warsaw → Guadalajara</h1>
+    <div style="display: flex; align-items: center; gap: 16px; flex-wrap: wrap">
+      <span class="fs-stale">Prices from 21 Dec, 19:25</span>
+      <button type="button" class="fs-iconbtn" onClick="{{ toggleTheme }}" aria-label="Switch colour theme">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg>
+        <span>{{ themeLabel }}</span>
+      </button>
+    </div>
+  </header>
+
+  <section class="fs-panel" aria-labelledby="criteria-h">
+    <h2 id="criteria-h" style="margin: 0; font: 600 17px/24px var(--font-sans)">Search</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 16px; align-items: start">
+      <div class="fs-field"><label for="f-from">From</label><input id="f-from" class="fs-input" value="WAW · Warsaw"></div>
+      <div class="fs-field"><label for="f-to">To</label><input id="f-to" class="fs-input" value="GDL · Guadalajara"></div>
+      <div class="fs-field"><label for="f-via">Connect via</label><input id="f-via" class="fs-input" value="" placeholder="MEX, ORD"></div>
+      <div class="fs-field"><label for="f-stop">Stop over</label><input id="f-stop" class="fs-input" value="" placeholder="City, nights"></div>
+      <div class="fs-field"><label for="f-date">Depart</label><input id="f-date" class="fs-input" type="date" value="2027-02-10"></div>
+      <div class="fs-field"><label for="f-flex">Flexibility</label><select id="f-flex" class="fs-input"><option>Exact date</option><option>± 1 day</option><option>± 3 days</option></select></div>
+      <div class="fs-field"><label for="f-ret">Return</label><select id="f-ret" class="fs-input"><option>One way</option><option>Round trip</option></select></div>
+      <div class="fs-field"><label for="f-pax">Travellers</label><select id="f-pax" class="fs-input"><option>1 adult</option><option>2 adults</option></select></div>
+      <div class="fs-field"><label for="f-bags">Bags per person</label><select id="f-bags" class="fs-input"><option>1 carry-on + 1 checked</option><option>Carry-on only</option></select></div>
+      <div class="fs-field"><label for="f-cabin">Cabin</label><select id="f-cabin" class="fs-input"><option>Economy</option><option>Premium economy</option><option>Business</option></select></div>
+    </div>
+    <sc-if value="{{ isIdle }}" hint-placeholder-val="{{ true }}">
+      <div style="display: flex; justify-content: flex-end">
+        <button type="button" class="fs-btn fs-btn--primary" onClick="{{ price }}">Price this search</button>
+      </div>
+    </sc-if>
+    <sc-if value="{{ isConfirm }}" hint-placeholder-val="{{ false }}">
+      <div class="fs-confirm">
+        <strong style="font: 600 15px/22px var(--font-sans)">3 searches · 5 → 8 of 250 this month</strong>
+        <div style="display: flex; gap: 8px">
+          <button type="button" class="fs-btn" onClick="{{ cancel }}">Cancel</button>
+          <button type="button" class="fs-btn fs-btn--primary" onClick="{{ run }}">Run 3 searches</button>
+        </div>
+      </div>
+    </sc-if>
+    <sc-if value="{{ isDone }}" hint-placeholder-val="{{ false }}">
+      <div class="fs-confirm"><span>Updated · 2 searches used</span><button type="button" class="fs-btn" onClick="{{ cancel }}">OK</button></div>
+    </sc-if>
+  </section>
+
+  <section class="fs-map" aria-labelledby="map-h">
+    <h2 id="map-h" style="margin: 0; font: 600 17px/24px var(--font-sans)">Routes</h2>
+    <svg viewBox="0 0 1600 600" role="img" aria-label="Map of the three routes from Warsaw to Guadalajara; the selected option is highlighted">
+      <path class="fs-map__land" d="M10 10h0M30 10h0M50 10h0M70 10h0M90 10h0M110 10h0M130 10h0M150 10h0M170 10h0M190 10h0M210 10h0M230 10h0M250 10h0M270 10h0M290 10h0M310 10h0M330 10h0M350 10h0M370 10h0M470 10h0M490 10h0M510 10h0M530 10h0M550 10h0M670 10h0M690 10h0M710 10h0M730 10h0M750 10h0M770 10h0M790 10h0M810 10h0M830 10h0M850 10h0M1350 10h0M1370 10h0M1390 10h0M1410 10h0M1430 10h0M1450 10h0M1470 10h0M1490 10h0M1510 10h0M1530 10h0M1550 10h0M1570 10h0M1590 10h0M10 30h0M30 30h0M50 30h0M70 30h0M90 30h0M110 30h0M130 30h0M150 30h0M170 30h0M190 30h0M210 30h0M230 30h0M250 30h0M270 30h0M290 30h0M310 30h0M350 30h0M430 30h0M450 30h0M470 30h0M490 30h0M510 30h0M530 30h0M690 30h0M710 30h0M730 30h0M750 30h0M770 30h0M790 30h0M990 30h0M1010 30h0M1030 30h0M1050 30h0M1330 30h0M1350 30h0M1370 30h0M1390 30h0M1410 30h0M1470 30h0M1490 30h0M1510 30h0M1530 30h0M1570 30h0M10 50h0M30 50h0M50 50h0M70 50h0M90 50h0M110 50h0M130 50h0M150 50h0M170 50h0M190 50h0M210 50h0M230 50h0M250 50h0M270 50h0M290 50h0M490 50h0M510 50h0M550 50h0M710 50h0M730 50h0M750 50h0M770 50h0M1290 50h0M1310 50h0M1330 50h0M1350 50h0M1370 50h0M1430 50h0M1450 50h0M1470 50h0M1490 50h0M1510 50h0M1530 50h0M1550 50h0M1570 50h0M1590 50h0M10 70h0M30 70h0M50 70h0M70 70h0M90 70h0M110 70h0M130 70h0M150 70h0M170 70h0M190 70h0M210 70h0M230 70h0M250 70h0M430 70h0M450 70h0M470 70h0M490 70h0M730 70h0M750 70h0M770 70h0M1270 70h0M1290 70h0M1310 70h0M1330 70h0M1350 70h0M1370 70h0M1430 70h0M1450 70h0M1470 70h0M1490 70h0M1510 70h0M1530 70h0M1550 70h0M1570 70h0M1590 70h0M10 90h0M30 90h0M50 90h0M70 90h0M90 90h0M110 90h0M130 90h0M150 90h0M170 90h0M190 90h0M210 90h0M230 90h0M250 90h0M430 90h0M450 90h0M470 90h0M490 90h0M550 90h0M1270 90h0M1290 90h0M1310 90h0M1330 90h0M1350 90h0M1370 90h0M1450 90h0M1470 90h0M1490 90h0M1510 90h0M1530 90h0M1550 90h0M1570 90h0M1590 90h0M10 110h0M30 110h0M50 110h0M70 110h0M90 110h0M110 110h0M130 110h0M150 110h0M170 110h0M190 110h0M210 110h0M230 110h0M250 110h0M270 110h0M290 110h0M450 110h0M470 110h0M490 110h0M510 110h0M530 110h0M550 110h0M570 110h0M1150 110h0M1170 110h0M1290 110h0M1330 110h0M1350 110h0M1430 110h0M1450 110h0M1470 110h0M1490 110h0M1510 110h0M1530 110h0M1550 110h0M1570 110h0M1590 110h0M10 130h0M30 130h0M50 130h0M70 130h0M90 130h0M110 130h0M130 130h0M150 130h0M170 130h0M190 130h0M210 130h0M230 130h0M250 130h0M270 130h0M290 130h0M310 130h0M330 130h0M350 130h0M370 130h0M430 130h0M450 130h0M470 130h0M490 130h0M510 130h0M530 130h0M550 130h0M570 130h0M590 130h0M610 130h0M1130 130h0M1150 130h0M1170 130h0M1290 130h0M1410 130h0M1430 130h0M1450 130h0M1470 130h0M1490 130h0M1510 130h0M1530 130h0M1550 130h0M1570 130h0M1590 130h0M10 150h0M30 150h0M50 150h0M70 150h0M90 150h0M110 150h0M130 150h0M150 150h0M170 150h0M190 150h0M210 150h0M230 150h0M250 150h0M270 150h0M290 150h0M310 150h0M330 150h0M350 150h0M370 150h0M430 150h0M450 150h0M470 150h0M490 150h0M510 150h0M530 150h0M550 150h0M570 150h0M590 150h0M610 150h0M630 150h0M1110 150h0M1130 150h0M1170 150h0M1190 150h0M1250 150h0M1270 150h0M1290 150h0M1310 150h0M1330 150h0M1350 150h0M1370 150h0M1390 150h0M1410 150h0M1430 150h0M1450 150h0M1470 150h0M1490 150h0M1510 150h0M1530 150h0M1550 150h0M1570 150h0M1590 150h0M10 170h0M30 170h0M50 170h0M70 170h0M90 170h0M110 170h0M130 170h0M150 170h0M170 170h0M190 170h0M210 170h0M230 170h0M250 170h0M270 170h0M290 170h0M310 170h0M330 170h0M350 170h0M370 170h0M390 170h0M410 170h0M430 170h0M450 170h0M470 170h0M490 170h0M510 170h0M530 170h0M550 170h0M570 170h0M590 170h0M610 170h0M630 170h0M1170 170h0M1190 170h0M1230 170h0M1250 170h0M1270 170h0M1290 170h0M1310 170h0M1330 170h0M1350 170h0M1370 170h0M1390 170h0M1410 170h0M1430 170h0M1450 170h0M1470 170h0M1490 170h0M1510 170h0M1530 170h0M1550 170h0M1570 170h0M1590 170h0M10 190h0M30 190h0M50 190h0M70 190h0M90 190h0M110 190h0M130 190h0M150 190h0M170 190h0M190 190h0M210 190h0M230 190h0M250 190h0M270 190h0M290 190h0M310 190h0M330 190h0M350 190h0M370 190h0M390 190h0M410 190h0M430 190h0M450 190h0M470 190h0M490 190h0M510 190h0M550 190h0M630 190h0M650 190h0M1190 190h0M1210 190h0M1230 190h0M1250 190h0M1270 190h0M1290 190h0M1310 190h0M1330 190h0M1350 190h0M1370 190h0M1390 190h0M1410 190h0M1430 190h0M1450 190h0M1470 190h0M1490 190h0M1510 190h0M1530 190h0M1550 190h0M1570 190h0M1590 190h0M10 210h0M30 210h0M50 210h0M70 210h0M90 210h0M110 210h0M130 210h0M150 210h0M170 210h0M190 210h0M210 210h0M230 210h0M250 210h0M270 210h0M290 210h0M310 210h0M330 210h0M350 210h0M370 210h0M390 210h0M410 210h0M430 210h0M450 210h0M470 210h0M490 210h0M510 210h0M530 210h0M550 210h0M670 210h0M1190 210h0M1210 210h0M1230 210h0M1250 210h0M1270 210h0M1290 210h0M1310 210h0M1330 210h0M1350 210h0M1370 210h0M1390 210h0M1410 210h0M1430 210h0M1450 210h0M1470 210h0M1490 210h0M1510 210h0M1530 210h0M1550 210h0M1570 210h0M1590 210h0M10 230h0M30 230h0M50 230h0M70 230h0M90 230h0M110 230h0M130 230h0M150 230h0M170 230h0M190 230h0M210 230h0M230 230h0M250 230h0M270 230h0M290 230h0M310 230h0M330 230h0M350 230h0M370 230h0M390 230h0M410 230h0M430 230h0M450 230h0M470 230h0M490 230h0M510 230h0M550 230h0M570 230h0M1190 230h0M1210 230h0M1230 230h0M1250 230h0M1270 230h0M1290 230h0M1310 230h0M1350 230h0M1370 230h0M1390 230h0M1410 230h0M1430 230h0M1450 230h0M1470 230h0M1490 230h0M1550 230h0M1590 230h0M10 250h0M30 250h0M50 250h0M70 250h0M90 250h0M110 250h0M130 250h0M150 250h0M170 250h0M190 250h0M210 250h0M230 250h0M250 250h0M270 250h0M290 250h0M310 250h0M330 250h0M350 250h0M370 250h0M390 250h0M410 250h0M430 250h0M450 250h0M470 250h0M490 250h0M1110 250h0M1130 250h0M1150 250h0M1170 250h0M1190 250h0M1210 250h0M1230 250h0M1310 250h0M1330 250h0M1390 250h0M1410 250h0M1430 250h0M1450 250h0M1470 250h0M10 270h0M30 270h0M50 270h0M70 270h0M90 270h0M110 270h0M130 270h0M150 270h0M170 270h0M190 270h0M210 270h0M230 270h0M250 270h0M270 270h0M290 270h0M310 270h0M330 270h0M350 270h0M370 270h0M390 270h0M410 270h0M430 270h0M450 270h0M470 270h0M1130 270h0M1150 270h0M1170 270h0M1190 270h0M1290 270h0M1350 270h0M1370 270h0M1410 270h0M1430 270h0M1450 270h0M1470 270h0M1510 270h0M1530 270h0M1550 270h0M1570 270h0M1590 270h0M10 290h0M30 290h0M50 290h0M70 290h0M90 290h0M110 290h0M130 290h0M150 290h0M170 290h0M190 290h0M210 290h0M230 290h0M250 290h0M270 290h0M290 290h0M310 290h0M330 290h0M350 290h0M370 290h0M390 290h0M410 290h0M430 290h0M1110 290h0M1130 290h0M1150 290h0M1170 290h0M1190 290h0M1370 290h0M1410 290h0M1430 290h0M1470 290h0M1490 290h0M1510 290h0M1530 290h0M1550 290h0M1570 290h0M1590 290h0M10 310h0M30 310h0M50 310h0M70 310h0M90 310h0M110 310h0M130 310h0M150 310h0M170 310h0M190 310h0M210 310h0M230 310h0M250 310h0M270 310h0M290 310h0M310 310h0M330 310h0M350 310h0M370 310h0M390 310h0M410 310h0M430 310h0M1150 310h0M1170 310h0M1270 310h0M1290 310h0M1310 310h0M1350 310h0M1490 310h0M1510 310h0M1530 310h0M1550 310h0M1570 310h0M1590 310h0M10 330h0M30 330h0M50 330h0M70 330h0M90 330h0M110 330h0M130 330h0M150 330h0M170 330h0M190 330h0M210 330h0M230 330h0M250 330h0M270 330h0M290 330h0M310 330h0M330 330h0M350 330h0M370 330h0M390 330h0M410 330h0M430 330h0M1150 330h0M1170 330h0M1190 330h0M1210 330h0M1230 330h0M1250 330h0M1270 330h0M1290 330h0M1450 330h0M1530 330h0M1570 330h0M1590 330h0M30 350h0M50 350h0M70 350h0M90 350h0M110 350h0M130 350h0M150 350h0M170 350h0M190 350h0M210 350h0M230 350h0M250 350h0M270 350h0M290 350h0M310 350h0M330 350h0M350 350h0M370 350h0M390 350h0M1130 350h0M1150 350h0M1170 350h0M1190 350h0M1210 350h0M1230 350h0M1250 350h0M1270 350h0M1290 350h0M1310 350h0M1570 350h0M1590 350h0M50 370h0M70 370h0M90 370h0M110 370h0M130 370h0M150 370h0M170 370h0M190 370h0M210 370h0M230 370h0M250 370h0M270 370h0M290 370h0M310 370h0M330 370h0M350 370h0M370 370h0M1110 370h0M1130 370h0M1150 370h0M1170 370h0M1190 370h0M1210 370h0M1230 370h0M1250 370h0M1270 370h0M1290 370h0M1310 370h0M1330 370h0M1350 370h0M1370 370h0M1410 370h0M1430 370h0M1450 370h0M1470 370h0M1510 370h0M1530 370h0M1550 370h0M1570 370h0M1590 370h0M90 390h0M110 390h0M130 390h0M150 390h0M170 390h0M190 390h0M210 390h0M230 390h0M390 390h0M1110 390h0M1130 390h0M1150 390h0M1170 390h0M1190 390h0M1210 390h0M1230 390h0M1250 390h0M1270 390h0M1290 390h0M1310 390h0M1330 390h0M1350 390h0M1370 390h0M1390 390h0M1410 390h0M1430 390h0M1450 390h0M1470 390h0M1490 390h0M1510 390h0M1530 390h0M1550 390h0M1570 390h0M1590 390h0M70 410h0M110 410h0M130 410h0M150 410h0M170 410h0M190 410h0M210 410h0M390 410h0M1070 410h0M1090 410h0M1110 410h0M1130 410h0M1150 410h0M1170 410h0M1190 410h0M1210 410h0M1230 410h0M1250 410h0M1270 410h0M1290 410h0M1310 410h0M1330 410h0M1350 410h0M1370 410h0M1390 410h0M1410 410h0M1430 410h0M1450 410h0M1470 410h0M1490 410h0M1510 410h0M1530 410h0M1570 410h0M1590 410h0M90 430h0M130 430h0M150 430h0M170 430h0M190 430h0M210 430h0M1070 430h0M1090 430h0M1110 430h0M1130 430h0M1150 430h0M1170 430h0M1190 430h0M1210 430h0M1230 430h0M1250 430h0M1270 430h0M1290 430h0M1310 430h0M1330 430h0M1350 430h0M1370 430h0M1390 430h0M1410 430h0M1430 430h0M1450 430h0M1470 430h0M1490 430h0M1510 430h0M1530 430h0M1590 430h0M150 450h0M170 450h0M190 450h0M210 450h0M370 450h0M390 450h0M1050 450h0M1070 450h0M1090 450h0M1110 450h0M1130 450h0M1150 450h0M1170 450h0M1190 450h0M1210 450h0M1230 450h0M1250 450h0M1270 450h0M1290 450h0M1310 450h0M1330 450h0M1350 450h0M1370 450h0M1390 450h0M1410 450h0M1430 450h0M1450 450h0M1470 450h0M1490 450h0M1510 450h0M1530 450h0M1550 450h0M1590 450h0M150 470h0M170 470h0M190 470h0M210 470h0M310 470h0M330 470h0M430 470h0M1030 470h0M1050 470h0M1070 470h0M1090 470h0M1110 470h0M1130 470h0M1150 470h0M1170 470h0M1190 470h0M1210 470h0M1230 470h0M1250 470h0M1270 470h0M1290 470h0M1310 470h0M1330 470h0M1350 470h0M1370 470h0M1390 470h0M1410 470h0M1430 470h0M1450 470h0M1470 470h0M1490 470h0M1510 470h0M1530 470h0M1550 470h0M1570 470h0M170 490h0M190 490h0M210 490h0M230 490h0M290 490h0M310 490h0M490 490h0M1050 490h0M1070 490h0M1090 490h0M1110 490h0M1130 490h0M1150 490h0M1170 490h0M1190 490h0M1210 490h0M1230 490h0M1250 490h0M1270 490h0M1290 490h0M1310 490h0M1330 490h0M1350 490h0M1370 490h0M1390 490h0M1410 490h0M1430 490h0M1450 490h0M1470 490h0M1490 490h0M1510 490h0M1530 490h0M1550 490h0M1570 490h0M210 510h0M230 510h0M250 510h0M270 510h0M290 510h0M310 510h0M1050 510h0M1070 510h0M1090 510h0M1110 510h0M1130 510h0M1150 510h0M1170 510h0M1190 510h0M1210 510h0M1230 510h0M1250 510h0M1270 510h0M1290 510h0M1310 510h0M1330 510h0M1350 510h0M1370 510h0M1390 510h0M1410 510h0M1430 510h0M1450 510h0M1470 510h0M1490 510h0M1510 510h0M1530 510h0M1550 510h0M1570 510h0M290 530h0M310 530h0M330 530h0M350 530h0M1030 530h0M1050 530h0M1070 530h0M1090 530h0M1110 530h0M1130 530h0M1150 530h0M1170 530h0M1190 530h0M1210 530h0M1230 530h0M1250 530h0M1270 530h0M1290 530h0M1310 530h0M1330 530h0M1350 530h0M1370 530h0M1390 530h0M1410 530h0M1430 530h0M1450 530h0M1470 530h0M1490 530h0M1510 530h0M1530 530h0M1550 530h0M1570 530h0M1590 530h0M330 550h0M350 550h0M1050 550h0M1070 550h0M1090 550h0M1110 550h0M1130 550h0M1150 550h0M1170 550h0M1190 550h0M1210 550h0M1230 550h0M1250 550h0M1270 550h0M1290 550h0M1310 550h0M1330 550h0M1350 550h0M1370 550h0M1390 550h0M1410 550h0M1430 550h0M1450 550h0M1470 550h0M1490 550h0M1510 550h0M1530 550h0M1550 550h0M1570 550h0M1590 550h0M350 570h0M450 570h0M470 570h0M490 570h0M510 570h0M1050 570h0M1070 570h0M1090 570h0M1110 570h0M1130 570h0M1150 570h0M1170 570h0M1190 570h0M1210 570h0M1230 570h0M1250 570h0M1270 570h0M1290 570h0M1310 570h0M1330 570h0M1350 570h0M1370 570h0M1390 570h0M1410 570h0M1430 570h0M1450 570h0M1470 570h0M1490 570h0M1510 570h0M1530 570h0M1550 570h0M1570 570h0M1590 570h0M370 590h0M410 590h0M450 590h0M470 590h0M490 590h0M510 590h0M530 590h0M550 590h0M570 590h0M590 590h0M1070 590h0M1090 590h0M1110 590h0M1130 590h0M1150 590h0M1170 590h0M1190 590h0M1210 590h0M1230 590h0M1250 590h0M1270 590h0M1290 590h0M1310 590h0M1330 590h0M1350 590h0M1370 590h0M1390 590h0M1410 590h0M1430 590h0M1450 590h0M1470 590h0M1490 590h0M1510 590h0M1530 590h0M1550 590h0M1570 590h0M1590 590h0"></path>
+      <path class="{{ r3cls }}" d="M1410 158Q1415 110 1450 77Q790 -6 230 351Q176 402 167 475"></path>
+      <path class="{{ r2cls }}" d="M1410 158Q1312 141 1226 190Q664 155 209 486Q190 473 167 475"></path>
+      <path class="{{ r1cls }}" d="M1410 158Q1329 128 1248 157Q669 134 209 486Q190 473 167 475"></path>
+      <circle class="fs-apt fs-apt--end" cx="1410" cy="158" r="9"></circle><text class="fs-apt__label" x="1428" y="166" text-anchor="start">WAW</text>
+      <circle class="fs-apt" cx="1248" cy="157" r="7"></circle><text class="fs-apt__label fs-apt__label--dim" x="1234" y="143" text-anchor="end">AMS</text>
+      <circle class="fs-apt" cx="1226" cy="190" r="7"></circle><text class="fs-apt__label fs-apt__label--dim" x="1212" y="216" text-anchor="end">CDG</text>
+      <circle class="fs-apt" cx="1450" cy="77" r="7"></circle><text class="fs-apt__label fs-apt__label--dim" x="1468" y="85" text-anchor="start">HEL</text>
+      <circle class="fs-apt" cx="209" cy="486" r="7"></circle><text class="fs-apt__label fs-apt__label--dim" x="225" y="516" text-anchor="start">MEX</text>
+      <circle class="fs-apt fs-apt--end" cx="167" cy="475" r="9"></circle><text class="fs-apt__label" x="151" y="483" text-anchor="end">GDL</text>
+      <circle class="fs-apt" cx="230" cy="351" r="7"></circle><text class="fs-apt__label fs-apt__label--dim" x="246" y="359" text-anchor="start">DFW</text>
+    </svg>
+    <div class="fs-chips">
+      <button type="button" class="{{ c1cls }}" onClick="{{ pick1 }}">01 · €605</button>
+      <button type="button" class="{{ c2cls }}" onClick="{{ pick2 }}">02 · €580+</button>
+      <button type="button" class="{{ c3cls }}" onClick="{{ pick3 }}">03 · €732+</button>
+    </div>
+  </section>
+
+  <p style="margin: 0; font: 500 21px/30px var(--font-sans); max-width: 760px">Book KLM + Aeroméxico on one ticket through Gotogate: €605 with carry-on and first checked bag.</p>
+
+  <section style="display: grid; gap: 16px" aria-labelledby="prop-h">
+    <h2 id="prop-h" style="margin: 0; font: 600 17px/24px var(--font-sans)">Top options</h2>
+
+    <article class="fs-card fs-card--winner">
+      <button type="button" class="fs-card__toggle" onClick="{{ pick1 }}" aria-expanded="{{ o1 }}">
+        <div class="fs-card__head">
+          <span class="fs-card__rank">01</span>
+          <div style="display: grid; gap: 4px">
+            <h3 class="fs-card__title">One ticket · via Amsterdam and Mexico City</h3>
+            <span class="fs-chev">{{ o1label }}</span>
+          </div>
+          <div class="fs-price fs-price--hero">
+            <span class="fs-price__total">€605</span>
+          </div>
+        </div>
+        <div class="fs-tl">
+          <div class="fs-tl__ends"><span class="fs-leg__time">16:55 <span class="fs-leg__iata">WAW</span></span><span class="fs-chev">21h 51m · 2 stops</span><span class="fs-leg__time"><span class="fs-leg__iata">GDL</span> 07:46<sup>+1</sup></span></div>
+          <div class="fs-tl__bar"><span class="fs-tl__fl" style="flex: 125 1 0"></span><span class="fs-tl__lay" style="flex: 180 1 0"><em>AMS 3h</em></span><span class="fs-tl__fl" style="flex: 730 1 0"></span><span class="fs-tl__lay" style="flex: 171 1 0"><em>MEX 2h 51m</em></span><span class="fs-tl__fl" style="flex: 105 1 0"></span></div>
+        </div>
+      </button>
+      <sc-if value="{{ o1 }}" hint-placeholder-val="{{ true }}">
+        <div class="fs-details">
+          <div class="fs-seglist">
+            <div class="fs-seg"><span class="fs-seg__time">16:55 → 19:00</span><div><div class="fs-seg__main">WAW → AMS · KL 1316 · KLM</div><div class="fs-seg__sub">2h 05m · Embraer 195 E2 · 29 in legroom</div></div></div>
+            <div class="fs-layrow">3h 00m in Amsterdam (AMS)</div>
+            <div class="fs-seg"><span class="fs-seg__time">22:00 → 03:10<sup>+1</sup></span><div><div class="fs-seg__main">AMS → MEX · AM 26 · Aeroméxico</div><div class="fs-seg__sub">12h 10m · Boeing 787 · 32 in · overnight</div></div></div>
+            <div class="fs-layrow">2h 51m in Mexico City (MEX) · clear immigration here</div>
+            <div class="fs-seg"><span class="fs-seg__time">06:01 → 07:46</span><div><div class="fs-seg__main">MEX → GDL · AM 200 · Aeroméxico</div><div class="fs-seg__sub">1h 45m · Boeing 737 MAX 9 · 31 in</div></div></div>
+          </div>
+          <div style="display: grid; gap: 16px; align-content: start">
+            <dl class="fs-price__breakdown" style="justify-self: start"><dt>Fare · Gotogate</dt><dd>€605</dd><dt>Carry-on ×1</dt><dd>incl.</dd><dt>Checked ×1</dt><dd>incl.</dd></dl>
+            <div class="fs-sellers">
+              <div><span>Gotogate <span class="fs-muted">agency</span></span><strong class="fs-mono">€605</strong></div>
+              <div><span>KLM <span class="fs-muted">airline</span></span><span class="fs-mono">€1,411</span></div>
+            </div>
+            <span class="fs-help">837 kg CO₂ (−9% vs typical)</span>
+            <div style="display: flex; gap: 8px; flex-wrap: wrap"><a class="fs-btn" href="https://www.google.com/travel/flights?hl=en&amp;gl=us&amp;curr=EUR&amp;tfs=CBwQAhoeEgoyMDI3LTAyLTEwagcIARIDV0FXcgcIARIDR0RMQAFIAWoCEAFwAZgBAg&amp;tfu=EgIIAQ">Google Flights</a><a class="fs-btn fs-btn--primary" href="#book-1">Book with Gotogate</a></div>
+          </div>
+        </div>
+      </sc-if>
+    </article>
+
+    <article class="fs-card">
+      <button type="button" class="fs-card__toggle" onClick="{{ pick2 }}" aria-expanded="{{ o2 }}">
+        <div class="fs-card__head">
+          <span class="fs-card__rank">02</span>
+          <div style="display: grid; gap: 4px">
+            <h3 class="fs-card__title">One ticket · via Paris and Mexico City</h3>
+            <div class="fs-card__badges" style="margin-top: 0"><span class="fs-badge fs-badge--could-win">Could beat #1</span></div>
+            <span class="fs-chev">{{ o2label }}</span>
+          </div>
+          <div class="fs-price fs-price--estimated">
+            <span class="fs-price__total">€580+</span>
+          </div>
+        </div>
+        <div class="fs-tl">
+          <div class="fs-tl__ends"><span class="fs-leg__time">17:25 <span class="fs-leg__iata">WAW</span></span><span class="fs-chev">21h 21m · 2 stops</span><span class="fs-leg__time"><span class="fs-leg__iata">GDL</span> 07:46<sup>+1</sup></span></div>
+          <div class="fs-tl__bar"><span class="fs-tl__fl" style="flex: 155 1 0"></span><span class="fs-tl__lay" style="flex: 180 1 0"><em>CDG 3h</em></span><span class="fs-tl__fl" style="flex: 740 1 0"></span><span class="fs-tl__lay" style="flex: 101 1 0"><em>MEX 1h 41m</em></span><span class="fs-tl__fl" style="flex: 105 1 0"></span></div>
+        </div>
+      </button>
+      <sc-if value="{{ o2 }}" hint-placeholder-val="{{ false }}">
+        <div class="fs-details">
+          <div class="fs-seglist">
+            <div class="fs-seg"><span class="fs-seg__time">17:25 → 20:00</span><div><div class="fs-seg__main">WAW → CDG · AF 1047 · Air France</div><div class="fs-seg__sub">2h 35m · Airbus A220-300 · 30 in legroom</div></div></div>
+            <div class="fs-layrow">3h 00m in Paris (CDG)</div>
+            <div class="fs-seg"><span class="fs-seg__time">23:00 → 04:20<sup>+1</sup></span><div><div class="fs-seg__main">CDG → MEX · AM 4 · Aeroméxico</div><div class="fs-seg__sub">12h 20m · Boeing 787 · 32 in · overnight</div></div></div>
+            <div class="fs-layrow">1h 41m in Mexico City (MEX) · clear immigration here</div>
+            <div class="fs-seg"><span class="fs-seg__time">06:01 → 07:46</span><div><div class="fs-seg__main">MEX → GDL · AM 200 · Aeroméxico</div><div class="fs-seg__sub">1h 45m · Boeing 737 MAX 9 · 31 in</div></div></div>
+          </div>
+          <div style="display: grid; gap: 16px; align-content: start">
+            <dl class="fs-price__breakdown" style="justify-self: start"><dt>Fare · search</dt><dd>€580</dd><dt>Checked ×1</dt><dd>?</dd></dl>
+            <span class="fs-help">866 kg CO₂ (−5% vs typical)</span>
+            <div style="display: flex; gap: 8px; flex-wrap: wrap"><a class="fs-btn" href="#gf-2">Google Flights</a><button type="button" class="fs-btn fs-btn--primary">Check bags · 1 search</button></div>
+          </div>
+        </div>
+      </sc-if>
+    </article>
+
+    <article class="fs-card">
+      <button type="button" class="fs-card__toggle" onClick="{{ pick3 }}" aria-expanded="{{ o3 }}">
+        <div class="fs-card__head">
+          <span class="fs-card__rank">03</span>
+          <div style="display: grid; gap: 4px">
+            <h3 class="fs-card__title">One ticket · via Helsinki and Dallas</h3>
+            <div class="fs-card__badges" style="margin-top: 0"><span class="fs-badge fs-badge--info">Often delayed</span></div>
+            <span class="fs-chev">{{ o3label }}</span>
+          </div>
+          <div class="fs-price fs-price--estimated"><span class="fs-price__total">€732+</span></div>
+        </div>
+        <div class="fs-tl">
+          <div class="fs-tl__ends"><span class="fs-leg__time">19:20 <span class="fs-leg__iata">WAW</span></span><span class="fs-chev">34h 04m · 2 stops</span><span class="fs-leg__time"><span class="fs-leg__iata">GDL</span> 22:24<sup>+1</sup></span></div>
+          <div class="fs-tl__bar"><span class="fs-tl__fl" style="flex: 105 1 0"></span><span class="fs-tl__lay fs-tl__lay--long" style="flex: 865 1 0"><em>HEL 14h 25m · overnight</em></span><span class="fs-tl__fl" style="flex: 640 1 0"></span><span class="fs-tl__lay" style="flex: 270 1 0"><em>DFW 4h 30m</em></span><span class="fs-tl__fl" style="flex: 164 1 0"></span></div>
+        </div>
+      </button>
+      <sc-if value="{{ o3 }}" hint-placeholder-val="{{ false }}">
+        <div class="fs-details">
+          <div class="fs-seglist">
+            <div class="fs-seg"><span class="fs-seg__time">19:20 → 22:05</span><div><div class="fs-seg__main">WAW → HEL · AY 1146 · Finnair</div><div class="fs-seg__sub">1h 45m · Airbus A319 · often delayed 30+ min</div></div></div>
+            <div class="fs-layrow fs-layrow--long">14h 25m overnight in Helsinki (HEL) · hotel not included</div>
+            <div class="fs-seg"><span class="fs-seg__time">12:30 → 15:10<sup>+1</sup></span><div><div class="fs-seg__main">HEL → DFW · AY 19 · Finnair</div><div class="fs-seg__sub">10h 40m · Airbus A350 · often delayed 30+ min</div></div></div>
+            <div class="fs-layrow">4h 30m in Dallas (DFW) · US transit visa needed</div>
+            <div class="fs-seg"><span class="fs-seg__time">19:40 → 22:24<sup>+1</sup></span><div><div class="fs-seg__main">DFW → GDL · AA 2313 · American</div><div class="fs-seg__sub">2h 44m · Boeing 737 · often delayed 30+ min</div></div></div>
+          </div>
+          <div style="display: grid; gap: 16px; align-content: start">
+            <span class="fs-help">Not worth checking bags: the fare alone is above #1's all-in price · 1,008 kg CO₂ (+10% vs typical)</span>
+            <div style="display: flex; gap: 8px; flex-wrap: wrap"><a class="fs-btn" href="#gf-3">Google Flights</a></div>
+          </div>
+        </div>
+      </sc-if>
+    </article>
+  </section>
+
+  <section style="display: grid; gap: 12px" aria-labelledby="cmp-h">
+    <h2 id="cmp-h" style="margin: 0; font: 600 17px/24px var(--font-sans)">All options</h2>
+    <div class="fs-table-box">
+      <table class="fs-table">
+        <thead><tr><th>#</th><th>Airlines</th><th>Departs</th><th>Arrives</th><th>Duration</th><th>Stops</th><th style="text-align: right">Fare</th><th style="text-align: right">Bags</th><th style="text-align: right">All-in</th></tr></thead>
+        <tbody>
+          <tr><td class="code">01</td><td>KLM · Aeroméxico</td><td class="code">16:55</td><td class="code">07:46+1</td><td class="code">21h 51m</td><td class="num">2</td><td class="num">€605</td><td class="num">incl.</td><td class="num"><strong>€605</strong></td></tr>
+          <tr><td class="code">02</td><td>Air France · Aeroméxico</td><td class="code">17:25</td><td class="code">07:46+1</td><td class="code">21h 21m</td><td class="num">2</td><td class="num">€580</td><td class="num">?</td><td class="num"><strong>€580+</strong></td></tr>
+          <tr><td class="code">03</td><td>Finnair · American</td><td class="code">19:20</td><td class="code">22:24+1</td><td class="code">34h 04m</td><td class="num">2</td><td class="num">€732</td><td class="num">?</td><td class="num"><strong>€732+</strong></td></tr>
+          <tr><td class="code">04</td><td>Finnair · American</td><td class="code">08:50</td><td class="code">15:00+1</td><td class="code">37h 10m</td><td class="num">2</td><td class="num">€742</td><td class="num">?</td><td class="num"><strong>€742+</strong></td></tr>
+          <tr><td class="code">05</td><td>Turkish · Volaris</td><td class="code">19:10</td><td class="code">13:15+1</td><td class="code">25h 05m</td><td class="num">2</td><td class="num">€1,082</td><td class="num">?</td><td class="num"><strong>€1,082+</strong></td></tr>
+          <tr><td class="code">06</td><td>Lufthansa · United</td><td class="code">09:20</td><td class="code">22:35</td><td class="code">20h 15m</td><td class="num">2</td><td class="num">€1,367</td><td class="num">?</td><td class="num"><strong>€1,367+</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px">
+    <div class="fs-panel">
+      <h2 style="margin: 0; font: 600 17px/24px var(--font-sans)">Price context</h2>
+      <p style="margin: 0; font: 400 14px/20px var(--font-sans)">Google rates this route <strong>low</strong> today. Typical: €770–1,250.</p>
+      <div class="fs-range" role="img" aria-label="€605 sits below the typical range of €770 to €1,250"><span class="fs-range__typical" style="left: 27%; width: 43%"></span><span class="fs-range__mark" style="left: 9%"></span></div>
+      <div style="display: flex; justify-content: space-between" class="fs-help"><span>€500</span><span>€605 ▲</span><span>€1,500</span></div>
+    </div>
+    <div class="fs-panel">
+      <h2 style="margin: 0; font: 600 17px/24px var(--font-sans)">Searches</h2>
+      <div class="fs-budget">
+        <div class="fs-budget__row"><span class="fs-muted">This run</span><div class="fs-budget__bar"><div class="fs-budget__fill" style="width: 18%"></div></div><span class="fs-budget__num">2 / 11</span></div>
+        <div class="fs-budget__row"><span class="fs-muted">December</span><div class="fs-budget__bar"><div class="fs-budget__fill" style="width: 2%"></div></div><span class="fs-budget__num">5 / 250</span></div>
+      </div>
+    </div>
+    <div class="fs-panel">
+      <h2 style="margin: 0; font: 600 17px/24px var(--font-sans)">Runs of this trip</h2>
+      <div style="display: flex; justify-content: space-between; gap: 8px; font: 400 13px/18px var(--font-sans)"><span style="font-family: var(--font-mono)">21 Dec 19:25</span><span>€605 · 2 searches</span></div>
+    </div>
+  </section>
+
+  <footer style="font: 400 13px/18px var(--font-sans); color: var(--ink-muted); border-top: 1px solid var(--rule); padding-top: 16px">Live Google Flights prices via SerpApi. Agency fares may have different change and refund rules.</footer>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":2700}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    const dark = typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    this.state = { step: 'idle', theme: dark ? 'dark' : 'light', open: 1, sel: 1 };
+  }
+  pick(i) {
+    this.setState({ open: this.state.open === i ? 0 : i, sel: i });
+  }
+  renderVals() {
+    const { step, theme, open, sel } = this.state;
+    const route = (i) => (sel === i ? 'fs-route is-on' : 'fs-route');
+    const chip = (i) => (sel === i ? 'fs-chipbtn is-on' : 'fs-chipbtn');
+    const label = (i) => (open === i ? 'Hide details ▴' : 'Show details ▾');
+    return {
+      theme,
+      themeLabel: theme === 'dark' ? 'Light' : 'Dark',
+      toggleTheme: () => this.setState({ theme: theme === 'dark' ? 'light' : 'dark' }),
+      isIdle: step === 'idle',
+      isConfirm: step === 'confirm',
+      isDone: step === 'done',
+      price: () => this.setState({ step: 'confirm' }),
+      cancel: () => this.setState({ step: 'idle' }),
+      run: () => this.setState({ step: 'done' }),
+      o1: open === 1, o2: open === 2, o3: open === 3,
+      o1label: label(1), o2label: label(2), o3label: label(3),
+      r1cls: route(1), r2cls: route(2), r3cls: route(3),
+      c1cls: chip(1), c2cls: chip(2), c3cls: chip(3),
+      pick1: () => this.pick(1), pick2: () => this.pick(2), pick3: () => this.pick(3)
+    };
+  }
+}
+</script>
+</body>
+</html>

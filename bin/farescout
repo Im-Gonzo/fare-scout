@@ -1,0 +1,4 @@
+#!/bin/sh
+# Run the fare-scout CLI from anywhere; paths in arguments stay relative to the caller.
+root=$(cd "$(dirname "$0")/.." && pwd)
+PYTHONPATH="$root${PYTHONPATH:+:$PYTHONPATH}" exec python3 -m farescout "$@"

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.farescout/
+runs/
+.env
+trips/*.json

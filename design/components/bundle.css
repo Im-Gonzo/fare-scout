@@ -1,0 +1,73 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap");
+
+/* Fare Scout components. Plain CSS on tokens.css; class prefix fs-. Borders, not shadows. */
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font-sans); }
+.fs-mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.fs-muted { color: var(--ink-muted); }
+.fs-eyebrow { font: 600 11px/16px var(--font-sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-muted); }
+
+/* Badge */
+.fs-badge { display: inline-flex; align-items: center; gap: var(--space-1); padding: 2px var(--space-2);
+  border-radius: var(--radius-pill); border: 1px solid transparent; font: 500 12px/16px var(--font-sans); white-space: nowrap; }
+.fs-badge--cheapest { background: var(--signal); color: var(--surface); }
+.fs-badge--verified { background: var(--ink); color: var(--paper); }
+.fs-badge--estimated { border: 1px dashed var(--ink-muted); color: var(--ink-muted); }
+.fs-badge--risk { background: var(--caution-tint); border-color: var(--caution); color: var(--ink); }
+.fs-badge--risk::before { content: "!"; display: inline-grid; place-items: center; width: 14px; height: 14px;
+  border-radius: var(--radius-pill); background: var(--caution); color: var(--caution-tint); font-weight: 700; font-size: 10px; }
+.fs-badge--info { background: var(--route-tint); color: var(--ink); }
+
+/* PriceTag */
+.fs-price { display: grid; gap: var(--space-2); justify-items: end; text-align: right; }
+.fs-price__total { font: 600 28px/32px var(--font-mono); letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+.fs-price--hero .fs-price__total { font-size: 44px; line-height: 48px; letter-spacing: -0.02em; color: var(--signal); }
+.fs-price--estimated .fs-price__total { text-decoration: underline dashed var(--ink-muted) 2px; text-underline-offset: 6px; }
+.fs-price__breakdown { display: grid; grid-template-columns: auto auto; gap: 2px var(--space-4); margin: 0;
+  padding: var(--space-2) var(--space-3); background: var(--sunken); border-radius: var(--radius-md); font: 400 13px/18px var(--font-sans); }
+.fs-price__breakdown dt { color: var(--ink-muted); text-align: left; }
+.fs-price__breakdown dd { margin: 0; font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.fs-price__breakdown .is-total { border-top: 1px solid var(--rule); padding-top: 2px; font-weight: 600; color: var(--ink); }
+.fs-price__unknown { margin: 0; padding: 0; list-style: none; font: 400 12px/16px var(--font-sans); color: var(--caution); }
+
+/* LegRow — departure-board line */
+.fs-leg { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: var(--space-3); }
+.fs-leg__end { display: grid; gap: 0; }
+.fs-leg__time { font: 600 20px/24px var(--font-mono); font-variant-numeric: tabular-nums; }
+.fs-leg__time sup { font-size: 11px; color: var(--signal); margin-left: 2px; }
+.fs-leg__iata { font: 500 14px/20px var(--font-mono); color: var(--ink-muted); }
+.fs-leg__end--arr { text-align: right; }
+.fs-leg__path { display: grid; gap: var(--space-1); }
+.fs-leg__line { position: relative; height: 2px; background: var(--route); margin: 0 var(--space-1); }
+.fs-leg__stop { position: absolute; top: -4px; width: 10px; height: 10px; border-radius: var(--radius-pill);
+  background: var(--surface); border: 2px solid var(--route); box-sizing: border-box; transform: translateX(-50%); }
+.fs-leg__meta { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-1) var(--space-2);
+  font: 400 13px/18px var(--font-sans); color: var(--ink-muted); }
+.fs-chip { font: 500 12px/16px var(--font-mono); padding: 1px 6px; border-radius: var(--radius-sm); background: var(--sunken); color: var(--ink); }
+.fs-chip--overnight { background: var(--route-tint); }
+.fs-leg__flights { grid-column: 1 / -1; font: 400 12px/16px var(--font-mono); color: var(--ink-muted); }
+
+/* ProposalCard */
+.fs-card { background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius-lg); padding: var(--space-6);
+  display: grid; gap: var(--space-4); }
+.fs-card--winner { background: var(--signal-tint); border-color: var(--signal); }
+.fs-card__head { display: grid; grid-template-columns: auto 1fr auto; gap: var(--space-4); align-items: start; }
+.fs-card__rank { font: 600 28px/32px var(--font-mono); color: var(--ink-muted); }
+.fs-card--winner .fs-card__rank { color: var(--signal); }
+.fs-card__title { margin: 0; font: 600 17px/24px var(--font-sans); }
+.fs-card__badges { display: flex; flex-wrap: wrap; gap: var(--space-1); margin-top: var(--space-2); }
+.fs-card__legs { display: grid; gap: var(--space-4); padding-top: var(--space-4); border-top: 1px solid var(--rule); }
+.fs-card__leglabel { font: 600 11px/16px var(--font-sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-muted); margin-bottom: var(--space-2); }
+.fs-card__foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-3);
+  padding-top: var(--space-4); border-top: 1px solid var(--rule); font: 400 13px/18px var(--font-sans); }
+.fs-btn { display: inline-flex; align-items: center; gap: var(--space-2); padding: var(--space-2) var(--space-4); border-radius: var(--radius-md);
+  font: 600 14px/20px var(--font-sans); text-decoration: none; border: 1px solid var(--ink-muted); color: var(--ink); background: var(--surface); }
+.fs-btn--primary { background: var(--signal); border-color: var(--signal); color: var(--surface); }
+.fs-btn:focus-visible, a:focus-visible { outline: 2px solid var(--route); outline-offset: 2px; }
+
+/* SearchBudget */
+.fs-budget { display: grid; gap: var(--space-2); font: 400 13px/18px var(--font-sans); }
+.fs-budget__row { display: grid; grid-template-columns: 96px 1fr auto; gap: var(--space-3); align-items: center; }
+.fs-budget__bar { height: 8px; background: var(--sunken); border-radius: var(--radius-pill); overflow: hidden; border: 1px solid var(--rule); }
+.fs-budget__fill { height: 100%; background: var(--route); }
+.fs-budget__fill--warn { background: var(--caution); }
+.fs-budget__num { font: 500 13px/18px var(--font-mono); font-variant-numeric: tabular-nums; }

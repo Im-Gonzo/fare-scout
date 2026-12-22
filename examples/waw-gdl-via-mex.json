@@ -1,0 +1,9 @@
+{
+  "origin": ["WAW"],
+  "destination": ["GDL"],
+  "via": ["MEX"],
+  "depart": {"earliest": "2027-02-09", "latest": "2027-02-11"},
+  "bags": {"carry_on": 1, "checked": 1},
+  "currency": "EUR",
+  "budget": {"max_searches": 6, "detail_lookups": 3}
+}

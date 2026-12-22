@@ -1,0 +1,37 @@
+<!-- @dsCard height=300 -->
+<!doctype html><html><body>
+<style>
+  .cover { position: relative; width: 960px; height: 300px; background: var(--paper); overflow: hidden; }
+  .cover svg { position: absolute; left: 480px; top: 0; }
+  .b-signal { fill: var(--signal); }
+  .b-ink { fill: var(--ink); }
+  .b-route { fill: var(--route); }
+  .b-caution { fill: var(--caution); rx: var(--radius-sm); }
+  .perf { fill: var(--paper); rx: var(--radius-md); }
+  .cover__name { position: absolute; left: 48px; bottom: 76px; margin: 0; max-width: 440px;
+    font: 600 112px/0.95 var(--font-sans); letter-spacing: -0.03em; color: var(--ink); }
+  .cover__tag { position: absolute; left: 48px; bottom: 40px; margin: 0; max-width: 440px;
+    font: 400 14px/20px var(--font-sans); color: var(--ink-muted); }
+</style>
+<div class="cover">
+  <svg width="480" height="300" viewBox="0 0 480 300" aria-hidden="true">
+    <!-- blocks: signal 448x176, ink 256x128, route 192x128, caution 64x64 (space-4 multiples)
+         arrangement: one wide signal slab bleeding top/right over an ink + route base bleeding bottom; caution as a small stub
+         pattern: literal motif (ticket) — a perforated tear line of paper discs, because the report is about tickets and their stubs
+         steps & radii: disc 16 (space-4) at 24 pitch (space-6), disc rx radius-md (half of 16), caution rx radius-sm -->
+    <rect class="b-signal" x="32" y="0" width="448" height="176"/>
+    <rect class="b-ink" x="32" y="176" width="256" height="128"/>
+    <rect class="b-route" x="288" y="176" width="192" height="128"/>
+    <rect class="b-caution" x="208" y="128" width="64" height="64"/>
+    <rect class="perf" x="280" y="10" width="16" height="16"/><rect class="perf" x="280" y="34" width="16" height="16"/>
+    <rect class="perf" x="280" y="58" width="16" height="16"/><rect class="perf" x="280" y="82" width="16" height="16"/>
+    <rect class="perf" x="280" y="106" width="16" height="16"/><rect class="perf" x="280" y="130" width="16" height="16"/>
+    <rect class="perf" x="280" y="154" width="16" height="16"/><rect class="perf" x="280" y="178" width="16" height="16"/>
+    <rect class="perf" x="280" y="202" width="16" height="16"/><rect class="perf" x="280" y="226" width="16" height="16"/>
+    <rect class="perf" x="280" y="250" width="16" height="16"/><rect class="perf" x="280" y="274" width="16" height="16"/>
+  </svg>
+  <h1 class="cover__name">Fare<br>Scout</h1>
+  <p class="cover__tag">The cheapest real fare: bags, transfers and risk priced in.</p>
+</div>
+<script>/* static */</script>
+</body></html>
