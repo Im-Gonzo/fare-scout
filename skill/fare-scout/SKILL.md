@@ -4,7 +4,7 @@ description: Find the cheapest flights between two places with bags priced in, u
 argument-hint: "<trip in plain words> | go <slug>"
 disable-model-invocation: true
 model: sonnet
-effort: low
+effort: high
 allowed-tools: Write, Bash(~/Github/active/personal/fare-scout/bin/farescout *)
 ---
 
