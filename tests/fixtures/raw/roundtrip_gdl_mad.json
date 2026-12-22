@@ -1,0 +1,1579 @@
+{
+ "search_parameters": {
+  "engine": "google_flights",
+  "hl": "en",
+  "gl": "us",
+  "type": "1",
+  "departure_id": "GDL",
+  "arrival_id": "MAD",
+  "outbound_date": "2027-02-10",
+  "return_date": "2027-02-24",
+  "currency": "EUR"
+ },
+ "best_flights": [
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Guadalajara International Airport",
+      "id": "GDL",
+      "time": "2027-02-10 08:41"
+     },
+     "arrival_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-10 10:00"
+     },
+     "duration": 79,
+     "airplane": "Airbus A321",
+     "airline": "Viva",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/VB.png",
+     "travel_class": "Economy",
+     "flight_number": "VB 1393",
+     "ticket_also_sold_by": [
+      "Iberia"
+     ],
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Stream media to your device",
+      "Carbon emissions estimate: 67 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-10 12:50"
+     },
+     "arrival_airport": {
+      "name": "Adolfo Suárez Madrid-Barajas Airport",
+      "id": "MAD",
+      "time": "2027-02-11 06:00"
+     },
+     "duration": 610,
+     "airplane": "Airbus A350",
+     "airline": "Iberia",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/IB.png",
+     "travel_class": "Economy",
+     "flight_number": "IB 304",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 640 kg"
+     ],
+     "overnight": true
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 170,
+     "name": "Mexico City International Airport Benito Juárez",
+     "id": "MEX"
+    }
+   ],
+   "total_duration": 859,
+   "carbon_emissions": {
+    "this_flight": 709000,
+    "typical_for_this_route": 687000,
+    "difference_percent": 3
+   },
+   "price": 817,
+   "type": "Round trip",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+   "departure_token": "WyJDalJJVDNsSGExQTBaMkZYZDJ0QlFXVmlVa0ZDUnkwdExTMHRMUzB0TFhaMGNYTXlNRUZCUVVGQlIzTndabFZCUW1sT1MwRkJFZ3hXUWpFek9UTjhTVUl6TURRYUN3aWIvZ1FRQWhvRFJWVlNPQnh3Z2FzRiIsW1siR0RMIiwiMjAyNy0wMi0xMCIsIk1FWCIsbnVsbCwiVkIiLCIxMzkzIl0sWyJNRVgiLCIyMDI3LTAyLTEwIiwiTUFEIixudWxsLCJJQiIsIjMwNCJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Guadalajara International Airport",
+      "id": "GDL",
+      "time": "2027-02-10 12:29"
+     },
+     "arrival_airport": {
+      "name": "Dallas Fort Worth International Airport",
+      "id": "DFW",
+      "time": "2027-02-10 15:09"
+     },
+     "duration": 160,
+     "airplane": "Boeing 737MAX 8 Passenger",
+     "airline": "American",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+     "travel_class": "Economy",
+     "flight_number": "AA 1174",
+     "ticket_also_sold_by": [
+      "Iberia",
+      "British Airways"
+     ],
+     "legroom": "30 in",
+     "extensions": [
+      "Average legroom (30 in)",
+      "Free Wi-Fi",
+      "In-seat power & USB outlets",
+      "Stream media to your device",
+      "Carbon emissions estimate: 123 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Dallas Fort Worth International Airport",
+      "id": "DFW",
+      "time": "2027-02-10 17:20"
+     },
+     "arrival_airport": {
+      "name": "Adolfo Suárez Madrid-Barajas Airport",
+      "id": "MAD",
+      "time": "2027-02-11 09:25"
+     },
+     "duration": 545,
+     "airplane": "Boeing 787",
+     "airline": "American",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+     "travel_class": "Economy",
+     "flight_number": "AA 36",
+     "ticket_also_sold_by": [
+      "Iberia",
+      "British Airways"
+     ],
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 517 kg"
+     ],
+     "overnight": true,
+     "often_delayed_by_over_30_min": true
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 131,
+     "name": "Dallas Fort Worth International Airport",
+     "id": "DFW"
+    }
+   ],
+   "total_duration": 836,
+   "carbon_emissions": {
+    "this_flight": 640000,
+    "typical_for_this_route": 687000,
+    "difference_percent": -7
+   },
+   "price": 844,
+   "type": "Round trip",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+   "departure_token": "WyJDalJJVDNsSGExQTBaMkZYZDJ0QlFXVmlVa0ZDUnkwdExTMHRMUzB0TFhaMGNYTXlNRUZCUVVGQlIzTndabFZCUW1sT1MwRkJFZ3RCUVRFeE56UjhRVUV6TmhvTENKR1RCUkFDR2dORlZWSTRISEN6d1FVPSIsW1siR0RMIiwiMjAyNy0wMi0xMCIsIkRGVyIsbnVsbCwiQUEiLCIxMTc0Il0sWyJERlciLCIyMDI3LTAyLTEwIiwiTUFEIixudWxsLCJBQSIsIjM2Il1dXQ=="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Guadalajara International Airport",
+      "id": "GDL",
+      "time": "2027-02-10 11:15"
+     },
+     "arrival_airport": {
+      "name": "Adolfo Suárez Madrid-Barajas Airport",
+      "id": "MAD",
+      "time": "2027-02-11 05:00"
+     },
+     "duration": 645,
+     "airplane": "Boeing 787",
+     "airline": "Aeromexico",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AM.png",
+     "travel_class": "Economy",
+     "flight_number": "AM 36",
+     "legroom": "32 in",
+     "extensions": [
+      "Above average legroom (32 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 612 kg"
+     ],
+     "overnight": true
+    }
+   ],
+   "total_duration": 645,
+   "carbon_emissions": {
+    "this_flight": 613000,
+    "typical_for_this_route": 687000,
+    "difference_percent": -11
+   },
+   "price": 1125,
+   "type": "Round trip",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AM.png",
+   "departure_token": "WyJDalJJVDNsSGExQTBaMkZYZDJ0QlFXVmlVa0ZDUnkwdExTMHRMUzB0TFhaMGNYTXlNRUZCUVVGQlIzTndabFZCUW1sT1MwRkJFZ1JCVFRNMkdnc0kxdTRHRUFJYUEwVlZVamdjY0syc0J3PT0iLFtbIkdETCIsIjIwMjctMDItMTAiLCJNQUQiLG51bGwsIkFNIiwiMzYiXV1d"
+  }
+ ],
+ "other_flights": [
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Guadalajara International Airport",
+      "id": "GDL",
+      "time": "2027-02-10 05:45"
+     },
+     "arrival_airport": {
+      "name": "George Bush Intercontinental Airport",
+      "id": "IAH",
+      "time": "2027-02-10 08:02"
+     },
+     "duration": 137,
+     "airplane": "Boeing 737",
+     "airline": "United",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+     "travel_class": "Economy",
+     "flight_number": "UA 2141",
+     "legroom": "30 in",
+     "extensions": [
+      "Average legroom (30 in)",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 138 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "George Bush Intercontinental Airport",
+      "id": "IAH",
+      "time": "2027-02-10 09:55"
+     },
+     "arrival_airport": {
+      "name": "Newark Liberty International Airport",
+      "id": "EWR",
+      "time": "2027-02-10 14:30"
+     },
+     "duration": 215,
+     "airplane": "Boeing 737MAX 9 Passenger",
+     "airline": "United",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+     "travel_class": "Economy",
+     "flight_number": "UA 703",
+     "legroom": "30 in",
+     "extensions": [
+      "Average legroom (30 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 174 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Newark Liberty International Airport",
+      "id": "EWR",
+      "time": "2027-02-10 20:00"
+     },
+     "arrival_airport": {
+      "name": "Adolfo Suárez Madrid-Barajas Airport",
+      "id": "MAD",
+      "time": "2027-02-11 09:30"
+     },
+     "duration": 450,
+     "airplane": "Boeing 767",
+     "airline": "United",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+     "travel_class": "Economy",
+     "flight_number": "UA 51",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 431 kg"
+     ],
+     "overnight": true
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 113,
+     "name": "George Bush Intercontinental Airport",
+     "id": "IAH"
+    },
+    {
+     "duration": 330,
+     "name": "Newark Liberty International Airport",
+     "id": "EWR"
+    }
+   ],
+   "total_duration": 1245,
+   "carbon_emissions": {
+    "this_flight": 745000,
+    "typical_for_this_route": 687000,
+    "difference_percent": 8
+   },
+   "price": 815,
+   "type": "Round trip",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+   "departure_token": "WyJDalJJVDNsSGExQTBaMkZYZDJ0QlFXVmlVa0ZDUnkwdExTMHRMUzB0TFhaMGNYTXlNRUZCUVVGQlIzTndabFZCUW1sT1MwRkJFaEZWUVRJeE5ERjhWVUUzTUROOFZVRTFNUm9MQ0lEOEJCQUNHZ05GVlZJNEhIRFNxQVU9IixbWyJHREwiLCIyMDI3LTAyLTEwIiwiSUFIIixudWxsLCJVQSIsIjIxNDEiXSxbIklBSCIsIjIwMjctMDItMTAiLCJFV1IiLG51bGwsIlVBIiwiNzAzIl0sWyJFV1IiLCIyMDI3LTAyLTEwIiwiTUFEIixudWxsLCJVQSIsIjUxIl1dXQ=="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Guadalajara International Airport",
+      "id": "GDL",
+      "time": "2027-02-10 05:45"
+     },
+     "arrival_airport": {
+      "name": "George Bush Intercontinental Airport",
+      "id": "IAH",
+      "time": "2027-02-10 08:02"
+     },
+     "duration": 137,
+     "airplane": "Boeing 737",
+     "airline": "United",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+     "travel_class": "Economy",
+     "flight_number": "UA 2141",
+     "legroom": "30 in",
+     "extensions": [
+      "Average legroom (30 in)",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 138 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "George Bush Intercontinental Airport",
+      "id": "IAH",
+      "time": "2027-02-10 13:25"
+     },
+     "arrival_airport": {
+      "name": "Newark Liberty International Airport",
+      "id": "EWR",
+      "time": "2027-02-10 17:59"
+     },
+     "duration": 214,
+     "airplane": "Boeing 737MAX 9 Passenger",
+     "airline": "United",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+     "travel_class": "Economy",
+     "flight_number": "UA 1397",
+     "legroom": "30 in",
+     "extensions": [
+      "Average legroom (30 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 174 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Newark Liberty International Airport",
+      "id": "EWR",
+      "time": "2027-02-10 20:00"
+     },
+     "arrival_airport": {
+      "name": "Adolfo Suárez Madrid-Barajas Airport",
+      "id": "MAD",
+      "time": "2027-02-11 09:30"
+     },
+     "duration": 450,
+     "airplane": "Boeing 767",
+     "airline": "United",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+     "travel_class": "Economy",
+     "flight_number": "UA 51",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 431 kg"
+     ],
+     "overnight": true
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 323,
+     "name": "George Bush Intercontinental Airport",
+     "id": "IAH"
+    },
+    {
+     "duration": 121,
+     "name": "Newark Liberty International Airport",
+     "id": "EWR"
+    }
+   ],
+   "total_duration": 1245,
+   "carbon_emissions": {
+    "this_flight": 745000,
+    "typical_for_this_route": 687000,
+    "difference_percent": 8
+   },
+   "price": 815,
+   "type": "Round trip",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+   "departure_token": "WyJDalJJVDNsSGExQTBaMkZYZDJ0QlFXVmlVa0ZDUnkwdExTMHRMUzB0TFhaMGNYTXlNRUZCUVVGQlIzTndabFZCUW1sT1MwRkJFaEpWUVRJeE5ERjhWVUV4TXprM2ZGVkJOVEVhQ3dpQS9BUVFBaG9EUlZWU09CeHcwcWdGIixbWyJHREwiLCIyMDI3LTAyLTEwIiwiSUFIIixudWxsLCJVQSIsIjIxNDEiXSxbIklBSCIsIjIwMjctMDItMTAiLCJFV1IiLG51bGwsIlVBIiwiMTM5NyJdLFsiRVdSIiwiMjAyNy0wMi0xMCIsIk1BRCIsbnVsbCwiVUEiLCI1MSJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Guadalajara International Airport",
+      "id": "GDL",
+      "time": "2027-02-10 05:45"
+     },
+     "arrival_airport": {
+      "name": "George Bush Intercontinental Airport",
+      "id": "IAH",
+      "time": "2027-02-10 08:02"
+     },
+     "duration": 137,
+     "airplane": "Boeing 737",
+     "airline": "United",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+     "travel_class": "Economy",
+     "flight_number": "UA 2141",
+     "legroom": "30 in",
+     "extensions": [
+      "Average legroom (30 in)",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 138 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "George Bush Intercontinental Airport",
+      "id": "IAH",
+      "time": "2027-02-10 10:54"
+     },
+     "arrival_airport": {
+      "name": "Newark Liberty International Airport",
+      "id": "EWR",
+      "time": "2027-02-10 15:27"
+     },
+     "duration": 213,
+     "airplane": "Boeing 757",
+     "airline": "United",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+     "travel_class": "Economy",
+     "flight_number": "UA 1340",
+     "legroom": "30 in",
+     "extensions": [
+      "Average legroom (30 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 286 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Newark Liberty International Airport",
+      "id": "EWR",
+      "time": "2027-02-10 20:00"
+     },
+     "arrival_airport": {
+      "name": "Adolfo Suárez Madrid-Barajas Airport",
+      "id": "MAD",
+      "time": "2027-02-11 09:30"
+     },
+     "duration": 450,
+     "airplane": "Boeing 767",
+     "airline": "United",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+     "travel_class": "Economy",
+     "flight_number": "UA 51",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 431 kg"
+     ],
+     "overnight": true
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 172,
+     "name": "George Bush Intercontinental Airport",
+     "id": "IAH"
+    },
+    {
+     "duration": 273,
+     "name": "Newark Liberty International Airport",
+     "id": "EWR"
+    }
+   ],
+   "total_duration": 1245,
+   "carbon_emissions": {
+    "this_flight": 857000,
+    "typical_for_this_route": 687000,
+    "difference_percent": 25
+   },
+   "price": 815,
+   "type": "Round trip",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+   "departure_token": "WyJDalJJVDNsSGExQTBaMkZYZDJ0QlFXVmlVa0ZDUnkwdExTMHRMUzB0TFhaMGNYTXlNRUZCUVVGQlIzTndabFZCUW1sT1MwRkJFaEpWUVRJeE5ERjhWVUV4TXpRd2ZGVkJOVEVhQ3dpQS9BUVFBaG9EUlZWU09CeHcwcWdGIixbWyJHREwiLCIyMDI3LTAyLTEwIiwiSUFIIixudWxsLCJVQSIsIjIxNDEiXSxbIklBSCIsIjIwMjctMDItMTAiLCJFV1IiLG51bGwsIlVBIiwiMTM0MCJdLFsiRVdSIiwiMjAyNy0wMi0xMCIsIk1BRCIsbnVsbCwiVUEiLCI1MSJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Guadalajara International Airport",
+      "id": "GDL",
+      "time": "2027-02-10 05:45"
+     },
+     "arrival_airport": {
+      "name": "George Bush Intercontinental Airport",
+      "id": "IAH",
+      "time": "2027-02-10 08:02"
+     },
+     "duration": 137,
+     "airplane": "Boeing 737",
+     "airline": "United",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+     "travel_class": "Economy",
+     "flight_number": "UA 2141",
+     "legroom": "30 in",
+     "extensions": [
+      "Average legroom (30 in)",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 138 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "George Bush Intercontinental Airport",
+      "id": "IAH",
+      "time": "2027-02-10 12:15"
+     },
+     "arrival_airport": {
+      "name": "Newark Liberty International Airport",
+      "id": "EWR",
+      "time": "2027-02-10 16:44"
+     },
+     "duration": 209,
+     "airplane": "Boeing 737MAX 9 Passenger",
+     "airline": "United",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+     "travel_class": "Economy",
+     "flight_number": "UA 1318",
+     "legroom": "30 in",
+     "extensions": [
+      "Average legroom (30 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 174 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Newark Liberty International Airport",
+      "id": "EWR",
+      "time": "2027-02-10 20:00"
+     },
+     "arrival_airport": {
+      "name": "Adolfo Suárez Madrid-Barajas Airport",
+      "id": "MAD",
+      "time": "2027-02-11 09:30"
+     },
+     "duration": 450,
+     "airplane": "Boeing 767",
+     "airline": "United",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+     "travel_class": "Economy",
+     "flight_number": "UA 51",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 431 kg"
+     ],
+     "overnight": true
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 253,
+     "name": "George Bush Intercontinental Airport",
+     "id": "IAH"
+    },
+    {
+     "duration": 196,
+     "name": "Newark Liberty International Airport",
+     "id": "EWR"
+    }
+   ],
+   "total_duration": 1245,
+   "carbon_emissions": {
+    "this_flight": 745000,
+    "typical_for_this_route": 687000,
+    "difference_percent": 8
+   },
+   "price": 815,
+   "type": "Round trip",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+   "departure_token": "WyJDalJJVDNsSGExQTBaMkZYZDJ0QlFXVmlVa0ZDUnkwdExTMHRMUzB0TFhaMGNYTXlNRUZCUVVGQlIzTndabFZCUW1sT1MwRkJFaEpWUVRJeE5ERjhWVUV4TXpFNGZGVkJOVEVhQ3dpQS9BUVFBaG9EUlZWU09CeHcwcWdGIixbWyJHREwiLCIyMDI3LTAyLTEwIiwiSUFIIixudWxsLCJVQSIsIjIxNDEiXSxbIklBSCIsIjIwMjctMDItMTAiLCJFV1IiLG51bGwsIlVBIiwiMTMxOCJdLFsiRVdSIiwiMjAyNy0wMi0xMCIsIk1BRCIsbnVsbCwiVUEiLCI1MSJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Guadalajara International Airport",
+      "id": "GDL",
+      "time": "2027-02-10 05:45"
+     },
+     "arrival_airport": {
+      "name": "George Bush Intercontinental Airport",
+      "id": "IAH",
+      "time": "2027-02-10 08:02"
+     },
+     "duration": 137,
+     "airplane": "Boeing 737",
+     "airline": "United",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+     "travel_class": "Economy",
+     "flight_number": "UA 2141",
+     "legroom": "30 in",
+     "extensions": [
+      "Average legroom (30 in)",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 138 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "George Bush Intercontinental Airport",
+      "id": "IAH",
+      "time": "2027-02-10 14:20"
+     },
+     "arrival_airport": {
+      "name": "Newark Liberty International Airport",
+      "id": "EWR",
+      "time": "2027-02-10 18:54"
+     },
+     "duration": 214,
+     "airplane": "Boeing 737MAX 9 Passenger",
+     "airline": "United",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+     "travel_class": "Economy",
+     "flight_number": "UA 2608",
+     "legroom": "30 in",
+     "extensions": [
+      "Average legroom (30 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 174 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Newark Liberty International Airport",
+      "id": "EWR",
+      "time": "2027-02-10 20:00"
+     },
+     "arrival_airport": {
+      "name": "Adolfo Suárez Madrid-Barajas Airport",
+      "id": "MAD",
+      "time": "2027-02-11 09:30"
+     },
+     "duration": 450,
+     "airplane": "Boeing 767",
+     "airline": "United",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+     "travel_class": "Economy",
+     "flight_number": "UA 51",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 431 kg"
+     ],
+     "overnight": true
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 378,
+     "name": "George Bush Intercontinental Airport",
+     "id": "IAH"
+    },
+    {
+     "duration": 66,
+     "name": "Newark Liberty International Airport",
+     "id": "EWR"
+    }
+   ],
+   "total_duration": 1245,
+   "carbon_emissions": {
+    "this_flight": 745000,
+    "typical_for_this_route": 687000,
+    "difference_percent": 8
+   },
+   "price": 815,
+   "type": "Round trip",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+   "departure_token": "WyJDalJJVDNsSGExQTBaMkZYZDJ0QlFXVmlVa0ZDUnkwdExTMHRMUzB0TFhaMGNYTXlNRUZCUVVGQlIzTndabFZCUW1sT1MwRkJFaEpWUVRJeE5ERjhWVUV5TmpBNGZGVkJOVEVhQ3dpQS9BUVFBaG9EUlZWU09CeHcwcWdGIixbWyJHREwiLCIyMDI3LTAyLTEwIiwiSUFIIixudWxsLCJVQSIsIjIxNDEiXSxbIklBSCIsIjIwMjctMDItMTAiLCJFV1IiLG51bGwsIlVBIiwiMjYwOCJdLFsiRVdSIiwiMjAyNy0wMi0xMCIsIk1BRCIsbnVsbCwiVUEiLCI1MSJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Guadalajara International Airport",
+      "id": "GDL",
+      "time": "2027-02-10 15:53"
+     },
+     "arrival_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-10 17:15"
+     },
+     "duration": 82,
+     "airplane": "Airbus A321",
+     "airline": "Viva",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/VB.png",
+     "travel_class": "Economy",
+     "flight_number": "VB 1065",
+     "ticket_also_sold_by": [
+      "Iberia"
+     ],
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Stream media to your device",
+      "Carbon emissions estimate: 67 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-10 20:30"
+     },
+     "arrival_airport": {
+      "name": "Adolfo Suárez Madrid-Barajas Airport",
+      "id": "MAD",
+      "time": "2027-02-11 13:50"
+     },
+     "duration": 620,
+     "airplane": "Airbus A350",
+     "airline": "Iberia",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/IB.png",
+     "travel_class": "Economy",
+     "flight_number": "IB 308",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 640 kg"
+     ],
+     "overnight": true
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 195,
+     "name": "Mexico City International Airport Benito Juárez",
+     "id": "MEX"
+    }
+   ],
+   "total_duration": 897,
+   "carbon_emissions": {
+    "this_flight": 709000,
+    "typical_for_this_route": 687000,
+    "difference_percent": 3
+   },
+   "price": 817,
+   "type": "Round trip",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+   "departure_token": "WyJDalJJVDNsSGExQTBaMkZYZDJ0QlFXVmlVa0ZDUnkwdExTMHRMUzB0TFhaMGNYTXlNRUZCUVVGQlIzTndabFZCUW1sT1MwRkJFZ3hXUWpFd05qVjhTVUl6TURnYUN3aWIvZ1FRQWhvRFJWVlNPQnh3Z2FzRiIsW1siR0RMIiwiMjAyNy0wMi0xMCIsIk1FWCIsbnVsbCwiVkIiLCIxMDY1Il0sWyJNRVgiLCIyMDI3LTAyLTEwIiwiTUFEIixudWxsLCJJQiIsIjMwOCJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Guadalajara International Airport",
+      "id": "GDL",
+      "time": "2027-02-10 20:23"
+     },
+     "arrival_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-10 21:45"
+     },
+     "duration": 82,
+     "airplane": "Airbus A321",
+     "airline": "Viva",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/VB.png",
+     "travel_class": "Economy",
+     "flight_number": "VB 1069",
+     "ticket_also_sold_by": [
+      "Iberia"
+     ],
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Stream media to your device",
+      "Carbon emissions estimate: 67 kg"
+     ],
+     "often_delayed_by_over_30_min": true
+    },
+    {
+     "departure_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-11 00:05"
+     },
+     "arrival_airport": {
+      "name": "Adolfo Suárez Madrid-Barajas Airport",
+      "id": "MAD",
+      "time": "2027-02-11 17:10"
+     },
+     "duration": 605,
+     "airplane": "Airbus A350",
+     "airline": "Iberia",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/IB.png",
+     "travel_class": "Economy",
+     "flight_number": "IB 312",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 640 kg"
+     ],
+     "overnight": true
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 140,
+     "name": "Mexico City International Airport Benito Juárez",
+     "id": "MEX"
+    }
+   ],
+   "total_duration": 827,
+   "carbon_emissions": {
+    "this_flight": 709000,
+    "typical_for_this_route": 687000,
+    "difference_percent": 3
+   },
+   "price": 817,
+   "type": "Round trip",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+   "departure_token": "WyJDalJJVDNsSGExQTBaMkZYZDJ0QlFXVmlVa0ZDUnkwdExTMHRMUzB0TFhaMGNYTXlNRUZCUVVGQlIzTndabFZCUW1sT1MwRkJFZ3hXUWpFd05qbDhTVUl6TVRJYUN3aWIvZ1FRQWhvRFJWVlNPQnh3Z2FzRiIsW1siR0RMIiwiMjAyNy0wMi0xMCIsIk1FWCIsbnVsbCwiVkIiLCIxMDY5Il0sWyJNRVgiLCIyMDI3LTAyLTExIiwiTUFEIixudWxsLCJJQiIsIjMxMiJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Guadalajara International Airport",
+      "id": "GDL",
+      "time": "2027-02-10 08:03"
+     },
+     "arrival_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-10 09:25"
+     },
+     "duration": 82,
+     "airplane": "Airbus A321neo",
+     "airline": "Volaris",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/Y4.png",
+     "travel_class": "Economy",
+     "flight_number": "Y4 141",
+     "ticket_also_sold_by": [
+      "Iberia"
+     ],
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Stream media to your device",
+      "Carbon emissions estimate: 49 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-10 12:50"
+     },
+     "arrival_airport": {
+      "name": "Adolfo Suárez Madrid-Barajas Airport",
+      "id": "MAD",
+      "time": "2027-02-11 06:00"
+     },
+     "duration": 610,
+     "airplane": "Airbus A350",
+     "airline": "Iberia",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/IB.png",
+     "travel_class": "Economy",
+     "flight_number": "IB 304",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 640 kg"
+     ],
+     "overnight": true
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 205,
+     "name": "Mexico City International Airport Benito Juárez",
+     "id": "MEX"
+    }
+   ],
+   "total_duration": 897,
+   "carbon_emissions": {
+    "this_flight": 691000,
+    "typical_for_this_route": 687000,
+    "difference_percent": 1
+   },
+   "price": 900,
+   "type": "Round trip",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+   "departure_token": "WyJDalJJVDNsSGExQTBaMkZYZDJ0QlFXVmlVa0ZDUnkwdExTMHRMUzB0TFhaMGNYTXlNRUZCUVVGQlIzTndabFZCUW1sT1MwRkJFZ3RaTkRFME1YeEpRak13TkJvTENOUytCUkFDR2dORlZWSTRISEQ5N3dVPSIsW1siR0RMIiwiMjAyNy0wMi0xMCIsIk1FWCIsbnVsbCwiWTQiLCIxNDEiXSxbIk1FWCIsIjIwMjctMDItMTAiLCJNQUQiLG51bGwsIklCIiwiMzA0Il1dXQ=="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Guadalajara International Airport",
+      "id": "GDL",
+      "time": "2027-02-10 14:23"
+     },
+     "arrival_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-10 15:45"
+     },
+     "duration": 82,
+     "airplane": "Airbus A321neo",
+     "airline": "Volaris",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/Y4.png",
+     "travel_class": "Economy",
+     "flight_number": "Y4 143",
+     "ticket_also_sold_by": [
+      "Iberia"
+     ],
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Stream media to your device",
+      "Carbon emissions estimate: 49 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-10 20:30"
+     },
+     "arrival_airport": {
+      "name": "Adolfo Suárez Madrid-Barajas Airport",
+      "id": "MAD",
+      "time": "2027-02-11 13:50"
+     },
+     "duration": 620,
+     "airplane": "Airbus A350",
+     "airline": "Iberia",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/IB.png",
+     "travel_class": "Economy",
+     "flight_number": "IB 308",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 640 kg"
+     ],
+     "overnight": true
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 285,
+     "name": "Mexico City International Airport Benito Juárez",
+     "id": "MEX"
+    }
+   ],
+   "total_duration": 987,
+   "carbon_emissions": {
+    "this_flight": 691000,
+    "typical_for_this_route": 687000,
+    "difference_percent": 1
+   },
+   "price": 900,
+   "type": "Round trip",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+   "departure_token": "WyJDalJJVDNsSGExQTBaMkZYZDJ0QlFXVmlVa0ZDUnkwdExTMHRMUzB0TFhaMGNYTXlNRUZCUVVGQlIzTndabFZCUW1sT1MwRkJFZ3RaTkRFME0zeEpRak13T0JvTENOUytCUkFDR2dORlZWSTRISEQ5N3dVPSIsW1siR0RMIiwiMjAyNy0wMi0xMCIsIk1FWCIsbnVsbCwiWTQiLCIxNDMiXSxbIk1FWCIsIjIwMjctMDItMTAiLCJNQUQiLG51bGwsIklCIiwiMzA4Il1dXQ=="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Guadalajara International Airport",
+      "id": "GDL",
+      "time": "2027-02-10 18:48"
+     },
+     "arrival_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-10 20:10"
+     },
+     "duration": 82,
+     "airplane": "Airbus A321neo",
+     "airline": "Volaris",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/Y4.png",
+     "travel_class": "Economy",
+     "flight_number": "Y4 145",
+     "ticket_also_sold_by": [
+      "Iberia"
+     ],
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Stream media to your device",
+      "Carbon emissions estimate: 49 kg"
+     ],
+     "often_delayed_by_over_30_min": true
+    },
+    {
+     "departure_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-11 00:05"
+     },
+     "arrival_airport": {
+      "name": "Adolfo Suárez Madrid-Barajas Airport",
+      "id": "MAD",
+      "time": "2027-02-11 17:10"
+     },
+     "duration": 605,
+     "airplane": "Airbus A350",
+     "airline": "Iberia",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/IB.png",
+     "travel_class": "Economy",
+     "flight_number": "IB 312",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 640 kg"
+     ],
+     "overnight": true
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 235,
+     "name": "Mexico City International Airport Benito Juárez",
+     "id": "MEX"
+    }
+   ],
+   "total_duration": 922,
+   "carbon_emissions": {
+    "this_flight": 691000,
+    "typical_for_this_route": 687000,
+    "difference_percent": 1
+   },
+   "price": 900,
+   "type": "Round trip",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+   "departure_token": "WyJDalJJVDNsSGExQTBaMkZYZDJ0QlFXVmlVa0ZDUnkwdExTMHRMUzB0TFhaMGNYTXlNRUZCUVVGQlIzTndabFZCUW1sT1MwRkJFZ3RaTkRFME5YeEpRak14TWhvTENOUytCUkFDR2dORlZWSTRISEQ5N3dVPSIsW1siR0RMIiwiMjAyNy0wMi0xMCIsIk1FWCIsbnVsbCwiWTQiLCIxNDUiXSxbIk1FWCIsIjIwMjctMDItMTEiLCJNQUQiLG51bGwsIklCIiwiMzEyIl1dXQ=="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Guadalajara International Airport",
+      "id": "GDL",
+      "time": "2027-02-10 15:23"
+     },
+     "arrival_airport": {
+      "name": "Hartsfield-Jackson Atlanta International Airport",
+      "id": "ATL",
+      "time": "2027-02-10 19:50"
+     },
+     "duration": 207,
+     "airplane": "Airbus A319",
+     "airline": "Delta",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png",
+     "travel_class": "Economy",
+     "flight_number": "DL 2180",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Free Wi-Fi",
+      "In-seat power & USB outlets",
+      "Live TV",
+      "Carbon emissions estimate: 235 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Hartsfield-Jackson Atlanta International Airport",
+      "id": "ATL",
+      "time": "2027-02-10 21:50"
+     },
+     "arrival_airport": {
+      "name": "Adolfo Suárez Madrid-Barajas Airport",
+      "id": "MAD",
+      "time": "2027-02-11 11:45"
+     },
+     "duration": 475,
+     "airplane": "Boeing 767",
+     "airline": "Delta",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png",
+     "travel_class": "Economy",
+     "flight_number": "DL 108",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Free Wi-Fi",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 369 kg"
+     ],
+     "overnight": true
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 120,
+     "name": "Hartsfield-Jackson Atlanta International Airport",
+     "id": "ATL"
+    }
+   ],
+   "total_duration": 802,
+   "carbon_emissions": {
+    "this_flight": 605000,
+    "typical_for_this_route": 687000,
+    "difference_percent": -12
+   },
+   "price": 993,
+   "type": "Round trip",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png",
+   "departure_token": "WyJDalJJVDNsSGExQTBaMkZYZDJ0QlFXVmlVa0ZDUnkwdExTMHRMUzB0TFhaMGNYTXlNRUZCUVVGQlIzTndabFZCUW1sT1MwRkJFZ3hFVERJeE9EQjhSRXd4TURnYUN3aXhod1lRQWhvRFJWVlNPQnh3NkwwRyIsW1siR0RMIiwiMjAyNy0wMi0xMCIsIkFUTCIsbnVsbCwiREwiLCIyMTgwIl0sWyJBVEwiLCIyMDI3LTAyLTEwIiwiTUFEIixudWxsLCJETCIsIjEwOCJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Guadalajara International Airport",
+      "id": "GDL",
+      "time": "2027-02-10 19:23"
+     },
+     "arrival_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-10 21:05"
+     },
+     "duration": 102,
+     "airplane": "Boeing 737MAX 8 Passenger",
+     "airline": "Aeromexico",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AM.png",
+     "travel_class": "Economy",
+     "flight_number": "AM 253",
+     "ticket_also_sold_by": [
+      "Air Europa"
+     ],
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 66 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-10 22:10"
+     },
+     "arrival_airport": {
+      "name": "Adolfo Suárez Madrid-Barajas Airport",
+      "id": "MAD",
+      "time": "2027-02-11 15:40"
+     },
+     "duration": 630,
+     "airplane": "Boeing 787",
+     "airline": "Aeromexico",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AM.png",
+     "travel_class": "Economy",
+     "flight_number": "AM 21",
+     "ticket_also_sold_by": [
+      "Air Europa"
+     ],
+     "legroom": "32 in",
+     "extensions": [
+      "Above average legroom (32 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 540 kg"
+     ],
+     "overnight": true
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 65,
+     "name": "Mexico City International Airport Benito Juárez",
+     "id": "MEX"
+    }
+   ],
+   "total_duration": 797,
+   "carbon_emissions": {
+    "this_flight": 607000,
+    "typical_for_this_route": 687000,
+    "difference_percent": -12
+   },
+   "price": 1438,
+   "type": "Round trip",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AM.png",
+   "departure_token": "WyJDalJJVDNsSGExQTBaMkZYZDJ0QlFXVmlVa0ZDUnkwdExTMHRMUzB0TFhaMGNYTXlNRUZCUVVGQlIzTndabFZCUW1sT1MwRkJFZ3BCVFRJMU0zeEJUVEl4R2dzSTl1SUlFQUlhQTBWVlVqZ2NjTit4Q1E9PSIsW1siR0RMIiwiMjAyNy0wMi0xMCIsIk1FWCIsbnVsbCwiQU0iLCIyNTMiXSxbIk1FWCIsIjIwMjctMDItMTAiLCJNQUQiLG51bGwsIkFNIiwiMjEiXV1d"
+  }
+ ],
+ "price_insights": {
+  "lowest_price": 815,
+  "price_level": "typical",
+  "typical_price_range": [
+   660,
+   850
+  ],
+  "price_history": [
+   [
+    1792648800,
+    741
+   ],
+   [
+    1792735200,
+    731
+   ],
+   [
+    1792821600,
+    733
+   ],
+   [
+    1792908000,
+    733
+   ],
+   [
+    1792994400,
+    733
+   ],
+   [
+    1793080800,
+    739
+   ],
+   [
+    1793167200,
+    736
+   ],
+   [
+    1793253600,
+    736
+   ],
+   [
+    1793340000,
+    756
+   ],
+   [
+    1793426400,
+    761
+   ],
+   [
+    1793512800,
+    762
+   ],
+   [
+    1793599200,
+    759
+   ],
+   [
+    1793685600,
+    753
+   ],
+   [
+    1793772000,
+    750
+   ],
+   [
+    1793858400,
+    744
+   ],
+   [
+    1793944800,
+    742
+   ],
+   [
+    1794031200,
+    737
+   ],
+   [
+    1794117600,
+    737
+   ],
+   [
+    1794204000,
+    750
+   ],
+   [
+    1794290400,
+    744
+   ],
+   [
+    1794376800,
+    749
+   ],
+   [
+    1794463200,
+    759
+   ],
+   [
+    1794549600,
+    761
+   ],
+   [
+    1794636000,
+    765
+   ],
+   [
+    1794722400,
+    764
+   ],
+   [
+    1794808800,
+    765
+   ],
+   [
+    1794895200,
+    672
+   ],
+   [
+    1794981600,
+    670
+   ],
+   [
+    1795068000,
+    758
+   ],
+   [
+    1795154400,
+    765
+   ],
+   [
+    1795240800,
+    752
+   ],
+   [
+    1795327200,
+    768
+   ],
+   [
+    1795413600,
+    769
+   ],
+   [
+    1795500000,
+    646
+   ],
+   [
+    1795586400,
+    622
+   ],
+   [
+    1795672800,
+    671
+   ],
+   [
+    1795759200,
+    639
+   ],
+   [
+    1795845600,
+    639
+   ],
+   [
+    1795932000,
+    688
+   ],
+   [
+    1796018400,
+    687
+   ],
+   [
+    1796104800,
+    690
+   ],
+   [
+    1796191200,
+    648
+   ],
+   [
+    1796277600,
+    641
+   ],
+   [
+    1796364000,
+    776
+   ],
+   [
+    1796450400,
+    775
+   ],
+   [
+    1796536800,
+    778
+   ],
+   [
+    1796623200,
+    772
+   ],
+   [
+    1796709600,
+    775
+   ],
+   [
+    1796796000,
+    792
+   ],
+   [
+    1796882400,
+    793
+   ],
+   [
+    1796968800,
+    795
+   ],
+   [
+    1797055200,
+    800
+   ],
+   [
+    1797141600,
+    808
+   ],
+   [
+    1797228000,
+    800
+   ],
+   [
+    1797314400,
+    800
+   ],
+   [
+    1797400800,
+    803
+   ],
+   [
+    1797487200,
+    790
+   ],
+   [
+    1797573600,
+    790
+   ],
+   [
+    1797660000,
+    812
+   ],
+   [
+    1797746400,
+    811
+   ],
+   [
+    1797832800,
+    815
+   ]
+  ]
+ },
+ "airports": [
+  {
+   "departure": [
+    {
+     "airport": {
+      "id": "GDL",
+      "name": "Guadalajara International Airport"
+     },
+     "city": "Guadalajara",
+     "country": "Mexico",
+     "country_code": "MX",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQW4_ZFOhJgfvfVa15o84tpq8RmzUwgtxEYso2B1qaH1W5rcXIakD1bWhnsLU-5L15ViDxg9E9yQu1Vw",
+     "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcScPyrCzgDCQvt-Qw2uwM8FxkvUn6n-j9HrfMJpE9bY0HR4S0rRUqF6RUQje8UaK-diAGch8EYJwQahSsqXPdUR6L_VTqHlO969qAUgvgs"
+    }
+   ],
+   "arrival": [
+    {
+     "airport": {
+      "id": "MAD",
+      "name": "Adolfo Suárez Madrid-Barajas Airport"
+     },
+     "city": "Madrid",
+     "country": "Spain",
+     "country_code": "ES",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmeVXVi8Qf2opkC-xAX9Z8sqmXLNnCUyEBCH7lY9Du60ePIdqYcgUv_X08z5SxkepA5VBR3iRIMf2cRQ",
+     "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQE3EB-Tm8oy6YFOIxbhJY-zUj5c54BiVwOKamJRAcogeUidKas9ZrofZJVWQSiCADP_jfvrpPYRJ2PM3p1Sv_lzWcdo4ph1bLVdvASdA"
+    }
+   ]
+  },
+  {
+   "departure": [
+    {
+     "airport": {
+      "id": "MAD",
+      "name": "Adolfo Suárez Madrid-Barajas Airport"
+     },
+     "city": "Madrid",
+     "country": "Spain",
+     "country_code": "ES",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmeVXVi8Qf2opkC-xAX9Z8sqmXLNnCUyEBCH7lY9Du60ePIdqYcgUv_X08z5SxkepA5VBR3iRIMf2cRQ",
+     "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQE3EB-Tm8oy6YFOIxbhJY-zUj5c54BiVwOKamJRAcogeUidKas9ZrofZJVWQSiCADP_jfvrpPYRJ2PM3p1Sv_lzWcdo4ph1bLVdvASdA"
+    }
+   ],
+   "arrival": [
+    {
+     "airport": {
+      "id": "GDL",
+      "name": "Guadalajara International Airport"
+     },
+     "city": "Guadalajara",
+     "country": "Mexico",
+     "country_code": "MX",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQW4_ZFOhJgfvfVa15o84tpq8RmzUwgtxEYso2B1qaH1W5rcXIakD1bWhnsLU-5L15ViDxg9E9yQu1Vw",
+     "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcScPyrCzgDCQvt-Qw2uwM8FxkvUn6n-j9HrfMJpE9bY0HR4S0rRUqF6RUQje8UaK-diAGch8EYJwQahSsqXPdUR6L_VTqHlO969qAUgvgs"
+    }
+   ]
+  }
+ ]
+}

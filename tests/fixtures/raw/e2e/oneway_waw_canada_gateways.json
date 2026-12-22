@@ -1,0 +1,854 @@
+{
+ "search_metadata": {
+  "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAho5EgoyMDI3LTAyLTEwagcIARIDV0FXcgcIARIDWVlacgcIARIDWVZScgcIARIDWVVMcgcIARIDWVlDQAFIAWoCEAFwAZgBAg&tfu=EgIIAQ"
+ },
+ "search_parameters": {
+  "engine": "google_flights",
+  "hl": "en",
+  "gl": "us",
+  "type": "2",
+  "departure_id": "WAW",
+  "arrival_id": "YYZ,YVR,YUL,YYC",
+  "outbound_date": "2027-02-10",
+  "bags": 1,
+  "currency": "EUR"
+ },
+ "best_flights": [
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Warsaw Chopin Airport",
+      "id": "WAW",
+      "time": "2027-02-10 12:45"
+     },
+     "arrival_airport": {
+      "name": "Heathrow Airport",
+      "id": "LHR",
+      "time": "2027-02-10 14:40"
+     },
+     "duration": 175,
+     "airplane": "Airbus A319",
+     "airline": "British Airways",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+     "travel_class": "Economy",
+     "flight_number": "BA 845",
+     "ticket_also_sold_by": [
+      "American"
+     ],
+     "legroom": "29 in",
+     "extensions": [
+      "Below average legroom (29 in)",
+      "In-seat USB outlet",
+      "Carbon emissions estimate: 185 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Heathrow Airport",
+      "id": "LHR",
+      "time": "2027-02-10 17:15"
+     },
+     "arrival_airport": {
+      "name": "Toronto Pearson International Airport",
+      "id": "YYZ",
+      "time": "2027-02-10 20:15"
+     },
+     "duration": 480,
+     "airplane": "Airbus A350",
+     "airline": "British Airways",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+     "travel_class": "Economy",
+     "flight_number": "BA 99",
+     "ticket_also_sold_by": [
+      "American"
+     ],
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 451 kg"
+     ]
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 155,
+     "name": "Heathrow Airport",
+     "id": "LHR"
+    }
+   ],
+   "total_duration": 810,
+   "carbon_emissions": {
+    "this_flight": 638000
+   },
+   "price": 436,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+   "booking_token": "WyJDalJJWmpKc1l6Wk5RbGM1V0ZGQlFXMU1ZbmRDUnkwdExTMHRMUzF2YTNSdk9TMXVNa0ZCUVVGQlIzTndhbVZKVEZKc1pGTkJFZ3BDUVRnME5YeENRVGs1R2dzSXpOUUNFQUlhQTBWVlVqZ2NjTExzQWc9PSIsW1siV0FXIiwiMjAyNy0wMi0xMCIsIkxIUiIsbnVsbCwiQkEiLCI4NDUiXSxbIkxIUiIsIjIwMjctMDItMTAiLCJZWVoiLG51bGwsIkJBIiwiOTkiXV1d"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Warsaw Chopin Airport",
+      "id": "WAW",
+      "time": "2027-02-10 06:05"
+     },
+     "arrival_airport": {
+      "name": "Amsterdam Airport Schiphol",
+      "id": "AMS",
+      "time": "2027-02-10 08:15"
+     },
+     "duration": 130,
+     "airplane": "Boeing 737",
+     "airline": "KLM",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KL.png",
+     "travel_class": "Economy",
+     "flight_number": "KL 1310",
+     "ticket_also_sold_by": [
+      "Delta"
+     ],
+     "legroom": "30 in",
+     "extensions": [
+      "Average legroom (30 in)",
+      "In-seat USB outlet",
+      "Carbon emissions estimate: 111 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Amsterdam Airport Schiphol",
+      "id": "AMS",
+      "time": "2027-02-10 13:30"
+     },
+     "arrival_airport": {
+      "name": "Toronto Pearson International Airport",
+      "id": "YYZ",
+      "time": "2027-02-10 15:40"
+     },
+     "duration": 490,
+     "airplane": "Boeing 787-10",
+     "airline": "KLM",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KL.png",
+     "travel_class": "Economy",
+     "flight_number": "KL 691",
+     "ticket_also_sold_by": [
+      "Delta"
+     ],
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat USB outlet",
+      "On-demand video",
+      "Carbon emissions estimate: 389 kg"
+     ]
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 315,
+     "name": "Amsterdam Airport Schiphol",
+     "id": "AMS"
+    }
+   ],
+   "total_duration": 935,
+   "carbon_emissions": {
+    "this_flight": 501000
+   },
+   "price": 490,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KL.png",
+   "booking_token": "WyJDalJJWmpKc1l6Wk5RbGM1V0ZGQlFXMU1ZbmRDUnkwdExTMHRMUzF2YTNSdk9TMXVNa0ZCUVVGQlIzTndhbVZKVEZKc1pGTkJFZ3hMVERFek1UQjhTMHcyT1RFYUN3aW4vZ0lRQWhvRFJWVlNPQnh3Z3BrRCIsW1siV0FXIiwiMjAyNy0wMi0xMCIsIkFNUyIsbnVsbCwiS0wiLCIxMzEwIl0sWyJBTVMiLCIyMDI3LTAyLTEwIiwiWVlaIixudWxsLCJLTCIsIjY5MSJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Warsaw Chopin Airport",
+      "id": "WAW",
+      "time": "2027-02-10 09:35"
+     },
+     "arrival_airport": {
+      "name": "Istanbul Airport",
+      "id": "IST",
+      "time": "2027-02-10 14:15"
+     },
+     "duration": 160,
+     "airplane": "Airbus A321neo",
+     "airline": "Turkish Airlines",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+     "travel_class": "Economy",
+     "flight_number": "TK 1266",
+     "legroom": "30 in",
+     "extensions": [
+      "Average legroom (30 in)",
+      "In-seat USB outlet",
+      "On-demand video",
+      "Carbon emissions estimate: 136 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Istanbul Airport",
+      "id": "IST",
+      "time": "2027-02-10 15:25"
+     },
+     "arrival_airport": {
+      "name": "Toronto Pearson International Airport",
+      "id": "YYZ",
+      "time": "2027-02-10 18:20"
+     },
+     "duration": 655,
+     "airplane": "Boeing 777",
+     "airline": "Turkish Airlines",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+     "travel_class": "Economy",
+     "flight_number": "TK 17",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 742 kg"
+     ]
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 70,
+     "name": "Istanbul Airport",
+     "id": "IST"
+    }
+   ],
+   "total_duration": 885,
+   "carbon_emissions": {
+    "this_flight": 879000
+   },
+   "price": 503,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+   "booking_token": "WyJDalJJWmpKc1l6Wk5RbGM1V0ZGQlFXMU1ZbmRDUnkwdExTMHRMUzF2YTNSdk9TMXVNa0ZCUVVGQlIzTndhbVZKVEZKc1pGTkJFZ3RVU3pFeU5qWjhWRXN4TnhvTENPbUlBeEFDR2dORlZWSTRISENpcEFNPSIsW1siV0FXIiwiMjAyNy0wMi0xMCIsIklTVCIsbnVsbCwiVEsiLCIxMjY2Il0sWyJJU1QiLCIyMDI3LTAyLTEwIiwiWVlaIixudWxsLCJUSyIsIjE3Il1dXQ=="
+  }
+ ],
+ "other_flights": [
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Warsaw Chopin Airport",
+      "id": "WAW",
+      "time": "2027-02-10 07:20"
+     },
+     "arrival_airport": {
+      "name": "Heathrow Airport",
+      "id": "LHR",
+      "time": "2027-02-10 09:25"
+     },
+     "duration": 185,
+     "airplane": "Airbus A320neo",
+     "airline": "British Airways",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+     "travel_class": "Economy",
+     "flight_number": "BA 851",
+     "ticket_also_sold_by": [
+      "Iberia",
+      "American"
+     ],
+     "legroom": "29 in",
+     "extensions": [
+      "Below average legroom (29 in)",
+      "Wi-Fi for a fee",
+      "In-seat USB outlet",
+      "Carbon emissions estimate: 135 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Heathrow Airport",
+      "id": "LHR",
+      "time": "2027-02-10 12:45"
+     },
+     "arrival_airport": {
+      "name": "Toronto Pearson International Airport",
+      "id": "YYZ",
+      "time": "2027-02-10 15:50"
+     },
+     "duration": 485,
+     "airplane": "Boeing 787",
+     "airline": "British Airways",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+     "travel_class": "Economy",
+     "flight_number": "BA 93",
+     "ticket_also_sold_by": [
+      "Iberia",
+      "American"
+     ],
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 468 kg"
+     ]
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 200,
+     "name": "Heathrow Airport",
+     "id": "LHR"
+    }
+   ],
+   "total_duration": 870,
+   "carbon_emissions": {
+    "this_flight": 604000
+   },
+   "price": 433,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+   "booking_token": "WyJDalJJWmpKc1l6Wk5RbGM1V0ZGQlFXMU1ZbmRDUnkwdExTMHRMUzF2YTNSdk9TMXVNa0ZCUVVGQlIzTndhbVZKVEZKc1pGTkJFZ3BDUVRnMU1YeENRVGt6R2dzSWhkSUNFQUlhQTBWVlVqZ2NjTlRwQWc9PSIsW1siV0FXIiwiMjAyNy0wMi0xMCIsIkxIUiIsbnVsbCwiQkEiLCI4NTEiXSxbIkxIUiIsIjIwMjctMDItMTAiLCJZWVoiLG51bGwsIkJBIiwiOTMiXV1d"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Warsaw Chopin Airport",
+      "id": "WAW",
+      "time": "2027-02-10 06:05"
+     },
+     "arrival_airport": {
+      "name": "Amsterdam Airport Schiphol",
+      "id": "AMS",
+      "time": "2027-02-10 08:15"
+     },
+     "duration": 130,
+     "airplane": "Boeing 737",
+     "airline": "KLM",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KL.png",
+     "travel_class": "Economy",
+     "flight_number": "KL 1310",
+     "ticket_also_sold_by": [
+      "Delta"
+     ],
+     "legroom": "30 in",
+     "extensions": [
+      "Average legroom (30 in)",
+      "In-seat USB outlet",
+      "Carbon emissions estimate: 111 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Amsterdam Airport Schiphol",
+      "id": "AMS",
+      "time": "2027-02-10 15:20"
+     },
+     "arrival_airport": {
+      "name": "Montréal-Pierre Elliott Trudeau International Airport",
+      "id": "YUL",
+      "time": "2027-02-10 17:15"
+     },
+     "duration": 475,
+     "airplane": "Airbus A330",
+     "airline": "KLM",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KL.png",
+     "travel_class": "Economy",
+     "flight_number": "KL 671",
+     "ticket_also_sold_by": [
+      "Delta"
+     ],
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat USB outlet",
+      "On-demand video",
+      "Carbon emissions estimate: 536 kg"
+     ]
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 425,
+     "name": "Amsterdam Airport Schiphol",
+     "id": "AMS"
+    }
+   ],
+   "total_duration": 1030,
+   "carbon_emissions": {
+    "this_flight": 648000
+   },
+   "price": 526,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KL.png",
+   "booking_token": "WyJDalJJWmpKc1l6Wk5RbGM1V0ZGQlFXMU1ZbmRDUnkwdExTMHRMUzF2YTNSdk9TMXVNa0ZCUVVGQlIzTndhbVZKVEZKc1pGTkJFZ3hMVERFek1UQjhTMHcyTnpFYUN3aWJtZ01RQWhvRFJWVlNPQnh3NzdZRCIsW1siV0FXIiwiMjAyNy0wMi0xMCIsIkFNUyIsbnVsbCwiS0wiLCIxMzEwIl0sWyJBTVMiLCIyMDI3LTAyLTEwIiwiWVVMIixudWxsLCJLTCIsIjY3MSJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Warsaw Chopin Airport",
+      "id": "WAW",
+      "time": "2027-02-10 19:00"
+     },
+     "arrival_airport": {
+      "name": "Aéroport de Paris-Charles de Gaulle",
+      "id": "CDG",
+      "time": "2027-02-10 21:45"
+     },
+     "duration": 165,
+     "airplane": "Airbus A318",
+     "airline": "Air France",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AF.png",
+     "travel_class": "Economy",
+     "flight_number": "AF 1347",
+     "legroom": "29 in",
+     "extensions": [
+      "Below average legroom (29 in)",
+      "Wi-Fi for a fee",
+      "In-seat USB outlet",
+      "Carbon emissions estimate: 170 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Aéroport de Paris-Charles de Gaulle",
+      "id": "CDG",
+      "time": "2027-02-11 10:30"
+     },
+     "arrival_airport": {
+      "name": "Montréal-Pierre Elliott Trudeau International Airport",
+      "id": "YUL",
+      "time": "2027-02-11 12:15"
+     },
+     "duration": 465,
+     "airplane": "Boeing 787",
+     "airline": "Air France",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AF.png",
+     "travel_class": "Economy",
+     "flight_number": "AF 342",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 384 kg"
+     ]
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 765,
+     "name": "Aéroport de Paris-Charles de Gaulle",
+     "id": "CDG"
+    }
+   ],
+   "total_duration": 1395,
+   "carbon_emissions": {
+    "this_flight": 555000
+   },
+   "price": 542,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AF.png",
+   "booking_token": "WyJDalJJWmpKc1l6Wk5RbGM1V0ZGQlFXMU1ZbmRDUnkwdExTMHRMUzF2YTNSdk9TMXVNa0ZCUVVGQlIzTndhbVZKVEZKc1pGTkJFZ3hCUmpFek5EZDhRVVl6TkRJYUN3aWpwd01RQWhvRFJWVlNPQnh3N01RRCIsW1siV0FXIiwiMjAyNy0wMi0xMCIsIkNERyIsbnVsbCwiQUYiLCIxMzQ3Il0sWyJDREciLCIyMDI3LTAyLTExIiwiWVVMIixudWxsLCJBRiIsIjM0MiJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Warsaw Chopin Airport",
+      "id": "WAW",
+      "time": "2027-02-10 12:45"
+     },
+     "arrival_airport": {
+      "name": "Heathrow Airport",
+      "id": "LHR",
+      "time": "2027-02-10 14:40"
+     },
+     "duration": 175,
+     "airplane": "Airbus A319",
+     "airline": "British Airways",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+     "travel_class": "Economy",
+     "flight_number": "BA 845",
+     "ticket_also_sold_by": [
+      "American"
+     ],
+     "legroom": "29 in",
+     "extensions": [
+      "Below average legroom (29 in)",
+      "In-seat USB outlet",
+      "Carbon emissions estimate: 185 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Heathrow Airport",
+      "id": "LHR",
+      "time": "2027-02-10 16:45"
+     },
+     "arrival_airport": {
+      "name": "Montréal-Pierre Elliott Trudeau International Airport",
+      "id": "YUL",
+      "time": "2027-02-10 19:15"
+     },
+     "duration": 450,
+     "airplane": "Boeing 787",
+     "airline": "British Airways",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+     "travel_class": "Economy",
+     "flight_number": "BA 95",
+     "ticket_also_sold_by": [
+      "American"
+     ],
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 439 kg"
+     ]
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 125,
+     "name": "Heathrow Airport",
+     "id": "LHR"
+    }
+   ],
+   "total_duration": 750,
+   "carbon_emissions": {
+    "this_flight": 625000
+   },
+   "price": 566,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+   "booking_token": "WyJDalJJWmpKc1l6Wk5RbGM1V0ZGQlFXMU1ZbmRDUnkwdExTMHRMUzF2YTNSdk9TMXVNa0ZCUVVGQlIzTndhbVZKVEZKc1pGTkJFZ3BDUVRnME5YeENRVGsxR2dzSXpya0RFQUlhQTBWVlVqZ2NjTHZZQXc9PSIsW1siV0FXIiwiMjAyNy0wMi0xMCIsIkxIUiIsbnVsbCwiQkEiLCI4NDUiXSxbIkxIUiIsIjIwMjctMDItMTAiLCJZVUwiLG51bGwsIkJBIiwiOTUiXV1d"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Warsaw Chopin Airport",
+      "id": "WAW",
+      "time": "2027-02-10 07:20"
+     },
+     "arrival_airport": {
+      "name": "Heathrow Airport",
+      "id": "LHR",
+      "time": "2027-02-10 09:25"
+     },
+     "duration": 185,
+     "airplane": "Airbus A320neo",
+     "airline": "British Airways",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+     "travel_class": "Economy",
+     "flight_number": "BA 851",
+     "ticket_also_sold_by": [
+      "Iberia"
+     ],
+     "legroom": "29 in",
+     "extensions": [
+      "Below average legroom (29 in)",
+      "Wi-Fi for a fee",
+      "In-seat USB outlet",
+      "Carbon emissions estimate: 135 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Heathrow Airport",
+      "id": "LHR",
+      "time": "2027-02-10 17:05"
+     },
+     "arrival_airport": {
+      "name": "Vancouver International Airport",
+      "id": "YVR",
+      "time": "2027-02-10 19:50"
+     },
+     "duration": 585,
+     "airplane": "Airbus A350",
+     "airline": "British Airways",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+     "travel_class": "Economy",
+     "flight_number": "BA 85",
+     "ticket_also_sold_by": [
+      "Iberia"
+     ],
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 548 kg"
+     ]
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 460,
+     "name": "Heathrow Airport",
+     "id": "LHR"
+    }
+   ],
+   "total_duration": 1230,
+   "carbon_emissions": {
+    "this_flight": 683000
+   },
+   "price": 639,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+   "booking_token": "WyJDalJJWmpKc1l6Wk5RbGM1V0ZGQlFXMU1ZbmRDUnkwdExTMHRMUzF2YTNSdk9TMXVNa0ZCUVVGQlIzTndhbVZKVEZKc1pGTkJFZ3BDUVRnMU1YeENRVGcxR2dzSS9QSURFQUlhQTBWVlVqZ2NjT3FWQkE9PSIsW1siV0FXIiwiMjAyNy0wMi0xMCIsIkxIUiIsbnVsbCwiQkEiLCI4NTEiXSxbIkxIUiIsIjIwMjctMDItMTAiLCJZVlIiLG51bGwsIkJBIiwiODUiXV1d"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Warsaw Chopin Airport",
+      "id": "WAW",
+      "time": "2027-02-10 06:35"
+     },
+     "arrival_airport": {
+      "name": "Aéroport de Paris-Charles de Gaulle",
+      "id": "CDG",
+      "time": "2027-02-10 09:20"
+     },
+     "duration": 165,
+     "airplane": "Airbus A220-300 Passenger",
+     "airline": "Air France",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AF.png",
+     "travel_class": "Economy",
+     "flight_number": "AF 1247",
+     "legroom": "30 in",
+     "extensions": [
+      "Average legroom (30 in)",
+      "In-seat USB outlet",
+      "Carbon emissions estimate: 158 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Aéroport de Paris-Charles de Gaulle",
+      "id": "CDG",
+      "time": "2027-02-10 10:30"
+     },
+     "arrival_airport": {
+      "name": "Montréal-Pierre Elliott Trudeau International Airport",
+      "id": "YUL",
+      "time": "2027-02-10 12:15"
+     },
+     "duration": 465,
+     "airplane": "Boeing 787",
+     "airline": "Air France",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AF.png",
+     "travel_class": "Economy",
+     "flight_number": "AF 342",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 384 kg"
+     ]
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 70,
+     "name": "Aéroport de Paris-Charles de Gaulle",
+     "id": "CDG"
+    }
+   ],
+   "total_duration": 700,
+   "carbon_emissions": {
+    "this_flight": 543000
+   },
+   "price": 667,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AF.png",
+   "booking_token": "WyJDalJJWmpKc1l6Wk5RbGM1V0ZGQlFXMU1ZbmRDUnkwdExTMHRMUzF2YTNSdk9TMXVNa0ZCUVVGQlIzTndhbVZKVEZKc1pGTkJFZ3hCUmpFeU5EZDhRVVl6TkRJYUN3akppQVFRQWhvRFJWVlNPQnh3K0t3RSIsW1siV0FXIiwiMjAyNy0wMi0xMCIsIkNERyIsbnVsbCwiQUYiLCIxMjQ3Il0sWyJDREciLCIyMDI3LTAyLTEwIiwiWVVMIixudWxsLCJBRiIsIjM0MiJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Warsaw Chopin Airport",
+      "id": "WAW",
+      "time": "2027-02-10 17:00"
+     },
+     "arrival_airport": {
+      "name": "Toronto Pearson International Airport",
+      "id": "YYZ",
+      "time": "2027-02-10 20:35"
+     },
+     "duration": 575,
+     "airplane": "Boeing 787",
+     "airline": "LOT",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LO.png",
+     "travel_class": "Economy",
+     "flight_number": "LO 45",
+     "legroom": "32 in",
+     "extensions": [
+      "Above average legroom (32 in)",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 530 kg"
+     ]
+    }
+   ],
+   "total_duration": 575,
+   "carbon_emissions": {
+    "this_flight": 530000
+   },
+   "price": 724,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LO.png",
+   "booking_token": "WyJDalJJWmpKc1l6Wk5RbGM1V0ZGQlFXMU1ZbmRDUnkwdExTMHRMUzF2YTNSdk9TMXVNa0ZCUVVGQlIzTndhbVZKVEZKc1pGTkJFZ1JNVHpRMUdnc0lxYlVFRUFJYUEwVlZVamdjY09uY0JBPT0iLFtbIldBVyIsIjIwMjctMDItMTAiLCJZWVoiLG51bGwsIkxPIiwiNDUiXV1d"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Warsaw Chopin Airport",
+      "id": "WAW",
+      "time": "2027-02-10 13:30"
+     },
+     "arrival_airport": {
+      "name": "Munich International Airport",
+      "id": "MUC",
+      "time": "2027-02-10 15:05"
+     },
+     "duration": 95,
+     "airplane": "Airbus A319",
+     "airline": "Lufthansa",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png",
+     "travel_class": "Economy",
+     "flight_number": "LH 1613",
+     "ticket_also_sold_by": [
+      "Air Canada"
+     ],
+     "legroom": "30 in",
+     "extensions": [
+      "Average legroom (30 in)",
+      "Wi-Fi for a fee",
+      "Carbon emissions estimate: 120 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Munich International Airport",
+      "id": "MUC",
+      "time": "2027-02-10 16:05"
+     },
+     "arrival_airport": {
+      "name": "Montréal-Pierre Elliott Trudeau International Airport",
+      "id": "YUL",
+      "time": "2027-02-10 18:20"
+     },
+     "duration": 495,
+     "airplane": "Airbus A350",
+     "airline": "Lufthansa",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png",
+     "travel_class": "Economy",
+     "flight_number": "LH 474",
+     "ticket_also_sold_by": [
+      "Air Canada"
+     ],
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat USB outlet",
+      "On-demand video",
+      "Carbon emissions estimate: 503 kg"
+     ]
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 60,
+     "name": "Munich International Airport",
+     "id": "MUC"
+    }
+   ],
+   "total_duration": 650,
+   "carbon_emissions": {
+    "this_flight": 624000
+   },
+   "price": 989,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png",
+   "booking_token": "WyJDalJJWmpKc1l6Wk5RbGM1V0ZGQlFXMU1ZbmRDUnkwdExTMHRMUzF2YTNSdk9TMXVNa0ZCUVVGQlIzTndhbVZKVEZKc1pGTkJFZ3hNU0RFMk1UTjhURWcwTnpRYUN3aXRoQVlRQWhvRFJWVlNPQnh3cUxvRyIsW1siV0FXIiwiMjAyNy0wMi0xMCIsIk1VQyIsbnVsbCwiTEgiLCIxNjEzIl0sWyJNVUMiLCIyMDI3LTAyLTEwIiwiWVVMIixudWxsLCJMSCIsIjQ3NCJdXV0="
+  }
+ ],
+ "airports": [
+  {
+   "departure": [
+    {
+     "airport": {
+      "id": "WAW",
+      "name": "Warsaw Chopin Airport"
+     },
+     "city": "Warsaw",
+     "country": "Poland",
+     "country_code": "PL",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHx25TjZC37XYjd35zw7q_e_LkTtU5W8UU5aNruIEFZ8jijgQfjKJekztMYYqNnWAaSzk5IOJCZwpmhg",
+     "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpYgCZaR1AQIUNfZw69CxHGT2OB0VmzHyYCmfyHLlH1lJ2D1OlspuNu2uN7sK40UqPj5Z_kAZhiUpZUUYlMqsL3_cZdxPEjp86EGSCGi4"
+    }
+   ],
+   "arrival": [
+    {
+     "airport": {
+      "id": "YYZ",
+      "name": "Toronto Pearson International Airport"
+     },
+     "city": "Toronto",
+     "country": "Canada",
+     "country_code": "CA",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWPEoHJ9ZdKzv94rrhqqT-m_aOLtacPBnX8s8Fd4GzxCQ8BmgveJ72xmyMfMSLarPprt6XrklbwK-_tw",
+     "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGhv7dw8LBbMsCv9kv586cMlQBryS9N16uYov7WUD7Mbc1QBEkyd7o1Tf1013cK2ZjzDJu2uYY3WF5w-iQkYUeu4tKg9DR1vjDtJ9vRcA"
+    },
+    {
+     "airport": {
+      "id": "YVR",
+      "name": "Vancouver International Airport"
+     },
+     "city": "Vancouver",
+     "country": "Canada",
+     "country_code": "CA",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtft0K2RmnxQbt93QbyhQnvp9Q-SsXxQL3VfCw4yC5iD6aX0WsT_6560p6Sgys_azC6FAbVPzkBfaIug",
+     "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8fOAQZqIb_SLNL3yYCPFSIWueL8QsSHGCjlCwr_NAN-noGKoqOy868DelgworWZygN2JU21ef8hzjluj4fb5oFXDpUpSjHoZhJ1ejf0g"
+    },
+    {
+     "airport": {
+      "id": "YUL",
+      "name": "Montréal-Pierre Elliott Trudeau International Airport"
+     },
+     "city": "Montreal",
+     "country": "Canada",
+     "country_code": "CA",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSV-jgHeKWiZZARo4RWVeDxud0Bn4JKzNUI7FB9VO8rTt_Xm7Pxeb_9Q3o_AppFgXT3RyGnXRrEU3gYGw",
+     "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGAYnYZKDjI-UKGjLTmwfJ1LMRi-hlWrnymGcBufzcSzyYHY2gJx9BWznHzEBwueFDtgbz1oPPCaVW6rJfhquT9JU1326cev3x08tYxjI"
+    },
+    {
+     "airport": {
+      "id": "YYC",
+      "name": "Calgary International Airport"
+     },
+     "city": "Calgary",
+     "country": "Canada",
+     "country_code": "CA",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnbI1qnmtoKvADY_RfdyFE6GMa7_zaolVuF3-Y4GJuKPIQmaNhk-RDVtxZSKraolDJOV9VUHq-1eb_dQ",
+     "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrx0GkXNz2TxIHEG5MJiXM5iBk1d2Pwx4et929v8QiRhyjmFGxeNrY9W_kxJAydw2Y2ONIN85TJvjcDQAhqZVRIYi6o4ITUKVC_UKacEc"
+    }
+   ]
+  }
+ ]
+}

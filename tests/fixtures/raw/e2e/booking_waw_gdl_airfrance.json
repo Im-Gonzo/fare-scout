@@ -1,0 +1,173 @@
+{
+ "search_metadata": {
+  "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhqAARIKMjAyNy0wMi0xMCIgCgNXQVcSCjIwMjctMDItMTAaA0NERyoCQUYyBDEwNDciHQoDQ0RHEgoyMDI3LTAyLTEwGgNNRVgqAkFNMgE0Ih8KA01FWBIKMjAyNy0wMi0xMRoDR0RMKgJBTTIDMjAwagcIARIDV0FXcgcIARIDR0RMQAFIAXABmAEC&tfu=EgIIAQ"
+ },
+ "search_parameters": {
+  "engine": "google_flights",
+  "hl": "en",
+  "gl": "us",
+  "type": "2",
+  "departure_id": "WAW",
+  "arrival_id": "GDL",
+  "outbound_date": "2027-02-10",
+  "booking_token": "WyJDalJJYm1FMFdtaElZWG81YlhOQlFWQm1aMUZDUnkwdExTMHRMWEJtWW1reU5TMXVNa0ZCUVVGQlIzTndabE5WUWpseFZ6aEJFaEJCUmpFd05EZDhRVTAwZkVGTk1qQXdHZ3NJdzhRREVBSWFBMFZWVWpnY2NLWGtBdz09IixbWyJXQVciLCIyMDI3LTAyLTEwIiwiQ0RHIixudWxsLCJBRiIsIjEwNDciXSxbIkNERyIsIjIwMjctMDItMTAiLCJNRVgiLG51bGwsIkFNIiwiNCJdLFsiTUVYIiwiMjAyNy0wMi0xMSIsIkdETCIsbnVsbCwiQU0iLCIyMDAiXV1d",
+  "currency": "EUR"
+ },
+ "selected_flights": [
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Warsaw Chopin Airport",
+      "id": "WAW",
+      "time": "2027-02-10 17:25"
+     },
+     "arrival_airport": {
+      "name": "Aéroport de Paris-Charles de Gaulle",
+      "id": "CDG",
+      "time": "2027-02-10 20:00"
+     },
+     "duration": 155,
+     "airplane": "Airbus A220-300 Passenger",
+     "airline": "Air France",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AF.png",
+     "travel_class": "Economy",
+     "flight_number": "AF 1047",
+     "ticket_also_sold_by": [
+      "Aeromexico"
+     ],
+     "legroom": "30 in",
+     "extensions": [
+      "Average legroom (30 in)",
+      "In-seat USB outlet",
+      "Carbon emissions estimate: 158 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Aéroport de Paris-Charles de Gaulle",
+      "id": "CDG",
+      "time": "2027-02-10 23:00"
+     },
+     "arrival_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-11 04:20"
+     },
+     "duration": 740,
+     "airplane": "Boeing 787",
+     "airline": "Aeromexico",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AM.png",
+     "travel_class": "Economy",
+     "flight_number": "AM 4",
+     "ticket_also_sold_by": [
+      "Air France"
+     ],
+     "legroom": "32 in",
+     "extensions": [
+      "Above average legroom (32 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 648 kg"
+     ],
+     "overnight": true
+    },
+    {
+     "departure_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-11 06:01"
+     },
+     "arrival_airport": {
+      "name": "Guadalajara International Airport",
+      "id": "GDL",
+      "time": "2027-02-11 07:46"
+     },
+     "duration": 105,
+     "airplane": "Boeing 737MAX 9 Passenger",
+     "airline": "Aeromexico",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AM.png",
+     "travel_class": "Economy",
+     "flight_number": "AM 200",
+     "ticket_also_sold_by": [
+      "Air France"
+     ],
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 58 kg"
+     ]
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 180,
+     "name": "Aéroport de Paris-Charles de Gaulle",
+     "id": "CDG"
+    },
+    {
+     "duration": 101,
+     "name": "Mexico City International Airport Benito Juárez",
+     "id": "MEX"
+    }
+   ],
+   "total_duration": 1281,
+   "carbon_emissions": {
+    "this_flight": 866000,
+    "typical_for_this_route": 916000,
+    "difference_percent": -5
+   },
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png"
+  }
+ ],
+ "baggage_prices": {
+  "together": [
+   "1 free carry-on",
+   "1st checked bag free"
+  ]
+ },
+ "booking_options": [
+  {
+   "together": {
+    "book_with": "Air France",
+    "airline": true,
+    "airline_logos": [
+     "https://www.gstatic.com/flights/airline_logos/70px/AF.png"
+    ],
+    "marketed_as": [
+     "AF 1047",
+     "AF 8099",
+     "AF 8142"
+    ],
+    "price": 1417,
+    "local_prices": [
+     {
+      "currency": "PLN",
+      "price": 6267
+     }
+    ],
+    "baggage_prices": [
+     "1 free carry-on",
+     "1st checked bag free"
+    ],
+    "booking_request": {
+     "url": "https://www.google.com/travel/clk/f",
+     "post_data": "u=ABtZKS7mm18G-weLdXbjPu_TOUxIPSphBeHVapW1Zfh5JgaYZW-vr3ycv1J_pcpt8DI3AoBHPhQSKcEdnE4-xIwNrwyHfZLLrcCwpc6ojbx_pObEHWqMaSc-dX8UR2o4Mp8LA8bsXudjznGitMF67aiqLbudluCQbuByykO18Q8YiTPARxzjnUtHb6bznBDD1h8Z0t1hxWCBiMZgRKf0HDSnvMZCHAgSOLqwahX11Jr_c6Vz4GL1iQuT86jVWpHDWr1fHL_H4QdRBuxS66q8P9pyYv48vABF0X3ydymiEXinjaJzNfj27PLBZN23VygJcvbO_sf7ZqOLYXLR9loH1qo1XphAZsc0q9zsaCUnqakXCW2fNicpjSUE4oEaB0XN3cdR5VsVntYo0MPEx7E6_kmdVfHrGDqOq1cr8fBybQfpd3EF7hkBUK0ZpaZH3OzVVMRGXN1-8cYno99bu8RL-kOyEsQVjWC1KiqFE2c_StvSjRpKxl6bDKchqNZbyr-LMrQUYEUdEpFtzftJJny1P3-htAbrdBPKu0moEXLDbSR9FIL2sd_UTeUfNi8gdWlMCMAbBc11zYNVOOmbwt_wXgkcT-UBXAJyT9_FlntXAqHhUXZMVYCi7zrvGNaF2Pm5s8VOxCDwHFkMOzT_18c95dZeah40Zd29vpYdpETWfBqeSMLtPApMwUSdvXCN34-0F6XTkqn74FPO7oxiuEqY6hxmMMZn2xG2-xtNhDYDtGsIKUt4ge7ALmyNOqnW1RZGJp75UFE7gzIjW0jXpXZozu8SLm2fEv_j_BvHi7MuSY6jmAH5YeKJPletB3rAp5ZK842T-YHDhQrSO5gnB4Q5hU71P6RDQBR5xPTJvBQc3e_ZcnJHfdRePvmKtFz08CX5VmcNTL6O4SMZlUk5GKC-oBm0xN8ctFlcl9_WpnXMVvIW2MXeSrmai-MydPyFfW7eRRIPMvq5pGGTKRiX7lbkCvT5fq-uJzrXpE-gEEL4zdZ6A5JDg253S0iDrU3fNC_7B-NuKhcX-UpR91rKBfF_rtIR1ThD6uv572VdSEmEICx4xI48jFMMU-eKhHptxtbdrlJYginzY_KE6tG_1a50P6wuuf208M4MnNJkc-sh3zrqeno4qRZDYRL0Nd9k56-CpS0oNzAxC-WweOcquGrTY0jACOcyJGhPTcsME-tnwLRL6Z-tHIE9r_vN1LlpFMJVfJ3fael45aTZH1Yr2w-9TWYnIgpBAynJLDwm1nfZQJlhIAwERFAtLYZB_qHTTfEYQTtgH4qlh4uyW7C7ATqwITi54bYkrNL_lnxSOaU8Xi73mFVG7v2OZfwT5dE_gKNA6CqV6CO2x8vlpmKeyBCOk8KseFwa7snqG2iveD7FmHaTmQrk52qQLz032f9jI3wO0DUua9mS6JRdhnUpzx7x6iVv67iEjKzrfcCwiwirqHKlASHHCw8DAG7A9LM_r93bDFQbNTRTNyRZhcNMJKZahL2IUTo5QdkTrOWVhgK1fwFt7nTHuWU4nvKR0OSeG9x-q6dFAZtbBG-Q9e4PmxtyOpuvxkN1SSMQ_LOZo1djcUavVqjD2TQVhoEsO1LGg-rUMLHnExchMKcGCBm5Xurkb72v3Rsm1JCg9pTZS4nyKNSGJUM860g0UBgec-ZZfm3h8aGaa0G1kRhUqk1NTgai8kLEiUY3Fq8xJw-KaUpW7jZq_lIa23uULWSl43qaJdhbITqq1krApGGnIlKPLoaMbDdoy63w8MaO7nqzSaqVcdFt3ZKE4O7PWxr7hxbJN5Y411VFQguPs-CYP1IO42i9lq2YNRtQX79xJ0ZlqqQImi6cqivuwIpkzZW5VU76a5BnCdtwlrt1rcgFzS5Fig1OS5f8QEzbvHvafmNuj8U8I39kMYD2sXg9rbn6OABWmZMsEcoTxNMFI_D3YvyXrxmLcSCYB3nYO6IF8wvZMrE83BL2vGaFa7vcJPPDRhr-el4oO7vwLNlfPAR2PWZdbkWh_u39wVwyVbh_ltyp2DIu18YAc0m8wb2NqOw7bBOhSTq8VU6sepy6egVlOxPVjmRrVn7JrSn5SB_JOHusp7zrcy_2gM38U_asN1Q5ft2gU2_ErLNDI7U9Y8OEUUAQV0_YNLZweC9d9CB-3nb7zNFJjABABnmUuwm-0ceGCx2M4NfC--WTi1uSS4D0ZIFTFPVRBnB1AoVdU4OsGO_SYWRWw9TAkeCIT8gMbg8kkJcPt7Kn2ijrPGyqAb7GsBr7Wx5p1TmZ8O1NiRlqHT3zrv3Q5zsOhw2nzqgCwwcZU-Lqv2u8ckkpXee-uqXo05NXN3hwQTxInCj63XJT3xZ1_pgzUd33o4lX0KryUiiNN3FH6vA-8QClxiKNEEvkrHDlzqJKO2uocDKYWTk0CAkq4WG16RWSliPF1yZKOO8zidVR0decgelazKebCcerQa6T3dnLXJNjClXtA7N9JFJYrYy15b64enazEVpVzvZHq_uS5Cm57ZSCk3i6B2ibYh0BsGMv7UdxaCAO25IJk6VPauvx8ld_BsRBP2wbxnS6NtExRhzEOaifdYsKRxS6L9fQmipvZKnasSaX3JKR-k-tW6FX1Q6x4CSbCr1ScJ1aBwRmdJMeQls0DA2luJsT8JVDehjn5hRQXC2yOkMCP3QopN35SKd3vq4e-pxH5P4YyDNDMY2FCDtEQuXN7PkMa69W14s5B5L7Png3izuCNz2pnlnd5oQ2UK-PFwYAFvfYMSNpMw_IRXVq5h7702RuV7lRXrHX5FRgcifgwM1z1Gh26FBgnyjZATZcATtnqfknVbWtUNaIoch9L9J8dcHeP1hRc1P3D6FuWX0H_3xFsz4xPZuBZyafKXHPJtp96dupkd2bzPsBlln77rigXUQNBCKdrbtxyBQVnMXFazpYDZLsiWdUys_UaxQmIc_4e3QlDzfE56zmWJD8lG6Wm492JOf8hojzwcQTxzvgC9ed3RAoTVn57NtpLDpIsSrkBe-2m8LupZLVyCW6AsOG5O93PoYcEFuencZa96VTS-DCdyu_I-1N6JReM7YnKXD1GwAVYDoIBFLgnlCTQx3SJja7H-2hpV6NSRVpbUZewaKtb96EMEDmS5eQDFIoN-vCswibsSsuf5bfbh-DOYao7TyME0sA8rWCi9vwYfcToT_OwRvjdP12PaisS7MwSlrQy1FQAPdlW757PyeBE9d_VYoHC_ovMMcLK7C27M3o5GGCn-lss-_gGwV1Bma6PAFxTcb2VKWwtm6ulvjZL90h7rcTEYITwck3S4xV3eJwWnOd3049yd7UowdrhM7zSUYynJVp3e5jKU7D7S3X3IsnxyVeq-V460ONS_8wNBVv-DYCvhcLl9-8FrhCMiOTnhYEuI_GspMlFNsAOmRerDM8aZwFy-hLlvyKqrtQmaxA_fkiAG212L4YVPAZhDeDn0h9cP4ZEpeBwvRyel7bU2YCznKvPV163xGkOYlcx1kquMNaW3yTmzML0sgebHUr2RgfJ_zyZzqRaRWgrRQfcIQxOquJE9yJDDrry51LLayzNCVDsYPpzW0mRd7TloiIxZtCBZ-RKhFua_eJy68lUF8VRCDrAYEBjF7HfIwPxDrUhiIwk3s0BCAAg_fXFcDABsT9PFzbpZ5FLnstHcHfmyazJ9V4DhArUa38a4EIbLdxjvZpVn2Q86aak9NA-DvXliPSZWOMzODMPanE2wxtX3Y0B3iBOk4EfTX3g1rLdfd62dv0KjOi-61S1J0kh8VTY6i9GeClzy1V3J__8EAyBKb_w9SNgJyzTNL8gw8JGIPiVyAtyi2RjIztkAdhNHNPdWdm6D2VPugPldNvqjMPz07kp0GgpSUE0k3GLiQlBJDvyfJnCZ0izc3EPz7d6PXTKz56iT9IKGtl2m6fucA75ZcNs7WzWaRgsWLf8No6fTwUrKmBtqTo8Lf45zY7yLxKdUG456ZBWAhvIzu_1QrokA-2yvI9hTIhzEUU9HRomAwYtnZN0L7kepmi0h11DxjMYqPNt3Qz6f4W2W7t0XMlYO5jSybuDad5oIzzJviiFDNwmVyIQrMCEKCptoGEsKwNsO2udEDLupgoYYLOxlTlR0n-sECvtXFWyDRe6-JWzzYqu0aH-AIXqukBvrD3o0i00QHBcUYPJ3VyMQLWBx5whSJkak8Sbg41hO7OgxNV9dN9ppSLu-zQO0tzwF6qYnceD_L5jpCEkrHA79GuPJ-_3xbZNV3tu83x6TBTeUsRyVVZdGrXXet_zQ_jIgNegHLlkYXCZKiZ6KVH8hWZcOwVD4sXdEFCCIFWLRnHqh4eD6Tk5woi48R9P6Ty0Y5P9J9FYt7CrRAzn_uBLgdGWl80NZoXTk1QvM1IW0opAnV_siVk-7gRBtKGTtGAUeaEnriF5IdjABHaAm2Ezlav4iGIF7TSoPy40o_MYx20CUzYYT2uaoTo_t8PGSXEXMTozSzMcgnW96lp0yTdCzXd1Wmfcfft2Rs9_G3FHpGR3h00SYM85jf496S4vWbNeSKzqMF5M0mypBcdsK-S1tBS9wXj_ZZmYoZC9LrcJshs8CD85LguJ601tsJpA7dU7KsnEIa11mjv2Jhtm6wtp5h1wzs4K1__T42D6xxT8YvVlUzlkv89c-WrdHqfrVvphp7XNXIEtpzf3idWIIXI2X7APDAb6KOAJVfUmDpulwyWDS2CGwBZN7X36iudG1S3zGKMZtfhAcPZMSznjkppmAwRM2nS6wUd_RpX5tm6dhuMJLdMhjg2B6e37GKYc8dxXcKhCrcL8iXOFtRblm1DkGAwjOnJp04GD4h12T-BXHzACyEoHtifUfGxX7WZQ1xD5IknislXE6rXsOR1Zh-fMTP8o6iNsMGLMp1Kj35dACjIKJ57CCtF1o9dG339ZbHrknh5mhD44qOjFQJdxW6k2TtQobXTG2jl5Pl8UHaVPxASn51pWLdtudb2c8I3dZoOxpwf2R1PMX28rJq7tqjjj9hatVimHyJtR_ns86tcUGTxY4JgKvJoOT26hwnGKgKgPOJSKRX7lXQ_MTIF-Bo-tX1uarZ1LHRl1SjQFCNRY1DdRVMsY7g-WQHT6G725e78V2EmN7JI95y8xm4h_wC87bSl9yTUXdqeqvLqucG8XJSB27EfOTl0NVW3r3blQfM_p60FjVALUTbXvW1w2jtQ0X9qzXb6UjgkVBsED9uVPJNHV415ALxVFzqNPD4bfojLYv97DbifsRdQwuz1juWe3dejl9JGuVt_SugKd1ZTk7ShM8KfVdseYtIDpIXcZdCb3IV0rNeYxCWGhIflxs87_PiTaHXA4MXkhyUb57RDZAtVzrp3zWRxQSM5-vn85arIA2MxDXHqRIWi_e6IE2BV0Efedg3OorDvLM8WbU8OAZlY7dCdlfpMWBooFu4Ly06faFUqp8aUj5_7YlamCdeiTZwTrf6mUCw_cNx2VGo14AzzOdoJ8AfVEph5s5XJ4LwHlVgow-kUzSnqcWy1-sjLH2JfeRGzt3dmqGXHSHm_otJ8zeMKNwecmUi_8VH1Mho5k6H4layuPv8BAln1J4CQEtqgCcwilf6UUpy3-O9P2rHAlTb0TAziZ8FHeNsy00e1SI_1bGoe-iB-aoUzq7kBZb8re882wIb6zpcMt5muQX0BXYG7G_Yu2Z7VqKmIJFn5Ra9Gv-m_W_PhOxRxJF7ztenG0VHu1hLSL_Uz8VDQ5hlCARS_XSoyCV3knmmTGnQNfRo1bVdaiqLk1bejEh1_s6gy9QmHlEVYQxRZNzxzan7u7jN6QNC0A7TobTarchyobZp2yPYgtCL_jrLgLeCH3ooLjhZ5fGniZ8r8YXd1jTp43_M1T_xMAzmKAF7-kUsCutS6fJQqMRspIRaFvUORjZnCH2plClZA2OAhygNIxr_G6Gn6BHBdta2S61nlsR86HoXA46hlRFaPbOSX-CgGc-eMEyvXP9mh"
+    }
+   }
+  }
+ ],
+ "price_insights": {
+  "lowest_price": 1417,
+  "price_level": "high",
+  "typical_price_range": [
+   770,
+   1250
+  ]
+ }
+}

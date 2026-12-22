@@ -1,0 +1,591 @@
+{
+ "search_parameters": {
+  "engine": "google_flights",
+  "hl": "en",
+  "gl": "us",
+  "type": "3",
+  "currency": "EUR",
+  "multi_city_json": "[{\"departure_id\":\"GDL\",\"arrival_id\":\"MEX\",\"date\":\"2027-02-10\"},{\"departure_id\":\"MEX\",\"arrival_id\":\"MAD\",\"date\":\"2027-02-13\"}]"
+ },
+ "best_flights": [
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Guadalajara International Airport",
+      "id": "GDL",
+      "time": "2027-02-10 10:20"
+     },
+     "arrival_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-10 11:45"
+     },
+     "duration": 85,
+     "airplane": "Boeing 737MAX 9 Passenger",
+     "airline": "Aeromexico",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AM.png",
+     "travel_class": "Economy",
+     "flight_number": "AM 219",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 61 kg"
+     ]
+    }
+   ],
+   "total_duration": 85,
+   "carbon_emissions": {
+    "this_flight": 62000,
+    "typical_for_this_route": 65000,
+    "difference_percent": -5
+   },
+   "price": 1323,
+   "type": "Multi-city",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AM.png",
+   "departure_token": "WyJDalJJZFcxZlVrMU5iVVpJTTFWQlJtMXRja0ZDUnkwdExTMHRMUzB0TFMxNWFYQnhORUZCUVVGQlIzTndabFZuUzE5U1EwbEJFZ1ZCVFRJeE9Sb0xDTHlKQ0JBQ0dnTkZWVkk0SEhDQzBnZz0iLFtbIkdETCIsIjIwMjctMDItMTAiLCJNRVgiLG51bGwsIkFNIiwiMjE5Il1dXQ=="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Guadalajara International Airport",
+      "id": "GDL",
+      "time": "2027-02-10 11:14"
+     },
+     "arrival_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-10 12:40"
+     },
+     "duration": 86,
+     "airplane": "Boeing 737MAX 9 Passenger",
+     "airline": "Aeromexico",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AM.png",
+     "travel_class": "Economy",
+     "flight_number": "AM 223",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 61 kg"
+     ]
+    }
+   ],
+   "total_duration": 86,
+   "carbon_emissions": {
+    "this_flight": 62000,
+    "typical_for_this_route": 65000,
+    "difference_percent": -5
+   },
+   "price": 1323,
+   "type": "Multi-city",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AM.png",
+   "departure_token": "WyJDalJJZFcxZlVrMU5iVVpJTTFWQlJtMXRja0ZDUnkwdExTMHRMUzB0TFMxNWFYQnhORUZCUVVGQlIzTndabFZuUzE5U1EwbEJFZ1ZCVFRJeU14b0xDTHlKQ0JBQ0dnTkZWVkk0SEhDQzBnZz0iLFtbIkdETCIsIjIwMjctMDItMTAiLCJNRVgiLG51bGwsIkFNIiwiMjIzIl1dXQ=="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Guadalajara International Airport",
+      "id": "GDL",
+      "time": "2027-02-10 13:26"
+     },
+     "arrival_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-10 15:00"
+     },
+     "duration": 94,
+     "airplane": "Boeing 737MAX 9 Passenger",
+     "airline": "Aeromexico",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AM.png",
+     "travel_class": "Economy",
+     "flight_number": "AM 231",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 61 kg"
+     ]
+    }
+   ],
+   "total_duration": 94,
+   "carbon_emissions": {
+    "this_flight": 62000,
+    "typical_for_this_route": 65000,
+    "difference_percent": -5
+   },
+   "price": 1323,
+   "type": "Multi-city",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AM.png",
+   "departure_token": "WyJDalJJZFcxZlVrMU5iVVpJTTFWQlJtMXRja0ZDUnkwdExTMHRMUzB0TFMxNWFYQnhORUZCUVVGQlIzTndabFZuUzE5U1EwbEJFZ1ZCVFRJek1Sb0xDTHlKQ0JBQ0dnTkZWVkk0SEhDQzBnZz0iLFtbIkdETCIsIjIwMjctMDItMTAiLCJNRVgiLG51bGwsIkFNIiwiMjMxIl1dXQ=="
+  }
+ ],
+ "other_flights": [
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Guadalajara International Airport",
+      "id": "GDL",
+      "time": "2027-02-10 16:02"
+     },
+     "arrival_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-10 17:40"
+     },
+     "duration": 98,
+     "airplane": "Boeing 737MAX 8 Passenger",
+     "airline": "Aeromexico",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AM.png",
+     "travel_class": "Economy",
+     "flight_number": "AM 241",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 66 kg"
+     ]
+    }
+   ],
+   "total_duration": 98,
+   "carbon_emissions": {
+    "this_flight": 66000,
+    "typical_for_this_route": 65000,
+    "difference_percent": 2
+   },
+   "price": 1323,
+   "type": "Multi-city",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AM.png",
+   "departure_token": "WyJDalJJZFcxZlVrMU5iVVpJTTFWQlJtMXRja0ZDUnkwdExTMHRMUzB0TFMxNWFYQnhORUZCUVVGQlIzTndabFZuUzE5U1EwbEJFZ1ZCVFRJME1Sb0xDTHlKQ0JBQ0dnTkZWVkk0SEhDQzBnZz0iLFtbIkdETCIsIjIwMjctMDItMTAiLCJNRVgiLG51bGwsIkFNIiwiMjQxIl1dXQ=="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Guadalajara International Airport",
+      "id": "GDL",
+      "time": "2027-02-10 17:27"
+     },
+     "arrival_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-10 19:05"
+     },
+     "duration": 98,
+     "airplane": "Boeing 737MAX 9 Passenger",
+     "airline": "Aeromexico",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AM.png",
+     "travel_class": "Economy",
+     "flight_number": "AM 247",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 61 kg"
+     ]
+    }
+   ],
+   "total_duration": 98,
+   "carbon_emissions": {
+    "this_flight": 62000,
+    "typical_for_this_route": 65000,
+    "difference_percent": -5
+   },
+   "price": 1323,
+   "type": "Multi-city",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AM.png",
+   "departure_token": "WyJDalJJZFcxZlVrMU5iVVpJTTFWQlJtMXRja0ZDUnkwdExTMHRMUzB0TFMxNWFYQnhORUZCUVVGQlIzTndabFZuUzE5U1EwbEJFZ1ZCVFRJME54b0xDTHlKQ0JBQ0dnTkZWVkk0SEhDQzBnZz0iLFtbIkdETCIsIjIwMjctMDItMTAiLCJNRVgiLG51bGwsIkFNIiwiMjQ3Il1dXQ=="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Guadalajara International Airport",
+      "id": "GDL",
+      "time": "2027-02-10 19:23"
+     },
+     "arrival_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-10 21:05"
+     },
+     "duration": 102,
+     "airplane": "Boeing 737MAX 8 Passenger",
+     "airline": "Aeromexico",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AM.png",
+     "travel_class": "Economy",
+     "flight_number": "AM 253",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 66 kg"
+     ]
+    }
+   ],
+   "total_duration": 102,
+   "carbon_emissions": {
+    "this_flight": 66000,
+    "typical_for_this_route": 65000,
+    "difference_percent": 2
+   },
+   "price": 1323,
+   "type": "Multi-city",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AM.png",
+   "departure_token": "WyJDalJJZFcxZlVrMU5iVVpJTTFWQlJtMXRja0ZDUnkwdExTMHRMUzB0TFMxNWFYQnhORUZCUVVGQlIzTndabFZuUzE5U1EwbEJFZ1ZCVFRJMU14b0xDTHlKQ0JBQ0dnTkZWVkk0SEhDQzBnZz0iLFtbIkdETCIsIjIwMjctMDItMTAiLCJNRVgiLG51bGwsIkFNIiwiMjUzIl1dXQ=="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Guadalajara International Airport",
+      "id": "GDL",
+      "time": "2027-02-10 20:12"
+     },
+     "arrival_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-10 21:55"
+     },
+     "duration": 103,
+     "airplane": "Boeing 737MAX 9 Passenger",
+     "airline": "Aeromexico",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AM.png",
+     "travel_class": "Economy",
+     "flight_number": "AM 257",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 61 kg"
+     ]
+    }
+   ],
+   "total_duration": 103,
+   "carbon_emissions": {
+    "this_flight": 62000,
+    "typical_for_this_route": 65000,
+    "difference_percent": -5
+   },
+   "price": 1323,
+   "type": "Multi-city",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AM.png",
+   "departure_token": "WyJDalJJZFcxZlVrMU5iVVpJTTFWQlJtMXRja0ZDUnkwdExTMHRMUzB0TFMxNWFYQnhORUZCUVVGQlIzTndabFZuUzE5U1EwbEJFZ1ZCVFRJMU54b0xDTHlKQ0JBQ0dnTkZWVkk0SEhDQzBnZz0iLFtbIkdETCIsIjIwMjctMDItMTAiLCJNRVgiLG51bGwsIkFNIiwiMjU3Il1dXQ=="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Guadalajara International Airport",
+      "id": "GDL",
+      "time": "2027-02-10 21:35"
+     },
+     "arrival_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-10 23:05"
+     },
+     "duration": 90,
+     "airplane": "Boeing 737MAX 9 Passenger",
+     "airline": "Aeromexico",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AM.png",
+     "travel_class": "Economy",
+     "flight_number": "AM 263",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 61 kg"
+     ]
+    }
+   ],
+   "total_duration": 90,
+   "carbon_emissions": {
+    "this_flight": 62000,
+    "typical_for_this_route": 65000,
+    "difference_percent": -5
+   },
+   "price": 1323,
+   "type": "Multi-city",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AM.png",
+   "departure_token": "WyJDalJJZFcxZlVrMU5iVVpJTTFWQlJtMXRja0ZDUnkwdExTMHRMUzB0TFMxNWFYQnhORUZCUVVGQlIzTndabFZuUzE5U1EwbEJFZ1ZCVFRJMk14b0xDTHlKQ0JBQ0dnTkZWVkk0SEhDQzBnZz0iLFtbIkdETCIsIjIwMjctMDItMTAiLCJNRVgiLG51bGwsIkFNIiwiMjYzIl1dXQ=="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Guadalajara International Airport",
+      "id": "GDL",
+      "time": "2027-02-10 06:49"
+     },
+     "arrival_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-10 08:25"
+     },
+     "duration": 96,
+     "airplane": "Boeing 737",
+     "airline": "Aeromexico",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AM.png",
+     "travel_class": "Economy",
+     "flight_number": "AM 203",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat USB outlet",
+      "On-demand video",
+      "Carbon emissions estimate: 78 kg"
+     ]
+    }
+   ],
+   "total_duration": 96,
+   "carbon_emissions": {
+    "this_flight": 78000,
+    "typical_for_this_route": 65000,
+    "difference_percent": 20
+   },
+   "price": 4660,
+   "type": "Multi-city",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AM.png",
+   "departure_token": "WyJDalJJZFcxZlVrMU5iVVpJTTFWQlJtMXRja0ZDUnkwdExTMHRMUzB0TFMxNWFYQnhORUZCUVVGQlIzTndabFZuUzE5U1EwbEJFZ1ZCVFRJd014b0xDTEs0SEJBQ0dnTkZWVkk0SEhEM3R4ND0iLFtbIkdETCIsIjIwMjctMDItMTAiLCJNRVgiLG51bGwsIkFNIiwiMjAzIl1dXQ=="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Guadalajara International Airport",
+      "id": "GDL",
+      "time": "2027-02-10 07:43"
+     },
+     "arrival_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-10 09:15"
+     },
+     "duration": 92,
+     "airplane": "Boeing 737MAX 8 Passenger",
+     "airline": "Aeromexico",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AM.png",
+     "travel_class": "Economy",
+     "flight_number": "AM 207",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 66 kg"
+     ]
+    }
+   ],
+   "total_duration": 92,
+   "carbon_emissions": {
+    "this_flight": 66000,
+    "typical_for_this_route": 65000,
+    "difference_percent": 2
+   },
+   "price": 4660,
+   "type": "Multi-city",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AM.png",
+   "departure_token": "WyJDalJJZFcxZlVrMU5iVVpJTTFWQlJtMXRja0ZDUnkwdExTMHRMUzB0TFMxNWFYQnhORUZCUVVGQlIzTndabFZuUzE5U1EwbEJFZ1ZCVFRJd054b0xDTEs0SEJBQ0dnTkZWVkk0SEhEM3R4ND0iLFtbIkdETCIsIjIwMjctMDItMTAiLCJNRVgiLG51bGwsIkFNIiwiMjA3Il1dXQ=="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Guadalajara International Airport",
+      "id": "GDL",
+      "time": "2027-02-10 12:22"
+     },
+     "arrival_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-10 13:55"
+     },
+     "duration": 93,
+     "airplane": "Boeing 737MAX 9 Passenger",
+     "airline": "Aeromexico",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AM.png",
+     "travel_class": "Economy",
+     "flight_number": "AM 227",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 61 kg"
+     ]
+    }
+   ],
+   "total_duration": 93,
+   "carbon_emissions": {
+    "this_flight": 62000,
+    "typical_for_this_route": 65000,
+    "difference_percent": -5
+   },
+   "price": 4660,
+   "type": "Multi-city",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AM.png",
+   "departure_token": "WyJDalJJZFcxZlVrMU5iVVpJTTFWQlJtMXRja0ZDUnkwdExTMHRMUzB0TFMxNWFYQnhORUZCUVVGQlIzTndabFZuUzE5U1EwbEJFZ1ZCVFRJeU54b0xDTEs0SEJBQ0dnTkZWVkk0SEhEM3R4ND0iLFtbIkdETCIsIjIwMjctMDItMTAiLCJNRVgiLG51bGwsIkFNIiwiMjI3Il1dXQ=="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Guadalajara International Airport",
+      "id": "GDL",
+      "time": "2027-02-10 08:58"
+     },
+     "arrival_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-10 10:30"
+     },
+     "duration": 92,
+     "airplane": "Boeing 737MAX 9 Passenger",
+     "airline": "Aeromexico",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AM.png",
+     "travel_class": "Economy",
+     "flight_number": "AM 211",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 61 kg"
+     ]
+    }
+   ],
+   "total_duration": 92,
+   "carbon_emissions": {
+    "this_flight": 62000,
+    "typical_for_this_route": 65000,
+    "difference_percent": -5
+   },
+   "price": 4677,
+   "type": "Multi-city",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AM.png",
+   "departure_token": "WyJDalJJZFcxZlVrMU5iVVpJTTFWQlJtMXRja0ZDUnkwdExTMHRMUzB0TFMxNWFYQnhORUZCUVVGQlIzTndabFZuUzE5U1EwbEJFZ1ZCVFRJeE1Sb0xDTlhGSEJBQ0dnTkZWVkk0SEhDUnhoND0iLFtbIkdETCIsIjIwMjctMDItMTAiLCJNRVgiLG51bGwsIkFNIiwiMjExIl1dXQ=="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Guadalajara International Airport",
+      "id": "GDL",
+      "time": "2027-02-10 05:50"
+     },
+     "arrival_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-10 07:20"
+     },
+     "duration": 90,
+     "airplane": "Boeing 737MAX 9 Passenger",
+     "airline": "Aeromexico",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AM.png",
+     "travel_class": "Business Class",
+     "flight_number": "AM 201",
+     "extensions": [
+      "Standard recliner seat",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 92 kg"
+     ]
+    }
+   ],
+   "total_duration": 90,
+   "carbon_emissions": {
+    "this_flight": 92000,
+    "typical_for_this_route": 65000,
+    "difference_percent": 42
+   },
+   "price": 5125,
+   "type": "Multi-city",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AM.png",
+   "departure_token": "WyJDalJJZFcxZlVrMU5iVVpJTTFWQlJtMXRja0ZDUnkwdExTMHRMUzB0TFMxNWFYQnhORUZCUVVGQlIzTndabFZuUzE5U1EwbEJFZ1ZCVFRJd01Sb0xDT0dqSHhBQ0dnTkZWVkk0SEhEbnZDRT0iLFtbIkdETCIsIjIwMjctMDItMTAiLCJNRVgiLG51bGwsIkFNIiwiMjAxIl1dXQ=="
+  }
+ ],
+ "airports": [
+  {
+   "departure": [
+    {
+     "airport": {
+      "id": "GDL",
+      "name": "Guadalajara International Airport"
+     },
+     "city": "Guadalajara",
+     "country": "Mexico",
+     "country_code": "MX",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQW4_ZFOhJgfvfVa15o84tpq8RmzUwgtxEYso2B1qaH1W5rcXIakD1bWhnsLU-5L15ViDxg9E9yQu1Vw",
+     "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcScPyrCzgDCQvt-Qw2uwM8FxkvUn6n-j9HrfMJpE9bY0HR4S0rRUqF6RUQje8UaK-diAGch8EYJwQahSsqXPdUR6L_VTqHlO969qAUgvgs"
+    }
+   ],
+   "arrival": [
+    {
+     "airport": {
+      "id": "MEX",
+      "name": "Mexico City International Airport Benito Juárez"
+     },
+     "city": "Mexico City",
+     "country": "Mexico",
+     "country_code": "MX",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTztdKcvB5nQQdo42oAub7gGgQl0g7UO54SilK8SferxdkUbS48kLO0i3ux7ViCML0_A0u7ZTEIHaf1Og",
+     "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRnpexU6q_C_KgKcQm8tT50ZVCPqodLaSNoRYWqB14ANHXub0M66yPBVyLg_KU7bLfsLYh3__zjm2mkaRqEmDrPgu_mMEECNXOqcEbDic"
+    }
+   ]
+  },
+  {
+   "departure": [
+    {
+     "airport": {
+      "id": "MEX",
+      "name": "Mexico City International Airport Benito Juárez"
+     },
+     "city": "Mexico City",
+     "country": "Mexico",
+     "country_code": "MX",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTztdKcvB5nQQdo42oAub7gGgQl0g7UO54SilK8SferxdkUbS48kLO0i3ux7ViCML0_A0u7ZTEIHaf1Og",
+     "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRnpexU6q_C_KgKcQm8tT50ZVCPqodLaSNoRYWqB14ANHXub0M66yPBVyLg_KU7bLfsLYh3__zjm2mkaRqEmDrPgu_mMEECNXOqcEbDic"
+    }
+   ],
+   "arrival": [
+    {
+     "airport": {
+      "id": "MAD",
+      "name": "Adolfo Suárez Madrid-Barajas Airport"
+     },
+     "city": "Madrid",
+     "country": "Spain",
+     "country_code": "ES",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmeVXVi8Qf2opkC-xAX9Z8sqmXLNnCUyEBCH7lY9Du60ePIdqYcgUv_X08z5SxkepA5VBR3iRIMf2cRQ",
+     "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQE3EB-Tm8oy6YFOIxbhJY-zUj5c54BiVwOKamJRAcogeUidKas9ZrofZJVWQSiCADP_jfvrpPYRJ2PM3p1Sv_lzWcdo4ph1bLVdvASdA"
+    }
+   ]
+  }
+ ]
+}

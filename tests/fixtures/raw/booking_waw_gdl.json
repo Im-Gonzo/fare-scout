@@ -1,0 +1,199 @@
+{
+ "search_parameters": {
+  "engine": "google_flights",
+  "hl": "en",
+  "gl": "us",
+  "type": "2",
+  "departure_id": "WAW",
+  "arrival_id": "GDL",
+  "outbound_date": "2027-02-10",
+  "booking_token": "WyJDalJJYm1FMFdtaElZWG81YlhOQlFWQm1aMUZDUnkwdExTMHRMWEJtWW1reU5TMXVNa0ZCUVVGQlIzTndabE5WUWpseFZ6aEJFaEZMVERFek1UWjhRVTB5Tm54QlRUSXdNQm9MQ0xYRUF4QUNHZ05GVlZJNEhIQ1c1QU09IixbWyJXQVciLCIyMDI3LTAyLTEwIiwiQU1TIixudWxsLCJLTCIsIjEzMTYiXSxbIkFNUyIsIjIwMjctMDItMTAiLCJNRVgiLG51bGwsIkFNIiwiMjYiXSxbIk1FWCIsIjIwMjctMDItMTEiLCJHREwiLG51bGwsIkFNIiwiMjAwIl1dXQ==",
+  "currency": "EUR"
+ },
+ "selected_flights": [
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Warsaw Chopin Airport",
+      "id": "WAW",
+      "time": "2027-02-10 16:55"
+     },
+     "arrival_airport": {
+      "name": "Amsterdam Airport Schiphol",
+      "id": "AMS",
+      "time": "2027-02-10 19:00"
+     },
+     "duration": 125,
+     "airplane": "Embraer 195 E2",
+     "airline": "KLM",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KL.png",
+     "travel_class": "Economy",
+     "flight_number": "KL 1316",
+     "ticket_also_sold_by": [
+      "Aeromexico"
+     ],
+     "legroom": "29 in",
+     "extensions": [
+      "Below average legroom (29 in)",
+      "In-seat USB outlet",
+      "Carbon emissions estimate: 120 kg"
+     ],
+     "plane_and_crew_by": "KLM Cityhopper"
+    },
+    {
+     "departure_airport": {
+      "name": "Amsterdam Airport Schiphol",
+      "id": "AMS",
+      "time": "2027-02-10 22:00"
+     },
+     "arrival_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-11 03:10"
+     },
+     "duration": 730,
+     "airplane": "Boeing 787",
+     "airline": "Aeromexico",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AM.png",
+     "travel_class": "Economy",
+     "flight_number": "AM 26",
+     "ticket_also_sold_by": [
+      "KLM"
+     ],
+     "legroom": "32 in",
+     "extensions": [
+      "Above average legroom (32 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 658 kg"
+     ],
+     "overnight": true
+    },
+    {
+     "departure_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-11 06:01"
+     },
+     "arrival_airport": {
+      "name": "Guadalajara International Airport",
+      "id": "GDL",
+      "time": "2027-02-11 07:46"
+     },
+     "duration": 105,
+     "airplane": "Boeing 737MAX 9 Passenger",
+     "airline": "Aeromexico",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AM.png",
+     "travel_class": "Economy",
+     "flight_number": "AM 200",
+     "ticket_also_sold_by": [
+      "KLM"
+     ],
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 58 kg"
+     ]
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 180,
+     "name": "Amsterdam Airport Schiphol",
+     "id": "AMS"
+    },
+    {
+     "duration": 171,
+     "name": "Mexico City International Airport Benito Juárez",
+     "id": "MEX"
+    }
+   ],
+   "total_duration": 1311,
+   "carbon_emissions": {
+    "this_flight": 837000,
+    "typical_for_this_route": 916000,
+    "difference_percent": -9
+   },
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png"
+  }
+ ],
+ "baggage_prices": {
+  "together": [
+   "1 free carry-on",
+   "1st checked bag free"
+  ]
+ },
+ "booking_options": [
+  {
+   "together": {
+    "book_with": "KLM",
+    "airline": true,
+    "airline_logos": [
+     "https://www.gstatic.com/flights/airline_logos/70px/KL.png"
+    ],
+    "marketed_as": [
+     "KL 1316",
+     "KL 8990",
+     "KL 8900"
+    ],
+    "price": 1411,
+    "local_prices": [
+     {
+      "currency": "PLN",
+      "price": 6242
+     }
+    ],
+    "baggage_prices": [
+     "1 free carry-on",
+     "1st checked bag free"
+    ],
+    "booking_request": {
+     "url": "https://www.google.com/travel/clk/f",
+     "post_data": "u=ABtZKS7U0RLLLxE_Ib5rsUh69MFCgzbtR_iDlfVVBQuUiFUVvyQugOygJ3kotU5BjmGsUhANxoyjaI_pHjZFr7oc-vIcVImIltLASUf8rY-Em99KPrvBTZPIq2fLUmeznp5Pe_A5XNe6UD8fMz_yWyIDSaS852Qb15TWKFF3Gz-hYNcamlhNdlPHevW38LkG1GUuiyG23o1G0QeXOK2eL1WQ15y05htNlharHIl-t6kVNZcJZLHtkHkZA5Xm3qAxbVtTgXt6_fULRu4115aEX5GKrR331MSjOyUzvaqVIUDBc37TAsbA0KwDCvcDFxjkMmKhOqRbs7osySHnuMWp9uJtLhfswJg1QsMVgc1fwaS0cDfRA3ZbMXu0YqM-_5qzaP-Sk9ohqHOATqLwOc4XWBXM3Y6C_WYzLkNO_atECLA4QtIRgwL9o4X4934ekvEo6BJz4qAMD1CquuqxcipB5i3a6k5xKLOUHX_udMWH7hAnT1-Xy2kKAgw8rsnMxJte9FSOhmr8sMbDKgHzy8YThBFLoFtzwjef1eXA-Wi9lvsFViNLNBeDrTjpgAacZRUQ-_y3lT1P0ZMBZCDTLgCzc55WrnzWpWPSTPwoI841Mn4kPEBLGKAZckpdoVs-kPmVc6W1hLMFy6N05GziwYWe3y0rDrB8E3RI8Zk6Cvabqi_18kMZ0qNz0g2NPq73DHA1GNYWYJYLqxxeUs5kEdVrK0AKZK9rfFAwsh0H77BQKaWDF04NQ3Wjg6nJz7ngipSsrR0qnTH5DApCorID1zGwFXCq6kv7v2GVha8bMyGn3qXVuqc56spEdjKj7LWfdLsV9Dd2Cff4tYfn4Q5y0022ysnGhfmqONyiy1FIMgckMHHGvmEHxjtNwdRZ4RDqrcp19dZUMd36E4El0P4multrMzbT6Ie4Va3ucYDnWFcCGQCLVGxAy36gZ7etj28A_WlBxsu0aMlxOxeZYZcineGGr9dlsrm64blMFQBLrL0hgFTrBoaZxXy8OcoXyDs9G_KfChqz1dcCVnX62ANQ5IvoBIeQUSdoQpWsmTE6ZLi7D9fLpvwakr2FM8KUE5b9qexuUTShEiTSO7RriWzzE5t4bppnusOfHnH2HMjhTNGQoZy2MDCZYaZfJm09QIaQI8WAYyWjQfFllqqjzWHmKj-fh0poEAIAIcafHPu1hYa9HS-I9jmo-c5x0hsD1d3y7vAKTbcO0xWTvusOs1eZxCq0_wk4c404YDyGq5fayhm8kHWVzcgU4yJ9B7i1e7KdT5NKpiEYyMdxcHKGgghav_eUmxWZHYZylPoCtzwJVAYcozKnsTlD0GyK1cs8MUkymR4zWgioIVEO49qq6q4WDkn-km28YUUaMbs0vqK3Z_DmWRxz5yeizN1ZD-XtayuBjxYF5yL8HV0pdmSCfRrqt8DUtudM1enzeSwrs0bc3Ech7TIhNhImu7VCGEP33X7-mjM2uUtF72z3NXrs-_GslwjS_kzdqZsdRUlGC0dVQo-28F9nJHcaF00zgP_rd9V9fizaCBkOBs71qPHC7ldNteMrdi8LpIvbUCti4dNBujDxy_v09sxImX4EyzNTFL1Z_IHJ_dWUAz1T1AEkERdquEg3wyYvpW1SlgyM3nfuuSh4OZ9JsZC4rLJy8-vRLLMtPmC3gzNRcxcGQwW-ogu6-cCja4U8K4UnhaCWaMLeUEwEZ5sLReo0aXEUUq317KopNvBmWYoQZv17r98s2IZ7PHAoE9No4nLXxoZA5MlOjuYJDa0Ih6u6mIh4mc69IJ01epbHeNhCqZLOEftNb9tBLbYhebAMSt1DN48Q415Bx70vVfem-9HS1rQaG3ljf6V97hoNFGkBtPCRPqTIireoOOAgWWE2OfbV0bhJxoPYX4wKj0a2hZ-G5KyeXsJl6TrQFlNvB9tzzeKfoVHA7i73eQWcHU190zqGFK4In-rqcjJxx5oE94iYNUeTXVPPz_vj3ml9XQzVS9yws9zMPbvc_unpg_okNV9TvhQaympj9h16x1GAtu16KTkrP27wP-fTfX5jn-ZMiads4KRfFeuTHuf5mJnUXCYkDQYOc-T3oDagemZ8H1N6LY1c1xYLJ5tXfdRI9eoP-qGJJ1NuibG3yiTYrQPKEeQJoBMMpnbyBRHd3vg0DNZummf1cvMJ8kGeYAaFsjRPPVN0zV0SjULXXJ4KeGYCigM00O8RZnxidfwsR7mh4UBbHo6NOfEjcxoa7z42CCnoMNbQ1rTNw-AwqtbUwvwTvXHrCrNnOEVFIm4N_tIrKQGwZiXWMV5g40F-RkJh2Q576xXJeJtJKl4He5bhGToli1bURXX1TdlU4SbAGSKtrsrKToRTFn-z_YBq70og8a1fnKtIJLigU6sjEr4uxn8nxB8oplKBrn9THZuaIk76lLrpjO7QEtb0ammtXdQYX8PqL9529A9q5m_uVdhaf0nEzPfHbiQPKw2EZZbSjHdHGv4QgwtPXWkI0cl_ishQFnYe1ztPy6Pfu3Fkc5DJ3dNX5-xjb7uSsRY9Vv6Q8ps8NUCkFjU0YB-dnVjQmircrS8GTaEGCb0Ko3C7PFJWGtnx7fWVoq5bANv7CpIZgGFOtB8zyIbsIhv-WeT_6w_YxJDFGne5hBFU4BYoJ-rilFA0SwRsCaWFqNj_zjgNM7QW1hj9mCr8dGFhNgw94IiyS1o-GYvPo0yWGRSQX4YFYF8ev2ROUEXFf6TxsTKSTkiPemC8tzhqzGsJCqth9qFQ4XGKovN6mXHFY0p9VZvtAr3At9wZjF6n9dD4Q0Jnyj9A0z7bLrPx9l11OWlktMApgfHtX0Jtj4AOYb3jjgldd2mMz4Dqg1BlPg4lcSeAKuFlq5SIZMoZTFQnnPZX305mPK5b8Nsa--W5U8-wYzfjxpl_LzTCK9PghA1z9vRLu0B5WwppqvANaKZNA8qk9NZWlSMOD0iHH3mw3_SkWjvvvRyZpql42rIPk5L5LHUQBq0znNkG4eITlhDgx5UsFtw1_vVpTEEZNXFMoZCAEBls3QlYSPL89XD0LDIHha4M0wOPa4SqPM3FIjJbgQy_3yn8ZxpUCSmg0lGEP1dtwgv-0E1XpdScFBLv-rWgNTsOYJl1mm8PyEBlBi-b_hF5tQde2ahc8T8DplBrL4dLv6NP19WK6iV2qVaJTAKfLHNlNWv4Cq_zHk0Np8wmS0WabVktjRmnhZ5BhiJ49_0C_nH9T_yfMINSOTzISMAQQ1fKVGIIW91UzV9oRLAeWROxfmAe_ayHsFW8AADA2bm735d48X_WFm39OSMU6K17yuxUJACtMo0YFtq8UsPC7ZWPWOruoruE629q1X66iN7wua9WgVO_7aPnU3nJGcuyRrbqpG-N3rbx2f-Ct02RKTtMYZ1TEoumQVEO6xOiOOGjJtCt1dMa1pkmU6uepUpWAMabRHWkUUIujYxN03Muyj5uGzVE6SDFlzdjMSODnZ2sGvz4kK3PfFrUQUxPbpcd9_H31VXtuoIuxQLY150SPLQxLd776Uq-VhP9DWMWjPpPxOV78j9WcY1BqWBq0LMrTpyONjts7kIA-KCXSi88Ynm0SNns17dqsRTqHO2QrVU0660QkzvUbm7YisVL4IHIbPxAw9SwngV8yNWRU6q2wW-1ymh2LCBN3ta8Sq10_37nI2k-jI3roR6ENujN_wfM1dqZXmhTv0HjSzdSx9nLEnsZX_reEDjPMw35TtUmjd9DUlhH0n1CeAaXa8qxqIl3aoD1OBfmi1GTTfVzyHsa8OciGWK6f_d0d30q1MiZXAtEekAlCp3JNATTGadUicT_AGLluLoPYmLImysLcN-QWWqwqnjUZrSuNDijHKneFnn-JwEinLY2EkGS2Zlnd71vvo-tkRH8tF2mTpqlOtp98GBWpPVxN3gpUZPCeJxeHtS_y6TtHCIjJcstQNAVfwXqUAcxyaXUnH7mhgRGafjfa0BQPWt-bUs7SGpIQJ8vC-QFMQbQf7K410WSAofphDw3XSKpOsNuUmcxixLo18IV_58ygkGNeLSe7KDHtbomcxSk5lv7Zpj3tWmGJm33-pItlbBndpVDBbf0NkOGrOVum5owI2lj58cRCdEpx7GXI6ehGEnBPemhwd-W27bE2dIcZWo0tJsSlG4liibndG_aUCp7H-0t3ybRXT0WLvD-muhEqCxCZHaXRQl3h7hgofrGkDNkeewze5kM39ZKQ_fZH9gk1rTEW1zq4keBulSWhVF9-mxM2M1gniBO2n7vKhEnkU5e9-nwvu8RAzWA-ARDKp4BVYyiZC9_tyvst890UvWn56bmcXQZmgzbsu__URBhzczwIRRTe9P1Ea7aQGW22PbXtf3eXjgt0PfR8KwsCQFTGZJ2DycIxVj1qMocUen_BQPSdBmvSX1ZfmcdVBGZekBwo3S2z5pXH--qOgg2YJolh_4aGLOouAUd4tgU3pOabf3_LFhe_pOzmH-pktumc74oaEIiOkIvU-336dkdanuCU_nl3DQvo6KIC7yab5YLonFXdW0yY8dge2KVn8vXNGT2ZehmhyMLlcQbHeDpBJbH96z81-hy1-eqhKzclEfv6YfrzPzTNecqQfU8dI3hfJrQrX7-PPfPMkLBGzKaGgtuB0AQE9a2M20sN-QYkDW7btlkfOlL3ljE4U5CHszSXLR6KYkMf6mz6mP996cvrwpt-ZvGLDPPSQ_LWP26Ph0et6YFVX42lsY1rILl6om4C1XIAyVW0UjWbyi5WuwnPJozbnEA6okiyEwKY63ge4GN4Keu37kI6vYEFihDUkHptZeSqdKXsR7_nb87eDeCrhD2Peaw5IjFznw7Blw4nZ8tssKI-bqenwVXfn6iZaAZ0_G6_GlCn_7PbXt8Y3KJHQY_fW59h1XjIHP_7lxF7ChjRbgWfuqaGXoUSpTM_HoBzxpZ3hxSQL5EPh2OvUeZz5X9mF3lv20_2SsBy6M4Fh7EUIyDYq64n-tZPA6NmzIjRyNInealQcsKA2GgGiB7V_picHpAIdnt5__kZ6x2jB2ATKqXvehD7gUeC5NyU14Ev7-Fgi59o6F-uzRiDxSYjKT5jOtWyMcqvYHb7z_QYmSfhkTP7SpeRyXmD72lwtubWVRkulVBfSIrYUevPMjbdfUfQvZoz69Mvhnv04NJhmKcSTdgYGH3biRL5KA5WdQzkzmj7EYQ__RCipWLB_4QvN6Dzt0DQwcykdY0aIwfpn406hPs1aT-X31iYjBBujIaZGRowj9ZS88O9rf5dXZmH1pMjbH_xcKgM0ukoKkQIu4ReAQp3jJqih_b7QsNQxcDtj8mbFXcOuzwHH_FNHhjvcBHLeIaQAP6fDELF8Vl0P3FXo6NX9f7md5KpPfjFgE2YtjhfwzYYOfTcPTgPFn_kWWhIGmW6_lZv-VwS3rWW-4RZGy6xcTZ9vpTqWQ9xm8eLUcYyVrb5Mnb02gSnmBmg-kSFWxyKubHj-ckVlSLMeY4Z0bx-zDvFWRfILsJK0-p-vfW-cOZshJS9uWdmOri71BFgh8V3yGjKKe3E2zvlLVUoSkdUsPQ7Bm4DwyfafeLAIlzME5a1RBcluA9XQG1CJ_FIymylQFuzUDCk-sUnLeXdXNwt52NRQlvtgW9DaAMOlQ8Lg78wrKbK1VbesUGviwBk-yMfDO2fPHEnL8EmTz4Q7AX-nxkam-TZEF9wUddW4oiy9x6Rvq0T6tgXj63ft44ZDDucbPWTNVJtDeUCTGVsJQgoC5hUIziOdEhykYZ7WPkaqpHJqCr5koCbdShd4EQsryi_Dwe0uvxXZvWNgAyQa1RiVlfTjysdUO8lCN4ukwmQq9WYabRCdf7rjxEQOJ_YWmXXPghJxnfREW8By6766Z8uloy5JRz8XhKX0p-mXlwQI8Y3_6MOvIHbbqh80PPyZcO7rMUpn63p-dDgRoitjhw3HkfepxMyf0KPvolGsmMeoFzP_GM3QFr"
+    }
+   }
+  },
+  {
+   "together": {
+    "book_with": "Gotogate",
+    "airline_logos": [
+     "https://www.gstatic.com/flights/partner_logos/70px/ETRAVELI_Gotogate.png"
+    ],
+    "marketed_as": [
+     "AM 6207",
+     "AM 26",
+     "AM 200"
+    ],
+    "price": 605,
+    "local_prices": [
+     {
+      "currency": "USD",
+      "price": 648
+     }
+    ],
+    "baggage_prices": [
+     "1 free carry-on",
+     "1st checked bag free"
+    ],
+    "booking_request": {
+     "url": "https://www.google.com/travel/clk/f",
+     "post_data": "u=ABtZKS6F4yjpfV0A8zn9j6VdXRH8vtYSZ5kzN2vpzrwoUJAPC_5ME-GggwZuNPqSlOjfE3_Ki869Q5bq1lj47eKLTLUlV7h7CZHKp29jkyTq0w4fmVTEgf8dfHJ-sdaqdUUs_6XLKOCxOoNnLekqWw9xgccOIgVmAN5xdUvkobJ14xLgfpsOFWKzszUNYngAEaYkAQjESrkReEeJBIoTx1wHDTbaM7NT_TqWCDvQ0rrpe-VfIHxpxhoUQ8Q8DbPVu83Wjz-oV3D9l4CtPUOADQQNNWYCkkgPlE-Of6JVn-tQi6TaHhq_-VZph6LsXGzPwyQOs_nf9SkNchXDSSSfhCq7mbUh4qwU4ekSrSuDYYeIvPAH7mdEy3xyQ1Tl7taL3nJGRDgFsKVMUFpPdnJ079fo7lAwirW6rI2AvwjOSFaLGpJQFfuKoIfKnMvuD7UlVX_Ut7vbc6jXL6g-4wK-ym_VcG1tJsHp3nd1t9vhmH6P94ws6USpwWMuMfaBa4EF9Yycrr55s8FCrVeAvBBa7n1U-87Hk34M_WxF2TOQcr3zXOTJogNBXY1SgmgUaVTEORumumxifXxsBxuHM003RwExRFDwWcP6TjCjUwDEJmVAlscTAUD7Ymeqw_88RCi8e9ZtTgK2qCiWmvh8Rj2d9bVsPmSrQ1ByKrN_8U1or8YaUYYblOr4ELdMZPEBpm9Q4mxMF71_0oxM30BL3LjE6BGrls_fTv2S6XDtPwcpNuKo60gsZSsYUlOw8HHaHoJ6BBY0KeCf5tYH2_bGxVfG1flqwI5aB5WFkpiqYAt3V3bbQg7C3vYEpb6F_KXkrb0MyAKgDy0o7Dx5FK3XPf7wBrYPW72plWr8kYdpLzITCHYB9ZUjMR1fJ9nZP12G8plgF4jq7NOAIeAVhBi-MXeAkXAo-z8BtrpcmRM8Y5-Rss79LOB0Ub4l9jtF1WKSth7V4d1eRBtLlvrPySmWJofSP9-pGpDhB0b6KArv8cdNa_78BtJrURsv3Gx1_SoiNNiVkYGXE2wJgQ0b-MJ5LiQP2Yaq6rOAWPn58FFQijuDIOArbZqA-Mya4UgdFfYuNNLnikCa5W5Uiq8rU0bX056g-kVokiDYd4acewjjIGwaPuJX7_is8ZxSxvXv2VKSRmvQnwDYKf1SDMvFgpbt6XVGjeHh7dUHY6IDX6bx8PSMagdVBuHTvrxB-FmEHidhcSkebf8MVQ1vpB0umOPAkn_G-Pm2EBPlWkh-vQew-fPKKY9fSj_uOxOZLagWDomjNSTCewgEZpuvz-3MFwKJqlf-E1oA04axboFdulLGDYlxTlxkzdBUv19Hp77xq5LoBbv9mCmjmkyN7K3xhvxq59PJ51Y37qMoS61Ol2qtC3GFZGJ2I-XkHyfQcmkaCQS62Sl7dSwB3J3Kxj35hiBMQo1McKE21RKPt3lC27mntZapdHFbJpNOt3t3e9cQAfVtc5w1tX4cukcJNUUYA9r77N5WEXTfqGcoEOzR87dUd8nIPTW0KFRNKqbEMdDBEMeadziDkASoVlv83rfhXpz0QbKer6N2UMJ39L92tZVRAtXt6b8ZrmCYJa1JH4wl0Dx7kTkwEg_RGMFAhj6Xtksz8qdYtU5ibCA2RQwdvKBlyNacGO1H5CHgozSJCrwGL-df7Ax4wGWPjI6G23tRi4IATEyr5f7MRPrm5KVWHTp82WRSkddWhMzOo8NaRElWKqS5Qk7Gf7KUAPtDQPt6FxBhYdiHiJOkZrhT3_DxDoO6v-3zJi1rVG9sGUydOUANJ8DUV2rRz4P1M8ie7j6wf0Co2Ppja6kfHYwkyJbai-8Y3xyc_LKc4__5fq2O0fEqj9tkotVxfF5pUlqyEmlUhviRI6V6OguJ6-_fN2a8eSOPZU8KthFxA5um4Q_vRU1G-COkeBenBT7Rsm3WrHF19TNT0BaVTov71YJDxDlNyIk3F-UEpvm3Ix5_aXWC-MHt1hSTfN1YUZKGQvpE0Cm1wy4ZufyO3Su_atrds4RE2XdOzol0kXGGMkItIyrHV0509IYAm__k54asPXoFQ-v_cx2wEfjQCJmf9lvboqLkuUI-NNQ7tqtcC77TVfbLHF4-UM_f9EiEJTQj6ofRzLzHiY1LVi7ugHpwPSW-uftLokrhSmzk0nhUa_wF5AFOtZdgLFIYzzCP264bKgBZBKP50n5rbXh2MOBIhqdZecITcrw_uR_u2p5F5yeZ-5JhSGe6U-DqPvJ-W1OdtotZdqtcEOEs3vFsJVtniI_kvP_kWQvGCSzhr3toEUZcLATToWVfNPh2sp1EPyoXMouiTYaV-jtfnrvi3JHPwZjDQM_O-QUBQgLi3PqkHXDKbVF2x6rMnAztB1gtxedzE_qLbPanRDHjZIFTUA9KmY1v4fn5-rQUtYDnfjiv-lG9_d22J-Af8kMu6dvM9lApGu2TPjPDvOhNQzhRUVWVhHAyo8APaCqQJv2hjK-PqosXNNRzQbFPrYapLrf7AHsWeYmvUfDhlnuQCzNQbuHDKR4ZYQK57cLzByuSvWmGe5oww1UDNpFoBjgWoA1rwDRE5q8ZbFUzXxfCGv4XJBzyc6EcmD6DMLONsjAHgWKuWj-Ydpb-3zrDqZwMiLt3MKQahz0sS73JEhvrCnAXh7WH8m08-3NuQ6F52pdxnCGk8PuSdt3tclHCCiO4zpCTCGZnHhdPV6fMlg-g_tMO6wX8G436myuPe2ypR8Xx9z_GtTn3xF5nLMeVhRRmkltnvcHJfDq6JVDi58rAPar9USUf4arITxz1qDoTOXTLvnUh2Wtu3GjagQVfSa2YzWSZTNoXJQFVxk1Ikr1SiWbpsCRRi7Gma86YIVjVOEJ8L9H-Nl39r80cQitk7fWt-Sy0o-mBRP6LmqQRkRpN5EX-3e9gWC9c1pB6FNxoNlQP0QbpXaEAjWB2RAYxxc8Uo5ghy53886dbgv52eswEUL1cqHh_PfIEkm8XC3l3fbUBg5Er3AvUliYPxfUIrwnNMN_V29wf6s7OPsAOafSawvhhqyW7P5ZaKWh0WCYJwbX_L0Frx-FcY2TaK_MvgCSstAJGnDm-TR1n3Cx74rwIBRRnnzSoIitnzrNDyEbQ1EdYg63qviK8w6N0PvowMa8LMJjB_cgmKAU8jgqgn2IPXaZbe7HMfBXsLflgjXSnXpLHR-8LJTW-t7sic9-ANsO9WM5j7grD_NMtN-vhbZmhM7-QksaENuUcnwS1hZEoP-ZMjO-BQH0Gk4yhCNmCY9evnhQl5_LE6j8CaRAJ1pG8xuRAKPh45c62GENYkWrhwrTuSf9ttkKujbTtJa5PTmDjQT4Uhtv3vqCqwgv9y30n4wmNLbEixd_u47uKyKHlvORM_aL0rmazMyBKrfjNFxgVdfKE-rNBIdHM_lO5xjRLaUPzbJysU6pj-j3qcY6qERtFigcQnj-_PE_8W2Nwy5y0ghuyjKN2vXNxzTCQY5gSal-1NZJTbCd1_3ylpE51cvBWG63f-j0j3vk3uj8nvVfJCC_j2OE32KWBoxvMOmnqMq306bNTkPgRPg4_iVyXk4A9LHESbCQvQtxfDurofbB_ZAyDxnyvyVYnBVF7SMdgx6svYYQUOwE7RjLjdNDs6iNCJR72EN4msV9Uatt5EJSXDlx4C5s7GK-D_ybJJMdm7EpEqeGvOMw9lSRkuhfsXz20r-Rxw6qpyxUyJUxcDcbQsB2xWsUtYE_UsqKbsaJPy9DXFku19db50AQZ0TlbWdPaJl3JPruSQb3xiXJqu6Q7N6QZdeuqQHJPO7YHiooqUCHshrm84Fi70SuKenpG6SXSuHWiaoTQNqrJf1abKWGKrhBdT-5hIpCR_JRouq-_6zNjorYSq5rjJUcpP3GT37i28H0a9oo60uhWoJL9ihcVNm4CqwaG---bE6RC9gi2z2VkaAo6hlk5PId2SUOO2JE6cQ_OxqGUgjcFlwqIuqHH_JxEGsooDFkCCY0o_mpm89_wDixyNcHRtlYLHE_cH58srKmboJ2BodOI93DO4k5jOGd7b_cspIg1TGpZSCwOqidm7ZBLjDYnUfkXVDuEj_B_W0zFTbNpKuB0l00fjTSnn3WWIpaOO3jKPNey0a3J-4sOQCR73m7nv7q2dtYnUqnzUq3QgrvWXc6IKoF5Yfz701i25J8RfwLdXDmaS6rjVwyTu8OvvRGGsltO9KtOq934kw8oxSHXCPsd-R3yOAKMvrupDdccmp4Q06DIgiZl2ZhQu1QNydX8xuzS7cpjXUkWEDGzeXrOPlSb3WzxwZhiLQfYPnuGeKY0lR4rx-QTSDvUvm5IOanIoHeyCM_Ng-yNPMxmkPPUZvDft7P1i42nrq1_lz0UbWB6djMvwMF1RzPzHSUZR-kAOJESfcbBDjiKFkU7KUXa0oQPHOFPwhpy4bAYSSVlEaC90DVxtimzFAxGwWIv4LgcFXKQW9vpYVBVXPp38scM9yp07dWoqlecjnZIzKz5uiR81GyuiPPoVIS2zg1peJGsT2Px1S7TEJdqHzw7jmMJmZFp-myipdBqcJlX3Cu-wn9-EjfbtvowncFFNl1n5D_uPV1Sapr1NziTWYKrCCLJBWMbAGuuOAif3nTVWobnz2rOKGci0wzlNW-fEaaIQXdOjIKcHjOrbdtudQiM44ZvlhFeuETT-oqJ8zkQegDuNP1zJ9VAOkxQuU4bih5jOQEN2KhDDDIb-58LS510hcr4zg-2IZYOIudeW7EV0FCAUHiYacuK4EdiaCePPC7Kp_qbbH5WomJ1JdKhK1U_jIx6LaJlfIuNGtCvmhOygS0Wf8krwrCvv2HxikSWyyj5FXntjE4JWekSSuFiRGG-zhpNYF3mtcPDsEW8fMSOvbGzAHvKsVsA4sWMEcljnQYRC4ueMi-IqB3Fj-Kn75tBerzaCKtGb7mFiL4JNy0IJSffVgq2PdOCUwGC9B31NcRsq5rqois_ggV-i744wKhfI4bLIzd0QA_Kc6ijGKlzBfFAI22oQF3pAsRo94WYsOzhu77wIQm9BmX9x54pRS2LkwRQE080xnAWeEcWlSHGapB-79rfQwAI2GqRrgHnDesM8FPJICWqiHfW_VEU3tfJ0I_Bgehf8IuljJ3rWUVFPJEbiiPU1tw8equt6ifw8jNgHqu_df4DEqy7fNy2nE1tJJWdPK3N_UUBRidVdYy5pyS9TTefkgVH_Z1fyxNZnuINmtuzilEJqz_2s7M7-jtOwjLMh_vI1OZSmHlNOC5dSIc8jEfCd11pywjOynCso6S7pSc-TtZakS7IA1FHt9kReHVV6i8vVM-YO3jADOeoFvH9r7HM_IuDvHCQyvEoH-vYHviBnUM4It7k7XnEk7ppU2ARjwcZIo5Uf1Ww-820QfDn7SiRtBD3lLm7E0oYkfgrU8VzWeFmLrJ49oujlSIoT7B6NdQNJeVKI5KawuCCoreQpMhL4hQ9nc4Dp_0dE4Q3c3ji8tsnjUmeJ9HEXrTC9L9WX-y4Ksk_KWj8qnI63_VrtK7eT7H1ho4pWuTx6X5SuW5jyrs30zuu0Wh9Ay5dTQZAljJuhMOkQcrAgI4RAyDYdIxWfW5CJF15UhChF7MYQD4bKE72kjddgSdioN53J5gn7g6SA65qJULHB5oNJmneWXRHOndjkTlWmTR2aNfrJ3aHRu6tSOG5ZvyosUj6oCzMxSGI5Z5q7sbV_MD0WKSR9CvX8WzGAsWx4RI07IQEzEnfqYoiefDneBYHbT9lKAwbVi9KC2aBtIGHTDsD73fh4h1cTUOeLDeTlXDiBvfySFVEbr2fiVGXK5Ugfan2EY4k7J6iSft9uGmSrqWjemfUc8bWD65pD5fpeHoq85EOR0okCACmbMivbm8yauRQml5Y5TgYBBIf_DU24NAlY6VY64_s_yqQG-FCt1yRf4oXHqY6zTMbbgld7HJQxXdacZ7spAQoTIVnrdH_7WBquLRXaxT_lJCrVrQMRYVrGskKbQ9BYIyHs6igoaneag2ihHXuArW7NForCWgBy2d8pryuiQk1Y0dr_K1B1nIzTpvT4fz_e63W28Tsm5enNQZn0Jxgkn-j5ZV5S8O2lAsfjANjErLiGMaIp3FOgal4muLA-PFfwXXWgJndsrtNni0JWXvgv2muuwMcMzo"
+    }
+   }
+  }
+ ],
+ "price_insights": {
+  "lowest_price": 605,
+  "price_level": "low",
+  "typical_price_range": [
+   770,
+   1250
+  ]
+ }
+}

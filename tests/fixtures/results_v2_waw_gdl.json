@@ -1,0 +1,1683 @@
+{
+  "schema_version": 2,
+  "spec_hash": "7117c85725969aba642b4c1e4f895760b37cb0265c26d39d2ad99f07da5ca6dc",
+  "run_id": "20261221T205523Z-7117c857",
+  "generated_at": "2026-12-21T20:55:23.429546+00:00",
+  "currency": "EUR",
+  "trip": {
+    "origin": [
+      "WAW"
+    ],
+    "destination": [
+      "GDL"
+    ],
+    "via": [
+      "MEX"
+    ],
+    "stopovers": [],
+    "depart": {
+      "earliest": "2027-02-09",
+      "latest": "2027-02-11"
+    },
+    "return": null,
+    "passengers": {
+      "adults": 1,
+      "children": 0,
+      "infants_in_seat": 0,
+      "infants_on_lap": 0
+    },
+    "bags": {
+      "carry_on": 1,
+      "checked": 1
+    },
+    "cabin": "economy",
+    "max_stops": null,
+    "currency": "EUR",
+    "hl": "en",
+    "gl": "us",
+    "budget": {
+      "max_searches": 6,
+      "detail_lookups": 3
+    },
+    "min_self_transfer_minutes": 180
+  },
+  "searches": {
+    "live": 9,
+    "cached": 0,
+    "max_live": 9,
+    "month_used": 9,
+    "month_quota": 250,
+    "month_reserve": 20
+  },
+  "price_insights": [
+    {
+      "lowest_price": 580,
+      "price_level": "low",
+      "typical_low": 620,
+      "typical_high": 1050
+    },
+    {
+      "lowest_price": 644,
+      "price_level": "low",
+      "typical_low": 650,
+      "typical_high": 850
+    },
+    {
+      "lowest_price": 48,
+      "price_level": "typical",
+      "typical_low": 30,
+      "typical_high": 50
+    },
+    {
+      "lowest_price": 48,
+      "price_level": "typical",
+      "typical_low": 30,
+      "typical_high": 50
+    },
+    {
+      "lowest_price": 580,
+      "price_level": "low",
+      "typical_low": 620,
+      "typical_high": 1050
+    },
+    {
+      "lowest_price": 580,
+      "price_level": "low",
+      "typical_low": 620,
+      "typical_high": 1050
+    },
+    {
+      "lowest_price": 561,
+      "price_level": "low",
+      "typical_low": 770,
+      "typical_high": 1250
+    },
+    {
+      "lowest_price": 1417,
+      "price_level": "high",
+      "typical_low": 770,
+      "typical_high": 1250
+    },
+    {
+      "lowest_price": 561,
+      "price_level": "low",
+      "typical_low": 770,
+      "typical_high": 1250
+    }
+  ],
+  "notes": [],
+  "proposals": [
+    {
+      "strategy": "one_ticket",
+      "price_state": "confirmed",
+      "fare": 563,
+      "bags": {
+        "low": 0,
+        "high": 0,
+        "unknown": []
+      },
+      "total": {
+        "low": 563,
+        "high": 563,
+        "unknown": []
+      },
+      "flags": [],
+      "legs": [
+        {
+          "date": "2027-02-10",
+          "from": "WAW",
+          "to": "GDL",
+          "duration_min": 1311,
+          "stops": 2,
+          "segments": [
+            {
+              "flight_number": "KL 1316",
+              "airline": "KLM",
+              "departure_airport": "WAW",
+              "arrival_airport": "AMS",
+              "departure_time": "2027-02-10 16:55",
+              "arrival_time": "2027-02-10 19:00",
+              "duration_min": 125
+            },
+            {
+              "flight_number": "AM 26",
+              "airline": "Aeromexico",
+              "departure_airport": "AMS",
+              "arrival_airport": "MEX",
+              "departure_time": "2027-02-10 22:00",
+              "arrival_time": "2027-02-11 03:10",
+              "duration_min": 730
+            },
+            {
+              "flight_number": "AM 200",
+              "airline": "Aeromexico",
+              "departure_airport": "MEX",
+              "arrival_airport": "GDL",
+              "departure_time": "2027-02-11 06:01",
+              "arrival_time": "2027-02-11 07:46",
+              "duration_min": 105
+            }
+          ],
+          "layovers": [
+            {
+              "airport": "AMS",
+              "duration_min": 180,
+              "overnight": false
+            },
+            {
+              "airport": "MEX",
+              "duration_min": 171,
+              "overnight": false
+            }
+          ],
+          "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhoeEgoyMDI3LTAyLTEwagcIARIDV0FXcgcIARIDR0RMQAFIAXABmAEC&tfu=EgIIAg"
+        }
+      ],
+      "tickets": [
+        {
+          "legs": [
+            0
+          ],
+          "fare": 563,
+          "booking": {
+            "seller": "SmartFares",
+            "is_airline": false,
+            "price": 563,
+            "option_title": null,
+            "baggage_raw": [
+              "1 free carry-on",
+              "1st checked bag free"
+            ],
+            "booking_request": {
+              "url": "https://www.google.com/travel/clk/f",
+              "post_data": "u=ABtZKS7STkWEwHzlKZMUU-M3GhowNvkhnpnULPKlYTNQyDb8U19iZiFvuBbKcSOx0OxSizd2KHJq3HH1Miy9pNhTOBeiqKZhCgIlWXPhl4m29bGZixSz2mo-OnNryWmzNdQT15KjlHqvnD389GvDW4upzRgM7G4LyfNVeKc-is-xV2IAUX5nJGoFu1YmE4do8PbXrt7QN31p_Znt0lRcDzdqlh4GLyG6NDScvRzyFPcvNKhOIIVkEDOg-F4chzMOithIPEjVz6FbH5-y6um63GMAHNJwLsxZtLDhBHW-WMX9SpW76L1v1L2oqCci-gWC6IWYJj3r9UgkeXoKHbDhJSTlTZaqRy8tKER3y4KU3KFamQINtmtEhBBqK52NNMwPNGYUEoVjtN8POenGgcWJAhPKSLm7euE1YTWOkJ9TvhsNiT9fd_POE2fbn2zKlTGvhJpYNAI3ey44R_G1vDKGiDrIYVHErt-Ujsu4mAyRCjuAzJG2dCgDSbPUwaZFjKtPxluFWIVjK55WHM8fLc0ActBIZJu7ffeswIFhNxwgztFnZ4keQKieZyHMxUZiVJ6Pi8pvzqjpZ9yhde9zy9pB71AvXcai5ZA_bS6OkOFfLnlU7xlqu9PBA5FX8nLOnAxfiu0p_eobtnMkyvbSLOOJRjdWhpChSKlZ9HTggJ7vbOrJuWL6b1nh4pn1yORHhAuH9mc-wX5dZRscSDtH_qQZqu0PPMMD3KkPeo7Msw1wnSMhZFf0YO2HcJVSqUwyLWOE2zg0yqmUQmMKI5SUzG-LBhIK2y-gXVoLzxgKb-baL331KXarGI0d2DQfOBUvsSjTb4oohm9qmImBAuZzDgEFR63h5hwAbXb27oq97o0lRBeW6bwgDdtOW1qZb2Ar3oCUPaJSpkytUrIueU33xa5xyQDBaM_DVSVCzJHbcRXLI71kVqkVVPIc2s5WyNLbqqY-aZ-s2to45NWndso4KNTCAqhNardUoAohMh-27lSj2HEEd63CWQ3UrnOtkZOX_hvDW_CsOMasfKi_Q6XPR7Q5wVE2ffC1aK0GHy1kAvx5do8MWGIATv4l_qhQ8BgOau1596SXoH6YnknB0xVBBx2vy4xab0gauuCpnzlhILVuGgYzOV_hDnt9GwpV903Fz_8Wik8tZW1_3CeFH3ARA-T5af7xCtIWrEpqMCAjUUdW7t5KnhZSsaETwrXZT5rXvy3qp4IiUbJvLnT4rciRuRPniiOF5Uxzkxz5khI7PnUVlhcwDIq0-osjsUY_2wU1tTtPaGvLq08s4x3Rv0VbJFp1FZzj9OqA-Bi7ecIgOse9oziG1suTQPRUm81Khsjlzm-fmr9rpD2JSvK_P0hLnM3eXavgcWknTaP4D9GcOMs7OuUJn6lPbA6q7b1tZ7jNUDoSwL6aIxF1e_Xb2zgy-_x53p_iBPImXXWmwFOoXOwVrIbw5vlaRHXSpnXcO-5YK3GJHFWJzUmSdYUyVvc-WSLwp2wJEE5F3eePSIsBC6tcOro7GB3zzjET8slGH8YtxCM_ymmaa9uFoJmsFoowynVGmsgqsFcZwYkTD-1fpvvuCrxmjwEDrgicZ3-X3g0vZy_bcvBQcCmZePcwVndSLZL9Far5ElWxjrrtJIkuOEFdtQup78pkS11kFSh6Ul17Epk-9OyLU97XATzkzTmFor7vDJXTM4q0NFu0JTNk2jUq_eAeoDh50tOr4poiF1Y-4bv-LLVX8d07QOKBGqWZp49eCRbHZOVtoIgPdFB0y_dgeR_PinkXmg9Yxg1raRYCgwAJZRe-YoRdNF4H7LMhngyYyWRSszn1YTQUfuhGzxvBXznJx0pMv1FBGUutpizpCBHBRTL-DTkv-gQtRaeFyC1knmnHSwphSQXeiZ9YQ_el23rW8o9S_wDU4nMli5yRi95ZeGhMq-XCabKJ8Cg9UifZW-UIiEn-ciTnI2ZBfxHlAtZJgaqc0Pdu6Jdb6QXivqX7LCGlcS984Kka6N9kNjcS3Yq2jKfyc0zdWHZnfJjIldB1Bxs5f608SCpe7OaLkaAITe3Q9M9WGiUKb4rBzT09KakvyxGG5MCp-RgpOx91LU9km5wYCmDWWaRNTB_2zZYtIeAILGhIoVWAMb5B6TGrZG9MYh6zsm6om_U2RgbPEiElwZAMz13riXOreF-HDxH7N95zVXxpircwGiSGMRwHEu6zyjHl0STJkUd4o1492usfTyCZPHgmWjhL9_XZsy9XRC8tsu5vPy3eCBi83FlHmhFfcxsurkLrKcZK8v9U4cp6ScfmtPpSXeE3OaUJjTsdYkFbnzjvD2r5EM2af_oGKlCZLlJZUe_Hp2l3qT7w4L-ID7OEBGPCqxMJ4HWJM78MQQGFUC8YW_ZMTIVibb97qLoPkosfwwNuyhB6g1vDOQ-xJzwRu_JMWzRMiG24SMQu3Ymp3ZqVP1SuB47YnwYcTxWi00KLfzFw3Oj9JZgL0sSErA_YbEdf6JG8r4Tk95CE87ROjg_SPA7ci1iGPjjo1AVDEJNNh1hpH-RRjqML8qknXRUET7z3s_e0B0IIGiykz6h3ltbyccNTiiP5G7887GRal3CLVUwmmUqn9Q_zXwqeMGwnmlP3SZmiC7iNI2W6iUAB4dGJox4lw65ytBq7YIan-d3LntJ0f8HjExEJFbXy4aCYM328P5naiVlKJ66FOE_F5K1hyzp11KeVn63nSNuOmjfv8PfKcpiXT_-ouBTYH85WvB3dnADWl5njnwPSHfs143G1-LcnvujydG0nU5FZ1I4XbKFXH5j9epnHYxNzTcETValaFLT3lrhNKEM88-YrTcOChIRVFQzJtvtqKmouaGiPIGlQIga6fka5JUibw0TP4Fr_6Nveywh80qvQHHN9BMZprjCPL7PY_TQ75aGMbYidhYouqZPUx3QsXC9HBCRy4wizKhyVlrqm0h2SuuCLCa8OSm2Ye8c1yYyBef5kZfSwwRHhURRFjRhDI8Et38iO4Cfj-bDTCipQ1Mkkud5AVcukk_iiGLep7Otn0zRZlXXgpdg2y7f_rVb6Ygt5CQ9YKChIBsFCh5jTUDEn-KqKEbpOgmgXCGjZ0srYx1m2ZSKnUMzqVgvCzPuZaJFO4u5KRn5GXRbu5KJEg_PwayANZyFbbNI_lbk3-eiPCM4b84EQ-vKYVQUmOv-fnuPGQ_vpoIL9w537FQyjnINjL9HfWvx4z3a9aE0eB6GJvQyC0N_usmHwY2_XWjfJtBwW1o0JvgWQycFW1ZlHVSDI8hNpOjAIKkNwHjf4uH8r4CeCCTu6CxIIaaXzcJNf1FUeSUxa57e6oy_eDuMEJiRzcWgu4eVSB37LXrv8ElSyut3shpEVJWATRRSj5gaaXjLlh9YD4YO0HvHRtq1xPgupzQSi5OXP7JzSgTQ2Agm_EuTR2N4TBSrmTwXBG_8plYBO9cCZYQ"
+            }
+          }
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "strategy": "one_ticket",
+      "price_state": "confirmed",
+      "fare": 563,
+      "bags": {
+        "low": 0,
+        "high": 0,
+        "unknown": []
+      },
+      "total": {
+        "low": 563,
+        "high": 563,
+        "unknown": []
+      },
+      "flags": [],
+      "legs": [
+        {
+          "date": "2027-02-09",
+          "from": "WAW",
+          "to": "GDL",
+          "duration_min": 1311,
+          "stops": 2,
+          "segments": [
+            {
+              "flight_number": "KL 1316",
+              "airline": "KLM",
+              "departure_airport": "WAW",
+              "arrival_airport": "AMS",
+              "departure_time": "2027-02-09 16:55",
+              "arrival_time": "2027-02-09 19:00",
+              "duration_min": 125
+            },
+            {
+              "flight_number": "AM 26",
+              "airline": "Aeromexico",
+              "departure_airport": "AMS",
+              "arrival_airport": "MEX",
+              "departure_time": "2027-02-09 22:00",
+              "arrival_time": "2027-02-10 03:10",
+              "duration_min": 730
+            },
+            {
+              "flight_number": "AM 200",
+              "airline": "Aeromexico",
+              "departure_airport": "MEX",
+              "arrival_airport": "GDL",
+              "departure_time": "2027-02-10 06:01",
+              "arrival_time": "2027-02-10 07:46",
+              "duration_min": 105
+            }
+          ],
+          "layovers": [
+            {
+              "airport": "AMS",
+              "duration_min": 180,
+              "overnight": false
+            },
+            {
+              "airport": "MEX",
+              "duration_min": 171,
+              "overnight": false
+            }
+          ],
+          "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhoeEgoyMDI3LTAyLTA5agcIARIDV0FXcgcIARIDR0RMQAFIAXABmAEC&tfu=EgIIAg"
+        }
+      ],
+      "tickets": [
+        {
+          "legs": [
+            0
+          ],
+          "fare": 563,
+          "booking": {
+            "seller": "SmartFares",
+            "is_airline": false,
+            "price": 563,
+            "option_title": null,
+            "baggage_raw": [
+              "1 free carry-on",
+              "1st checked bag free"
+            ],
+            "booking_request": {
+              "url": "https://www.google.com/travel/clk/f",
+              "post_data": "u=ABtZKS7rW0nkaFBCmlzv4WVByRNNo7S3PGGMyw0RWYcIvQ5znBN19LZ3EGQq6UeKPNm-NsA5gR3WFQJPaO0P6D52vkeOW7uBbX5odch3LCsu2jT1sQ_NAvKII-ts7-4A-bycXhBevSZC1eeXftufJrtQebvcQGNf8hC45T4iJkBBVgY3JvxwRm8bAgxoLCOIKJjsM42fDLMffcnWQKQytmIWfyJH_-tv6kcdcU9sKdEfZJ-kVs-HR46c6h6YAWVwJg33AR1Euu-YYQytgSjpSnNZh9Sw9VDGiSpzIp6YtNzl9aL4aqAMHOX6EAZD1RCm-XGb15d0LLYbK-tDiyShBUX1EOTVEc7MLKg0PSdnK5gsY62QlijzlcFNpwSGv8vXrIAkal4Ckd4bSGxfmPrTeeqE51gXs97EWm7tVR0_Asfao6B-FKpJoICQDexI-yPsYBP1gxMo7fxm8TebnGYBkwjfUtzdRQyTgjBxA308rPuIHzI0ECCsJWYpcu2HaBOnbgxe175iY4MAQKanmZaS10jKZ6wf-zqDOECqK0sFcTZ5iYYB86HzZ4jsPbrP-gVwmezSCBIWXN3qaM-knfwRKfDuAC6rzvMcVihk_o2w1cHhlhUC237GNzURAXGgZLSk9zKjlTeA_zVU_2KE7_W7RpNTND60E7VhxYMYYCJke4Py3vAGRRU30TrSoQoqBnsNz0c9v7mi9dlNX4cS-XdEkyuk0DSaNaLxJtgmux9d0VBxSKD1KwvdLh18ML1VZlT8JJCOdLIleFdb9o0Ffp3JNzn3gNYknOp5XmtgrFoMR-uHQdnMoVmAr034MwRmvorTFUEGNPuhSheuH78jee44BCUTZKvryNqsaKman9LK92piOW4-CEADPYdN8p3py961_YU2yfP4ew6xOZNCP4Yy32A492luxp6Yjtj1r1kGeMpFkwp077_vor8a5jUVMirE_IbXi2vtKAboF3KXU9_ObE4GV33WlZGb69pymMb16DcHjkhOeyubkqExE8gvDua_WpHZYroOMy6uzt1oR68cczBrg424vAUqzA4himL4-dva4to1tzZG6litUrQyB8MvxMsuHPgmj89-vKjlfMh4fMtvRkk7E2dHsO-bCIIgRpHdUPGUo_o-ijKr7t3ynmCJAyAGma-Sht_F7GfBSKvIhb30hvoPqBnE4preP2DmNQV2qROCfl_mVRioYYtIXUtkr7At1bMjO7Kki2FdiwrquSxLYZXQRu3pSkeJrQ79oWC02eR2ZprHqxa1dfi6hGW-rugN7qaIpMBXkPnAVTz1YyHLkEZ9-RRNUoYCkFWAS_MXGeWQIYFf6MDx3uWiuhXjjm4O4tWrmY-9Ue84x9-lgz4gCnDyLNf7EJ4GRgRkFhBCzEsnD6mQ8mCv4llwcXSiupxh422okShaIysf6ujGErcgX0Zhm5Hr3noj2mpqcDnOOaoBkUAjOGO3587yF7PEItHqmv7fXpuSGPZkDI0Tdp8HeGnsbFsxP-Jj5EuNvtXOmJZh5mgcERGLmNOR1jiMlDX-9QQtcW_33UVhq-1-EDzJ0Y6JDebdS-Na5sEqJl_USAL7aq6PRuI5imBudfqEH_w3WIZ7RvvLDKfKce3axPZnoDBRteV3A61eqVLOmmfXjXv8LatyUJaP7AFYCctTBAC6vYKh68XKDVxLwl3fDNhJjhLVDSFMsTm8UGX04hPOxVhk-SJAsr0kW2Vy7ZFHvDuLIOV2MBzzssjCF9NTHxb1sfQRLDENbOEzoyhu8FSEPFDdlRGI9F-zG9ZE_rraYJpYmdGJM3BAWGqIOu4Qv-cVtLNgr66d05f0QJDrgnnrVpv3CBYPb8-nAQFgRfN477gmq1Bdup5obrd0wyNz3v0gtFia-cqWfNPtSP7xic3FQzofzWKS7OR8lhMtG0jvPaDqdspmqw1Ljlk62bwgUHoyXKxuzAANbsLmo0kDOxpnfGJVJ8FgiORfPbN__aB2gBd-DSymnDSncqEfRQ6k9lV8EOqGOHJT0NC2WCO1lQ6uvIbCKOFOOR8rtCvQfYmLQVhWPmSsMN9jjs7GDjKhbXP0ds_A519rQZ14UTB5X3tf9dBxCUxi5z7mbSHHtUQPd4P16ek3sg1rzMbVaAjk84hGARoOXPC1J2Uf8q7Zr55f5bE6AaGqgNTXQT8Ej2znQW4umFyfrZ-ylAB3G1h592AUGXiBuUEQZPbIsksvb6UIuaIICX6G4Y7TRlvbOsqo3vtlwQWmKPSAQ8h9TnPF6mV6kGynHTWZChi0JO4zyffAmp_b7MHQ8cyHlUjKfqO6GtHJiglOrwwHyKzSrs_B78IauySpRRoFJ6fCj3kO87znH3dFc13UyezO0OK-ID4qzMiNMXM7qPC8oqaqIX3EeyNoDupsSP6c0xNWFBIA2W143FZG43-lSG1ochurvLxorJLLwfAZVr3xtMUAWSPB7apMseGhrCxYvuFbKtJqKmegi3yn7TQGQ0RAXApXXVB7UytCoWssVaSTa0IrZvNlNyS6Ann5iNE6kBGy5dVogFOV3jIPktxGJkZ2eWf-euX9QC-MZrXkGDB0y1euB4jCDXjTQqlWmRz3K4ZUmy7B9zc1HVM5ISv4_UlvBDoOOtsKRH4F2mwccaKOvzN8S-T7lRxkWgIMgX1wM5fxLpNeF1mNe94iNIOgC24Sa0f7Vck7LhMisWrcWTijknTLABKuUkyoTANqOw7QOxj75o8-qf5XHZIIRW8i0xUlBBg0KPIwqgCIEzZrXszOP-oM6gm5Sab7jWCWB7XPFfBbLhkZLMHg7-RpPn4YiD5SNTSeuzVnpfXIcma0d91UErCLSBHebcfNquOhlIrglIcO6L_PDGNrjvLjiirSBfk-ldHLj6qaLnZEmhXreEmn3qALUVYmS00sZS1LLR1ZwzfSxNGvcugqKpKtBj8V9EwKUmzMmVefGM00FP3oqlrfstG1cEw78xnGy1dP08Ev9wBSdhCJOi7cdCZmKQqxlbWscKk8EMnAzAIu2C8MhMxHW-200qKyIACY3x-FgjOdcURA7f-4iGWHAQBDBLmiX-CitlzgtmIyiDkGKAoqNEWABh4Kq70uDnE1e41CWPntg1mtu2ZYggF2H_ckLOB5Fx_gY8JvSsBS8ellCYIv7lTvg0dD9o-VAVGKks0sZZq2cPgASvrRLLcvh_jMl7_TgAyNl8-upp9-VQ3uPvpFPonVvBXih8wj4mp8JmkgOsXWOuavMAhXhnHaYXALKJHAG4uD3pQNBguSO_7bEEkfOjp5jQsueeLfrURhx9I3URKkY5liMNwb104SOFDFbfkr4MkOmW14MpaE0RXtRg7CPZfJzruxo3Gw0dkHyya-lz6jgZNobtYl6I7jK7BqmT_RRC22yLWSWXxaPOEa4feDZ3CQZbtA5RN1pdIe98I6I-s2QiVD73K8"
+            }
+          }
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "strategy": "one_ticket",
+      "price_state": "could_win",
+      "fare": 580,
+      "bags": {
+        "low": 0,
+        "high": 0,
+        "unknown": [
+          "bag policy not fetched"
+        ]
+      },
+      "total": {
+        "low": 580,
+        "high": 580,
+        "unknown": [
+          "bag policy not fetched"
+        ]
+      },
+      "flags": [],
+      "legs": [
+        {
+          "date": "2027-02-09",
+          "from": "WAW",
+          "to": "GDL",
+          "duration_min": 1281,
+          "stops": 2,
+          "segments": [
+            {
+              "flight_number": "AF 1047",
+              "airline": "Air France",
+              "departure_airport": "WAW",
+              "arrival_airport": "CDG",
+              "departure_time": "2027-02-09 17:25",
+              "arrival_time": "2027-02-09 20:00",
+              "duration_min": 155
+            },
+            {
+              "flight_number": "AM 4",
+              "airline": "Aeromexico",
+              "departure_airport": "CDG",
+              "arrival_airport": "MEX",
+              "departure_time": "2027-02-09 23:00",
+              "arrival_time": "2027-02-10 04:20",
+              "duration_min": 740
+            },
+            {
+              "flight_number": "AM 200",
+              "airline": "Aeromexico",
+              "departure_airport": "MEX",
+              "arrival_airport": "GDL",
+              "departure_time": "2027-02-10 06:01",
+              "arrival_time": "2027-02-10 07:46",
+              "duration_min": 105
+            }
+          ],
+          "layovers": [
+            {
+              "airport": "CDG",
+              "duration_min": 180,
+              "overnight": false
+            },
+            {
+              "airport": "MEX",
+              "duration_min": 101,
+              "overnight": false
+            }
+          ],
+          "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhoeEgoyMDI3LTAyLTA5agcIARIDV0FXcgcIARIDR0RMQAFIAXABmAEC&tfu=EgIIAg"
+        }
+      ],
+      "tickets": [
+        {
+          "legs": [
+            0
+          ],
+          "fare": 580,
+          "booking": null
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "strategy": "one_ticket",
+      "price_state": "could_win",
+      "fare": 580,
+      "bags": {
+        "low": 0,
+        "high": 0,
+        "unknown": [
+          "bag policy not fetched"
+        ]
+      },
+      "total": {
+        "low": 580,
+        "high": 580,
+        "unknown": [
+          "bag policy not fetched"
+        ]
+      },
+      "flags": [],
+      "legs": [
+        {
+          "date": "2027-02-11",
+          "from": "WAW",
+          "to": "GDL",
+          "duration_min": 1311,
+          "stops": 2,
+          "segments": [
+            {
+              "flight_number": "KL 1316",
+              "airline": "KLM",
+              "departure_airport": "WAW",
+              "arrival_airport": "AMS",
+              "departure_time": "2027-02-11 16:55",
+              "arrival_time": "2027-02-11 19:00",
+              "duration_min": 125
+            },
+            {
+              "flight_number": "AM 26",
+              "airline": "Aeromexico",
+              "departure_airport": "AMS",
+              "arrival_airport": "MEX",
+              "departure_time": "2027-02-11 22:00",
+              "arrival_time": "2027-02-12 03:10",
+              "duration_min": 730
+            },
+            {
+              "flight_number": "AM 200",
+              "airline": "Aeromexico",
+              "departure_airport": "MEX",
+              "arrival_airport": "GDL",
+              "departure_time": "2027-02-12 06:01",
+              "arrival_time": "2027-02-12 07:46",
+              "duration_min": 105
+            }
+          ],
+          "layovers": [
+            {
+              "airport": "AMS",
+              "duration_min": 180,
+              "overnight": false
+            },
+            {
+              "airport": "MEX",
+              "duration_min": 171,
+              "overnight": false
+            }
+          ],
+          "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhoeEgoyMDI3LTAyLTExagcIARIDV0FXcgcIARIDR0RMQAFIAXABmAEC&tfu=EgIIAg"
+        }
+      ],
+      "tickets": [
+        {
+          "legs": [
+            0
+          ],
+          "fare": 580,
+          "booking": null
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "strategy": "one_ticket",
+      "price_state": "cannot_win",
+      "fare": 586,
+      "bags": {
+        "low": 0,
+        "high": 0,
+        "unknown": [
+          "bag policy not fetched"
+        ]
+      },
+      "total": {
+        "low": 586,
+        "high": 586,
+        "unknown": [
+          "bag policy not fetched"
+        ]
+      },
+      "flags": [],
+      "legs": [
+        {
+          "date": "2027-02-11",
+          "from": "WAW",
+          "to": "GDL",
+          "duration_min": 1541,
+          "stops": 2,
+          "segments": [
+            {
+              "flight_number": "AF 1147",
+              "airline": "Air France",
+              "departure_airport": "WAW",
+              "arrival_airport": "CDG",
+              "departure_time": "2027-02-11 13:05",
+              "arrival_time": "2027-02-11 15:45",
+              "duration_min": 160
+            },
+            {
+              "flight_number": "AM 4",
+              "airline": "Aeromexico",
+              "departure_airport": "CDG",
+              "arrival_airport": "MEX",
+              "departure_time": "2027-02-11 23:00",
+              "arrival_time": "2027-02-12 04:20",
+              "duration_min": 740
+            },
+            {
+              "flight_number": "AM 200",
+              "airline": "Aeromexico",
+              "departure_airport": "MEX",
+              "arrival_airport": "GDL",
+              "departure_time": "2027-02-12 06:01",
+              "arrival_time": "2027-02-12 07:46",
+              "duration_min": 105
+            }
+          ],
+          "layovers": [
+            {
+              "airport": "CDG",
+              "duration_min": 435,
+              "overnight": false
+            },
+            {
+              "airport": "MEX",
+              "duration_min": 101,
+              "overnight": false
+            }
+          ],
+          "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhoeEgoyMDI3LTAyLTExagcIARIDV0FXcgcIARIDR0RMQAFIAXABmAEC&tfu=EgIIAg"
+        }
+      ],
+      "tickets": [
+        {
+          "legs": [
+            0
+          ],
+          "fare": 586,
+          "booking": null
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "strategy": "via_split",
+      "price_state": "cannot_win",
+      "fare": 692,
+      "bags": {
+        "low": 0,
+        "high": 0,
+        "unknown": [
+          "bag policy not fetched"
+        ]
+      },
+      "total": {
+        "low": 692,
+        "high": 692,
+        "unknown": [
+          "bag policy not fetched"
+        ]
+      },
+      "flags": [
+        "self_transfer"
+      ],
+      "legs": [
+        {
+          "date": "2027-02-10",
+          "from": "WAW",
+          "to": "MEX",
+          "duration_min": 1310,
+          "stops": 2,
+          "segments": [
+            {
+              "flight_number": "BA 851",
+              "airline": "British Airways",
+              "departure_airport": "WAW",
+              "arrival_airport": "LHR",
+              "departure_time": "2027-02-10 07:20",
+              "arrival_time": "2027-02-10 09:25",
+              "duration_min": 185
+            },
+            {
+              "flight_number": "IB 714",
+              "airline": "Iberia",
+              "departure_airport": "LHR",
+              "arrival_airport": "MAD",
+              "departure_time": "2027-02-10 10:45",
+              "arrival_time": "2027-02-10 14:15",
+              "duration_min": 150
+            },
+            {
+              "flight_number": "IB 311",
+              "airline": "Iberia",
+              "departure_airport": "MAD",
+              "arrival_airport": "MEX",
+              "departure_time": "2027-02-10 16:50",
+              "arrival_time": "2027-02-10 22:10",
+              "duration_min": 740
+            }
+          ],
+          "layovers": [
+            {
+              "airport": "LHR",
+              "duration_min": 80,
+              "overnight": false
+            },
+            {
+              "airport": "MAD",
+              "duration_min": 155,
+              "overnight": false
+            }
+          ],
+          "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhoeEgoyMDI3LTAyLTEwagcIARIDV0FXcgcIARIDTUVYQAFIAXABmAEC&tfu=EgIIAg"
+        },
+        {
+          "date": "2027-02-11",
+          "from": "MEX",
+          "to": "GDL",
+          "duration_min": 79,
+          "stops": 0,
+          "segments": [
+            {
+              "flight_number": "VB 1398",
+              "airline": "Viva",
+              "departure_airport": "MEX",
+              "arrival_airport": "GDL",
+              "departure_time": "2027-02-11 16:00",
+              "arrival_time": "2027-02-11 17:19",
+              "duration_min": 79
+            }
+          ],
+          "layovers": [],
+          "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhoeEgoyMDI3LTAyLTExagcIARIDTUVYcgcIARIDR0RMQAFIAXABmAEC&tfu=EgIIAg"
+        }
+      ],
+      "tickets": [
+        {
+          "legs": [
+            0
+          ],
+          "fare": 644,
+          "booking": null
+        },
+        {
+          "legs": [
+            1
+          ],
+          "fare": 48,
+          "booking": null
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "strategy": "via_split",
+      "price_state": "cannot_win",
+      "fare": 692,
+      "bags": {
+        "low": 0,
+        "high": 0,
+        "unknown": [
+          "bag policy not fetched"
+        ]
+      },
+      "total": {
+        "low": 692,
+        "high": 692,
+        "unknown": [
+          "bag policy not fetched"
+        ]
+      },
+      "flags": [
+        "self_transfer"
+      ],
+      "legs": [
+        {
+          "date": "2027-02-10",
+          "from": "WAW",
+          "to": "MEX",
+          "duration_min": 1310,
+          "stops": 2,
+          "segments": [
+            {
+              "flight_number": "BA 851",
+              "airline": "British Airways",
+              "departure_airport": "WAW",
+              "arrival_airport": "LHR",
+              "departure_time": "2027-02-10 07:20",
+              "arrival_time": "2027-02-10 09:25",
+              "duration_min": 185
+            },
+            {
+              "flight_number": "IB 714",
+              "airline": "Iberia",
+              "departure_airport": "LHR",
+              "arrival_airport": "MAD",
+              "departure_time": "2027-02-10 10:45",
+              "arrival_time": "2027-02-10 14:15",
+              "duration_min": 150
+            },
+            {
+              "flight_number": "IB 311",
+              "airline": "Iberia",
+              "departure_airport": "MAD",
+              "arrival_airport": "MEX",
+              "departure_time": "2027-02-10 16:50",
+              "arrival_time": "2027-02-10 22:10",
+              "duration_min": 740
+            }
+          ],
+          "layovers": [
+            {
+              "airport": "LHR",
+              "duration_min": 80,
+              "overnight": false
+            },
+            {
+              "airport": "MAD",
+              "duration_min": 155,
+              "overnight": false
+            }
+          ],
+          "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhoeEgoyMDI3LTAyLTEwagcIARIDV0FXcgcIARIDTUVYQAFIAXABmAEC&tfu=EgIIAg"
+        },
+        {
+          "date": "2027-02-11",
+          "from": "MEX",
+          "to": "GDL",
+          "duration_min": 79,
+          "stops": 0,
+          "segments": [
+            {
+              "flight_number": "VB 1066",
+              "airline": "Viva",
+              "departure_airport": "MEX",
+              "arrival_airport": "GDL",
+              "departure_time": "2027-02-11 18:00",
+              "arrival_time": "2027-02-11 19:19",
+              "duration_min": 79
+            }
+          ],
+          "layovers": [],
+          "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhoeEgoyMDI3LTAyLTExagcIARIDTUVYcgcIARIDR0RMQAFIAXABmAEC&tfu=EgIIAg"
+        }
+      ],
+      "tickets": [
+        {
+          "legs": [
+            0
+          ],
+          "fare": 644,
+          "booking": null
+        },
+        {
+          "legs": [
+            1
+          ],
+          "fare": 48,
+          "booking": null
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "strategy": "via_split",
+      "price_state": "cannot_win",
+      "fare": 692,
+      "bags": {
+        "low": 0,
+        "high": 0,
+        "unknown": [
+          "bag policy not fetched"
+        ]
+      },
+      "total": {
+        "low": 692,
+        "high": 692,
+        "unknown": [
+          "bag policy not fetched"
+        ]
+      },
+      "flags": [
+        "self_transfer"
+      ],
+      "legs": [
+        {
+          "date": "2027-02-10",
+          "from": "WAW",
+          "to": "MEX",
+          "duration_min": 1310,
+          "stops": 2,
+          "segments": [
+            {
+              "flight_number": "BA 851",
+              "airline": "British Airways",
+              "departure_airport": "WAW",
+              "arrival_airport": "LHR",
+              "departure_time": "2027-02-10 07:20",
+              "arrival_time": "2027-02-10 09:25",
+              "duration_min": 185
+            },
+            {
+              "flight_number": "IB 714",
+              "airline": "Iberia",
+              "departure_airport": "LHR",
+              "arrival_airport": "MAD",
+              "departure_time": "2027-02-10 10:45",
+              "arrival_time": "2027-02-10 14:15",
+              "duration_min": 150
+            },
+            {
+              "flight_number": "IB 311",
+              "airline": "Iberia",
+              "departure_airport": "MAD",
+              "arrival_airport": "MEX",
+              "departure_time": "2027-02-10 16:50",
+              "arrival_time": "2027-02-10 22:10",
+              "duration_min": 740
+            }
+          ],
+          "layovers": [
+            {
+              "airport": "LHR",
+              "duration_min": 80,
+              "overnight": false
+            },
+            {
+              "airport": "MAD",
+              "duration_min": 155,
+              "overnight": false
+            }
+          ],
+          "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhoeEgoyMDI3LTAyLTEwagcIARIDV0FXcgcIARIDTUVYQAFIAXABmAEC&tfu=EgIIAg"
+        },
+        {
+          "date": "2027-02-11",
+          "from": "MEX",
+          "to": "GDL",
+          "duration_min": 86,
+          "stops": 0,
+          "segments": [
+            {
+              "flight_number": "VB 1062",
+              "airline": "Viva",
+              "departure_airport": "MEX",
+              "arrival_airport": "GDL",
+              "departure_time": "2027-02-11 13:15",
+              "arrival_time": "2027-02-11 14:41",
+              "duration_min": 86
+            }
+          ],
+          "layovers": [],
+          "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhoeEgoyMDI3LTAyLTExagcIARIDTUVYcgcIARIDR0RMQAFIAXABmAEC&tfu=EgIIAg"
+        }
+      ],
+      "tickets": [
+        {
+          "legs": [
+            0
+          ],
+          "fare": 644,
+          "booking": null
+        },
+        {
+          "legs": [
+            1
+          ],
+          "fare": 48,
+          "booking": null
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "strategy": "one_ticket",
+      "price_state": "cannot_win",
+      "fare": 732,
+      "bags": {
+        "low": 0,
+        "high": 0,
+        "unknown": [
+          "bag policy not fetched"
+        ]
+      },
+      "total": {
+        "low": 732,
+        "high": 732,
+        "unknown": [
+          "bag policy not fetched"
+        ]
+      },
+      "flags": [],
+      "legs": [
+        {
+          "date": "2027-02-11",
+          "from": "WAW",
+          "to": "GDL",
+          "duration_min": 1234,
+          "stops": 2,
+          "segments": [
+            {
+              "flight_number": "AY 1142",
+              "airline": "Finnair",
+              "departure_airport": "WAW",
+              "arrival_airport": "HEL",
+              "departure_time": "2027-02-11 08:50",
+              "arrival_time": "2027-02-11 11:35",
+              "duration_min": 105
+            },
+            {
+              "flight_number": "AY 19",
+              "airline": "Finnair",
+              "departure_airport": "HEL",
+              "arrival_airport": "DFW",
+              "departure_time": "2027-02-11 12:30",
+              "arrival_time": "2027-02-11 15:10",
+              "duration_min": 640
+            },
+            {
+              "flight_number": "AA 2313",
+              "airline": "American",
+              "departure_airport": "DFW",
+              "arrival_airport": "GDL",
+              "departure_time": "2027-02-11 19:40",
+              "arrival_time": "2027-02-11 22:24",
+              "duration_min": 164
+            }
+          ],
+          "layovers": [
+            {
+              "airport": "HEL",
+              "duration_min": 55,
+              "overnight": false
+            },
+            {
+              "airport": "DFW",
+              "duration_min": 270,
+              "overnight": false
+            }
+          ],
+          "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhoeEgoyMDI3LTAyLTExagcIARIDV0FXcgcIARIDR0RMQAFIAXABmAEC&tfu=EgIIAg"
+        }
+      ],
+      "tickets": [
+        {
+          "legs": [
+            0
+          ],
+          "fare": 732,
+          "booking": null
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "strategy": "one_ticket",
+      "price_state": "cannot_win",
+      "fare": 732,
+      "bags": {
+        "low": 0,
+        "high": 0,
+        "unknown": [
+          "bag policy not fetched"
+        ]
+      },
+      "total": {
+        "low": 732,
+        "high": 732,
+        "unknown": [
+          "bag policy not fetched"
+        ]
+      },
+      "flags": [],
+      "legs": [
+        {
+          "date": "2027-02-10",
+          "from": "WAW",
+          "to": "GDL",
+          "duration_min": 2044,
+          "stops": 2,
+          "segments": [
+            {
+              "flight_number": "AY 1146",
+              "airline": "Finnair",
+              "departure_airport": "WAW",
+              "arrival_airport": "HEL",
+              "departure_time": "2027-02-10 19:20",
+              "arrival_time": "2027-02-10 22:05",
+              "duration_min": 105
+            },
+            {
+              "flight_number": "AY 19",
+              "airline": "Finnair",
+              "departure_airport": "HEL",
+              "arrival_airport": "DFW",
+              "departure_time": "2027-02-11 12:30",
+              "arrival_time": "2027-02-11 15:10",
+              "duration_min": 640
+            },
+            {
+              "flight_number": "AA 2313",
+              "airline": "American",
+              "departure_airport": "DFW",
+              "arrival_airport": "GDL",
+              "departure_time": "2027-02-11 19:40",
+              "arrival_time": "2027-02-11 22:24",
+              "duration_min": 164
+            }
+          ],
+          "layovers": [
+            {
+              "airport": "HEL",
+              "duration_min": 865,
+              "overnight": false
+            },
+            {
+              "airport": "DFW",
+              "duration_min": 270,
+              "overnight": false
+            }
+          ],
+          "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhoeEgoyMDI3LTAyLTEwagcIARIDV0FXcgcIARIDR0RMQAFIAXABmAEC&tfu=EgIIAg"
+        }
+      ],
+      "tickets": [
+        {
+          "legs": [
+            0
+          ],
+          "fare": 732,
+          "booking": null
+        }
+      ],
+      "rank": 10
+    },
+    {
+      "strategy": "one_ticket",
+      "price_state": "cannot_win",
+      "fare": 732,
+      "bags": {
+        "low": 0,
+        "high": 0,
+        "unknown": [
+          "bag policy not fetched"
+        ]
+      },
+      "total": {
+        "low": 732,
+        "high": 732,
+        "unknown": [
+          "bag policy not fetched"
+        ]
+      },
+      "flags": [],
+      "legs": [
+        {
+          "date": "2027-02-11",
+          "from": "WAW",
+          "to": "GDL",
+          "duration_min": 2044,
+          "stops": 2,
+          "segments": [
+            {
+              "flight_number": "AY 1146",
+              "airline": "Finnair",
+              "departure_airport": "WAW",
+              "arrival_airport": "HEL",
+              "departure_time": "2027-02-11 19:20",
+              "arrival_time": "2027-02-11 22:05",
+              "duration_min": 105
+            },
+            {
+              "flight_number": "AY 19",
+              "airline": "Finnair",
+              "departure_airport": "HEL",
+              "arrival_airport": "DFW",
+              "departure_time": "2027-02-12 12:30",
+              "arrival_time": "2027-02-12 15:10",
+              "duration_min": 640
+            },
+            {
+              "flight_number": "AA 2313",
+              "airline": "American",
+              "departure_airport": "DFW",
+              "arrival_airport": "GDL",
+              "departure_time": "2027-02-12 19:40",
+              "arrival_time": "2027-02-12 22:24",
+              "duration_min": 164
+            }
+          ],
+          "layovers": [
+            {
+              "airport": "HEL",
+              "duration_min": 865,
+              "overnight": false
+            },
+            {
+              "airport": "DFW",
+              "duration_min": 270,
+              "overnight": false
+            }
+          ],
+          "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhoeEgoyMDI3LTAyLTExagcIARIDV0FXcgcIARIDR0RMQAFIAXABmAEC&tfu=EgIIAg"
+        }
+      ],
+      "tickets": [
+        {
+          "legs": [
+            0
+          ],
+          "fare": 732,
+          "booking": null
+        }
+      ],
+      "rank": 11
+    },
+    {
+      "strategy": "one_ticket",
+      "price_state": "cannot_win",
+      "fare": 742,
+      "bags": {
+        "low": 0,
+        "high": 0,
+        "unknown": [
+          "bag policy not fetched"
+        ]
+      },
+      "total": {
+        "low": 742,
+        "high": 742,
+        "unknown": [
+          "bag policy not fetched"
+        ]
+      },
+      "flags": [],
+      "legs": [
+        {
+          "date": "2027-02-09",
+          "from": "WAW",
+          "to": "GDL",
+          "duration_min": 2017,
+          "stops": 2,
+          "segments": [
+            {
+              "flight_number": "AY 1142",
+              "airline": "Finnair",
+              "departure_airport": "WAW",
+              "arrival_airport": "HEL",
+              "departure_time": "2027-02-09 08:50",
+              "arrival_time": "2027-02-09 11:35",
+              "duration_min": 105
+            },
+            {
+              "flight_number": "AY 19",
+              "airline": "Finnair",
+              "departure_airport": "HEL",
+              "arrival_airport": "DFW",
+              "departure_time": "2027-02-09 12:30",
+              "arrival_time": "2027-02-09 15:10",
+              "duration_min": 640
+            },
+            {
+              "flight_number": "AA 1174",
+              "airline": "American",
+              "departure_airport": "DFW",
+              "arrival_airport": "GDL",
+              "departure_time": "2027-02-10 08:36",
+              "arrival_time": "2027-02-10 11:27",
+              "duration_min": 171
+            }
+          ],
+          "layovers": [
+            {
+              "airport": "HEL",
+              "duration_min": 55,
+              "overnight": false
+            },
+            {
+              "airport": "DFW",
+              "duration_min": 1046,
+              "overnight": false
+            }
+          ],
+          "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhoeEgoyMDI3LTAyLTA5agcIARIDV0FXcgcIARIDR0RMQAFIAXABmAEC&tfu=EgIIAg"
+        }
+      ],
+      "tickets": [
+        {
+          "legs": [
+            0
+          ],
+          "fare": 742,
+          "booking": null
+        }
+      ],
+      "rank": 12
+    },
+    {
+      "strategy": "one_ticket",
+      "price_state": "cannot_win",
+      "fare": 742,
+      "bags": {
+        "low": 0,
+        "high": 0,
+        "unknown": [
+          "bag policy not fetched"
+        ]
+      },
+      "total": {
+        "low": 742,
+        "high": 742,
+        "unknown": [
+          "bag policy not fetched"
+        ]
+      },
+      "flags": [],
+      "legs": [
+        {
+          "date": "2027-02-10",
+          "from": "WAW",
+          "to": "GDL",
+          "duration_min": 2230,
+          "stops": 2,
+          "segments": [
+            {
+              "flight_number": "AY 1142",
+              "airline": "Finnair",
+              "departure_airport": "WAW",
+              "arrival_airport": "HEL",
+              "departure_time": "2027-02-10 08:50",
+              "arrival_time": "2027-02-10 11:35",
+              "duration_min": 105
+            },
+            {
+              "flight_number": "AY 19",
+              "airline": "Finnair",
+              "departure_airport": "HEL",
+              "arrival_airport": "DFW",
+              "departure_time": "2027-02-10 12:30",
+              "arrival_time": "2027-02-10 15:10",
+              "duration_min": 640
+            },
+            {
+              "flight_number": "AA 1174",
+              "airline": "American",
+              "departure_airport": "DFW",
+              "arrival_airport": "GDL",
+              "departure_time": "2027-02-11 12:17",
+              "arrival_time": "2027-02-11 15:00",
+              "duration_min": 163
+            }
+          ],
+          "layovers": [
+            {
+              "airport": "HEL",
+              "duration_min": 55,
+              "overnight": false
+            },
+            {
+              "airport": "DFW",
+              "duration_min": 1267,
+              "overnight": false
+            }
+          ],
+          "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhoeEgoyMDI3LTAyLTEwagcIARIDV0FXcgcIARIDR0RMQAFIAXABmAEC&tfu=EgIIAg"
+        }
+      ],
+      "tickets": [
+        {
+          "legs": [
+            0
+          ],
+          "fare": 742,
+          "booking": null
+        }
+      ],
+      "rank": 13
+    },
+    {
+      "strategy": "one_ticket",
+      "price_state": "cannot_win",
+      "fare": 757,
+      "bags": {
+        "low": 0,
+        "high": 0,
+        "unknown": [
+          "bag policy not fetched"
+        ]
+      },
+      "total": {
+        "low": 757,
+        "high": 757,
+        "unknown": [
+          "bag policy not fetched"
+        ]
+      },
+      "flags": [],
+      "legs": [
+        {
+          "date": "2027-02-11",
+          "from": "WAW",
+          "to": "GDL",
+          "duration_min": 1344,
+          "stops": 2,
+          "segments": [
+            {
+              "flight_number": "BA 851",
+              "airline": "British Airways",
+              "departure_airport": "WAW",
+              "arrival_airport": "LHR",
+              "departure_time": "2027-02-11 07:00",
+              "arrival_time": "2027-02-11 09:05",
+              "duration_min": 185
+            },
+            {
+              "flight_number": "AA 79",
+              "airline": "American",
+              "departure_airport": "LHR",
+              "arrival_airport": "DFW",
+              "departure_time": "2027-02-11 11:15",
+              "arrival_time": "2027-02-11 15:40",
+              "duration_min": 625
+            },
+            {
+              "flight_number": "AA 2313",
+              "airline": "American",
+              "departure_airport": "DFW",
+              "arrival_airport": "GDL",
+              "departure_time": "2027-02-11 19:40",
+              "arrival_time": "2027-02-11 22:24",
+              "duration_min": 164
+            }
+          ],
+          "layovers": [
+            {
+              "airport": "LHR",
+              "duration_min": 130,
+              "overnight": false
+            },
+            {
+              "airport": "DFW",
+              "duration_min": 240,
+              "overnight": false
+            }
+          ],
+          "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhoeEgoyMDI3LTAyLTExagcIARIDV0FXcgcIARIDR0RMQAFIAXABmAEC&tfu=EgIIAg"
+        }
+      ],
+      "tickets": [
+        {
+          "legs": [
+            0
+          ],
+          "fare": 757,
+          "booking": null
+        }
+      ],
+      "rank": 14
+    },
+    {
+      "strategy": "one_ticket",
+      "price_state": "cannot_win",
+      "fare": 1029,
+      "bags": {
+        "low": 0,
+        "high": 0,
+        "unknown": [
+          "bag policy not fetched"
+        ]
+      },
+      "total": {
+        "low": 1029,
+        "high": 1029,
+        "unknown": [
+          "bag policy not fetched"
+        ]
+      },
+      "flags": [],
+      "legs": [
+        {
+          "date": "2027-02-09",
+          "from": "WAW",
+          "to": "GDL",
+          "duration_min": 1505,
+          "stops": 2,
+          "segments": [
+            {
+              "flight_number": "TK 1766",
+              "airline": "Turkish Airlines",
+              "departure_airport": "WAW",
+              "arrival_airport": "IST",
+              "departure_time": "2027-02-09 19:10",
+              "arrival_time": "2027-02-09 23:45",
+              "duration_min": 155
+            },
+            {
+              "flight_number": "TK 184",
+              "airline": "Turkish Airlines",
+              "departure_airport": "IST",
+              "arrival_airport": "MEX",
+              "departure_time": "2027-02-10 01:55",
+              "arrival_time": "2027-02-10 07:35",
+              "duration_min": 880
+            },
+            {
+              "flight_number": "Y4 142",
+              "airline": "Volaris",
+              "departure_airport": "MEX",
+              "arrival_airport": "GDL",
+              "departure_time": "2027-02-10 11:55",
+              "arrival_time": "2027-02-10 13:15",
+              "duration_min": 80
+            }
+          ],
+          "layovers": [
+            {
+              "airport": "IST",
+              "duration_min": 130,
+              "overnight": false
+            },
+            {
+              "airport": "MEX",
+              "duration_min": 260,
+              "overnight": false
+            }
+          ],
+          "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhoeEgoyMDI3LTAyLTA5agcIARIDV0FXcgcIARIDR0RMQAFIAXABmAEC&tfu=EgIIAg"
+        }
+      ],
+      "tickets": [
+        {
+          "legs": [
+            0
+          ],
+          "fare": 1029,
+          "booking": null
+        }
+      ],
+      "rank": 15
+    },
+    {
+      "strategy": "one_ticket",
+      "price_state": "cannot_win",
+      "fare": 1082,
+      "bags": {
+        "low": 0,
+        "high": 0,
+        "unknown": [
+          "bag policy not fetched"
+        ]
+      },
+      "total": {
+        "low": 1082,
+        "high": 1082,
+        "unknown": [
+          "bag policy not fetched"
+        ]
+      },
+      "flags": [],
+      "legs": [
+        {
+          "date": "2027-02-10",
+          "from": "WAW",
+          "to": "GDL",
+          "duration_min": 1505,
+          "stops": 2,
+          "segments": [
+            {
+              "flight_number": "TK 1766",
+              "airline": "Turkish Airlines",
+              "departure_airport": "WAW",
+              "arrival_airport": "IST",
+              "departure_time": "2027-02-10 19:10",
+              "arrival_time": "2027-02-10 23:45",
+              "duration_min": 155
+            },
+            {
+              "flight_number": "TK 181",
+              "airline": "Turkish Airlines",
+              "departure_airport": "IST",
+              "arrival_airport": "MEX",
+              "departure_time": "2027-02-11 01:55",
+              "arrival_time": "2027-02-11 07:35",
+              "duration_min": 880
+            },
+            {
+              "flight_number": "Y4 142",
+              "airline": "Volaris",
+              "departure_airport": "MEX",
+              "arrival_airport": "GDL",
+              "departure_time": "2027-02-11 11:55",
+              "arrival_time": "2027-02-11 13:15",
+              "duration_min": 80
+            }
+          ],
+          "layovers": [
+            {
+              "airport": "IST",
+              "duration_min": 130,
+              "overnight": false
+            },
+            {
+              "airport": "MEX",
+              "duration_min": 260,
+              "overnight": false
+            }
+          ],
+          "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhoeEgoyMDI3LTAyLTEwagcIARIDV0FXcgcIARIDR0RMQAFIAXABmAEC&tfu=EgIIAg"
+        }
+      ],
+      "tickets": [
+        {
+          "legs": [
+            0
+          ],
+          "fare": 1082,
+          "booking": null
+        }
+      ],
+      "rank": 16
+    },
+    {
+      "strategy": "one_ticket",
+      "price_state": "cannot_win",
+      "fare": 1293,
+      "bags": {
+        "low": 0,
+        "high": 0,
+        "unknown": [
+          "bag policy not fetched"
+        ]
+      },
+      "total": {
+        "low": 1293,
+        "high": 1293,
+        "unknown": [
+          "bag policy not fetched"
+        ]
+      },
+      "flags": [],
+      "legs": [
+        {
+          "date": "2027-02-09",
+          "from": "WAW",
+          "to": "GDL",
+          "duration_min": 1462,
+          "stops": 2,
+          "segments": [
+            {
+              "flight_number": "KL 1310",
+              "airline": "KLM",
+              "departure_airport": "WAW",
+              "arrival_airport": "AMS",
+              "departure_time": "2027-02-09 06:05",
+              "arrival_time": "2027-02-09 08:15",
+              "duration_min": 130
+            },
+            {
+              "flight_number": "KL 685",
+              "airline": "KLM",
+              "departure_airport": "AMS",
+              "arrival_airport": "MEX",
+              "departure_time": "2027-02-09 14:30",
+              "arrival_time": "2027-02-09 19:40",
+              "duration_min": 730
+            },
+            {
+              "flight_number": "AM 264",
+              "airline": "Aeromexico",
+              "departure_airport": "MEX",
+              "arrival_airport": "GDL",
+              "departure_time": "2027-02-09 22:00",
+              "arrival_time": "2027-02-09 23:27",
+              "duration_min": 87
+            }
+          ],
+          "layovers": [
+            {
+              "airport": "AMS",
+              "duration_min": 375,
+              "overnight": false
+            },
+            {
+              "airport": "MEX",
+              "duration_min": 140,
+              "overnight": false
+            }
+          ],
+          "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhoeEgoyMDI3LTAyLTA5agcIARIDV0FXcgcIARIDR0RMQAFIAXABmAEC&tfu=EgIIAg"
+        }
+      ],
+      "tickets": [
+        {
+          "legs": [
+            0
+          ],
+          "fare": 1293,
+          "booking": null
+        }
+      ],
+      "rank": 17
+    },
+    {
+      "strategy": "one_ticket",
+      "price_state": "confirmed",
+      "fare": 1417,
+      "bags": {
+        "low": 0,
+        "high": 0,
+        "unknown": []
+      },
+      "total": {
+        "low": 1417,
+        "high": 1417,
+        "unknown": []
+      },
+      "flags": [],
+      "legs": [
+        {
+          "date": "2027-02-10",
+          "from": "WAW",
+          "to": "GDL",
+          "duration_min": 1281,
+          "stops": 2,
+          "segments": [
+            {
+              "flight_number": "AF 1047",
+              "airline": "Air France",
+              "departure_airport": "WAW",
+              "arrival_airport": "CDG",
+              "departure_time": "2027-02-10 17:25",
+              "arrival_time": "2027-02-10 20:00",
+              "duration_min": 155
+            },
+            {
+              "flight_number": "AM 4",
+              "airline": "Aeromexico",
+              "departure_airport": "CDG",
+              "arrival_airport": "MEX",
+              "departure_time": "2027-02-10 23:00",
+              "arrival_time": "2027-02-11 04:20",
+              "duration_min": 740
+            },
+            {
+              "flight_number": "AM 200",
+              "airline": "Aeromexico",
+              "departure_airport": "MEX",
+              "arrival_airport": "GDL",
+              "departure_time": "2027-02-11 06:01",
+              "arrival_time": "2027-02-11 07:46",
+              "duration_min": 105
+            }
+          ],
+          "layovers": [
+            {
+              "airport": "CDG",
+              "duration_min": 180,
+              "overnight": false
+            },
+            {
+              "airport": "MEX",
+              "duration_min": 101,
+              "overnight": false
+            }
+          ],
+          "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhoeEgoyMDI3LTAyLTEwagcIARIDV0FXcgcIARIDR0RMQAFIAXABmAEC&tfu=EgIIAg"
+        }
+      ],
+      "tickets": [
+        {
+          "legs": [
+            0
+          ],
+          "fare": 1417,
+          "booking": {
+            "seller": "Air France",
+            "is_airline": true,
+            "price": 1417,
+            "option_title": null,
+            "baggage_raw": [
+              "1 free carry-on",
+              "1st checked bag free"
+            ],
+            "booking_request": {
+              "url": "https://www.google.com/travel/clk/f",
+              "post_data": "u=ABtZKS7x4nPnzgjZQIJbxaHiEeNrn7gtoVJBNp9HvJhLzmKlvNS0T7VHnKiWwne7sH3ghIWFe6FTh_O5HqLvnGoCOjYEq-t_bQTh4snU3hy6KQQBFiXXgN0YI7Nu7bHgAXLlw3ZlFJJB_i8p2dPJB4XyZW1YpusByqnFF_Mtgw8FQW3r4PXYyfF_pRDSNODrh1Zu_UG22lor-FE6OlDdGuo0LFyBZ3MIIGwk_747n_QOG8oH6pfYj5-mkujLZlu-1hqXWTJBKnzyD-if2IDi7W4AUrpPfSHOCKMMQcKHxoJr0ybHUKb3qHddM76GUp9SKeygvSReSIsP4XFn-3pnAMGKxy-WoNQX0crGrmH-Ip4t0gu05kiDpsOMcfqlHDjr42BiGKEBqXjBbnRUfqWMNWhFoo2Wdii2PNdK0VBQ_yJ6ZhM0xwPWq5FI09-17HdjDRZxGNC19YTEfdiTv-XymbCDjxwvu4M-4IcGNTSYkHegjiY0o-r7BT0A0cgGK1ITT2eEI1EfbjGdpLqjE5HQ6LwzfxBvK1MiLxWKEafgesDA4PH9Tc2EFSETy0q2pWpLQtv1ctEO2LhWTij9w1cX8z_p6DOfDkF0cAf3s9ujIBcLubKJXMK1xrAbNsUr-fdUZcFelJL_vF3gMhnKawQAbbjxDJSMRW6ifmJCDuYlnbyMkFJqJRK2ecdliWt8E4vZXFKodo2N6kuQX5OikdgpI8repTMVva69UWpZ9cwnpw3xoMM-JgPzJ44lxAcqKfshKs9s4MdBkKhJFZN9cRX-WKlZS-m4reIeLgxGJngwj-w8uO4MXkIITy9zU45h3HF0IAUYNlukkEG-xBjW6dWWgMfIhgPUXfPMA2PlEBV-wBu3xQalpSNby6OKal8WGcnOLv6yXkZc8yQ6btGx5blxDjV5_6fgeWxZfuIUQxKEuR5DED3Jr0xoUlcVBgApxYu0Ux6dokR2JTDWscx_gxJgSNBmnPwRqeBd_Z6QdIdKtENjhmvpJLBHSoGD5nmGo8qt19E_Ehcsa5C8piHuHIvALru-chkhTU07PbfdaARygwPcQkd0JkugcYtYPd1k9p2kW6wDPBRWvs-lJZZN_sBZSU4Oxdpx__Yk3mcl6qD6nuHGkOZfg22UjcKVPkGKH370R0-PwYLlBPiEChsO3NhgI9zHW4mIKy1Iawyhb0YKTfc5XTKaQC9VdQ2LrrEWNndLkDEwl4DanfwLOLRvoC-aEKEt5DbBHb0k0GYc5pk2nCFqCxIbLcemhxJQuOPotrc3i4ZX2wVktgQnSTp-q723f9s5mCF-8kkx0CJ9jUv06BslzWU7h7PRLZ9szfBD-f2VZCmzCNJRyORydycO8wVj-m6hkAlb-YW_vl3PNzlwpmcElTWhgKoEYtXrsPxSbvVOoK2ixls4F2ZAVrOV9PdNalH6TZqKA3CUoCwRZLi6fMRAqKeuBHsIJQzGJqIseheE6ORV-jZ3rtSCzUHkfZioePI3KAlvVPwD7TWSS2YNJs7uMrQMyTQYg7NnMiIbO5M9PhsM3i3P-eV1q-SI9uCjcBr6qP5Eo9a51OtGUYNKeCbYk53x6UI32C7brt0dqbeZm3lWU-c9l4_DWWGdCyTT9bWeGebhgdVOBQ7_ep3r8mhs9YvnPg6UmD1_SnsnEnGnGDpufHhH7pr19vXhqNsd7vkjYaExFkkP95xtx_x7MGW33hzF9QTTxYm10FMZ0hG_eFYp9p-UL2lemx7rbAJQOf5UOWkiH__A-0KDpKKwVswkS5xvHAyK2VXtwZQ4CRFVFYTfk4e_SHbugBm1WhHKGGDqt3Lbz01J7kpRhH0sRAMc88hhbIaNGnNhTuLepQstd0lLdD4GbOY6rmAMKPeF90kLwojhteen8gGXtXujifH8GPjNxv4ceHu3KXGRXb73VgAVxWxgy4DoU0oiwAZJlej0eMU9Rj3ydosNd-0lTO6GqDApE-aOO10YQ9ZELZMhCuRfyZsHYE91gJMaEbvpmu4J7JPfPEqBTKyENb32xzCct_NUplntmajBOIA5qW7I1F8ChYEMQyPVR2uOTLwLP-4HmPpfAnxoBUWxFHX_8YWty9c1TVdndT5pea4BFNFFrcSDY_EAhoIf2LqYIO7t5xnWjQfjnbOrPecpwrc0CxjSgA9ZdE-R2Gq_26svvdc9VV4ksdXNRDMtI0ZYi51EgKDPOX18UF8U553ERGx4_sF5xzm98IPUIBfcEM9ExtrDQcFWQA1LoPT8Vo_GcdGoVSWNRcnztbQ7OMFugjEwxRkYXM2yFgJGxEfqH9PI1syMOnjwH3_UhEu7MiEU2jeTLfjshEIxSyiSNnJCCrw9iLFZTjfeD-HBbR-NIvLez9_rFVejOvcsvnjtxd_mbSN_MD0APJ5IUnMXY75l_w9z1XQ5zgGseihZnywP96RVQBRJKEORBLO_Bsh7CytB1W8XppV9abHu1dtFHv7VHtFzG3neBZUjxrMxCdXqz_cR2vvEBfhSDkcwl0nKt5FXjQ5VqHhHr-Er1qENpm82eZA2eEIywHvV73vSZpg9D-mMS5M_U3Ynq3JyK9mFkWzxMs7RMoT4A6_Um5q8SNK85HJw2KjeB33EfV_U1HGITJ67COgVcceVNRHHzSbnYGpUSWm3eIkdWshyeXWdT4U87JXjoJJEKJhWV_N2xhqWWoJpwO9ysARzhjYjr4GK_5kNH9xC9e_u1NcXHsplvl8pW5eIAkzVf5tgIkkyuxO6f0TmSJybuqlaCnoGnlgniPm2JL1Bclcl507TzjJW_TecSxKs-qf2Z845vsEUe4uViaALFHaAqy7T9jgTVIZzZf2ONG4dM9Tl4DBh6ifzOH0Fbesiyd5QtJR6-mJ9wFc6p6K_OraG-tyJziK4tITHPdkgFOSeDDFOeD6-YfCb1ihHYD3oiM93qglV307902Cf2tKWY9BIgDz6irwm-FR-xnS531K-B07OjlgRSKxBBf_eChh9V7ie5vhCAMIqjAGhWoojICJo5bWrCbsKIy-gPPnxw-A4tvflM_WbHepPyGYyaUJcDQUhFiZPwgIDQEtzdO2BtXGDSFv6ikN7CJY1-ADy1Oi5Zl4GN0DsynGKQbgsy7H40-7e3r16BnL0rlFyMkMaTzekV-1QNkBzW5kPMC5P8-6bOknid6AhNkVyYGw5EYRIN59P_p1dleWC-G2OLJYtc3aAruFw-OgMinCiQVQODiUygWYVKd1Lyxr5Yb_xVGnd9L6kZWAGe1LE26uIbvzGqNoWQ8AJ3WWe_7DnB0qRHaJkSfoMXMEZA5XZ4kMMBCekhIg5OfrrGobEW37z-xBwmS0n_Fn3vkUCMop9265RTIbaNey7BoB0qdqdYUxP1GiLg7cSJngY2cQac1m0IYIPpfRFrHxFI5LyMEYz6GiIWVvRbxeOD9UJQ97mYk1wb_TAf6OPD6PV8KEyKNERuR-HbPP-GigwS8sBAaASuwSE72qQtT_VMHgxkG-go1zQMGIIeIfkLxGvi5mbv2-vOj7B7uPiRlNcZBOF7-G_kHONJYFPeI1YIzAkB8H1QJYqWg658pKeWX_ZiII73YcmrPj-E92lJ3-c1Xm-tDnPyKMhO6387VCCb_ycTiyy0Zr6LXtaWdiOIf4AvK_j-r6BRl-FmGbzmtKiNBWLoPyNhztbf159YOGBteZ7kpU0a2LJI99cJR1MVSLd-CaXufPlIGLYKY5lXLxA4355FbtSS8PreyxEVuXd2r4BEbWZkvjqPSzfCHO_Z8vH1TQfwPqoC5zEN6wspeAu90juKP-3Tya-UclyhTZQOcLH9k2q15TF9Kj6Qw96djStRsQAJ9c8qv4WdH3uwJOWwVSxbTE_T1TgRfLySeJhUCWg4EknZHgqlfjdjqAKZ7uG9oAdhSaaNcv7hVKmbMIKcUNez32nb6uRevS0ln5_RMR9EfG5dvdaoamWyIJ_2Bj0-vxZ4GkvDOnsvwqzjDhWj3XQa7LwVV50X8sezUIql-TSrUCO_f6AMjP819qm8SW0h0GHqcBb6tRvNDuzSxhmofLufFVuSOeNPM2adDm-hltK4XRsI1S7e_dpArtB7L-7mR2lzizILTzHNf_coe4vWGcS_3tmQw7CwlToPJFnDDFRRZUaJ04ATiK20l18MQg4Piwob0941ojyIh6mSfcnJFLkWO-YY3yIiyToHJjFv7i92Xq5RyxU04Xx5Ks1dl6E7qPIDl_W2olgHeBtKuCgrszBWFKtaYg1JSR6XlBY41wtM9FcoOqoXGk4biUcnUjEE5ISemIT3T_pvmZd2pM25_Nt3ngFbZUl2EjqEsBVNF1e-HpuNUVNad5eOXqvmQAkVDxNPtzrmbA1cihshXPeBbXN12Rsry9l-FdeUkKxzStWVEJwK7dgfwED_Sz7ilsF-7sKqrf3H0jWVpmE2wBEacU_xoAhORM50Ie8bZwtdz9yUh_r6PjxixJk7Vz9yPx9CIi5E9PPTcZzZ9zEDIOxP1XMyZJLRE_-YpzAjA910krtqA415WnwCudj9YyVXMlY1YC28ZEwrsVkvT5MZnva41ggbtfnoMKoCABep_xtzXFOOBwicq8u1jVaIesORbdZkfSPKXi2fKCUYsnLkpG_kXvWRyfliB_Gkt3NkDzaAE_YUNigIK05FjhAOEAwHdgxDB4Q3_IcZVt70xjNyu2lrWuBfGeQFQzOBld0xy2nbGSaMNpzSW6PKd6kdLNuJ49Q2iK8zvvELCdVeTZZrmQQyNmGOcIG6Nx-cSkH8z7pyYMclJIWIRxWAk3aCFSF1XG4uhPdaFuSufrHYI5FJvbiEc1eBnWOPM3XaPqnG3wnCR3vvHA6Ikb3oHsVN_fjpWk9nnb054Emgfc0wJpSsGByNV8u1OldrdjszyP4V3qd-DMaOX0WBk1B1xmNmH5VhV_kzGlujHv1djUYUOGXj4keX9eEkrHjWn-4-ZT1BPyeiAHZ6fKiieHF82sQeo3PD5cmzxrmZ9klUkTd8bUHeP225K4Md-dPTpEJEcmBxtAHjdl3M63nSH7ADRDmmanAKT3Cc6LXOVYh0pyPsg88BTOETKfXlAGUFDiM6s1GSj44wKVxhw0zl6g4g8UCuZmcUpTpQoIiFMs_zCEyn8C6X_aE1RG5F1r2h2KBeYKKLGQXTdmvf_WaCesvzugk5KLd4wyiGQabme2_i1sAs24OS7h3i7cgCYmQ4KaoSAJe4rRlLyGJAxiiBI2TtY4_kXfeg-g7O4G5nq5pNTLIH5n9M7g4DCg_j3gdv7lVpG_lSd8KugXO2M4gHaLVc7xhsbxmFAV2mhb_gB9zRr0QXpJMNCZ6SrIgSSO_FZ3k9KcZqaLnC_SzcUSN5OxCOSpeHmZp9GbfF_EntcNRKZjkTP8Fix7PAgPOsmr69JcFZOM1pWy0sRJnWAxE_bXLWzyXEet-5_15aiToW_NFO_fr4s79b_w-e1z-vu7CvXqMYHLLMw697DCSeOKM7A5_T3sYAJCaYTx-Xd1OLhYAPxZRtNvi2Brlx9nI7z178XPb5aOQWgaccaVnt8WsdsULKxqis9SYuHkqt82Fhbj6jVSS5adYKfl9GKDkjkN2QUIVx7l8pRkPrRpbyfucJzwvHAN0_sjKO-pY4-Yfqd4yq5yRcwTjyiRdwDA9FK1sAe6QyznE4TQrCrS9vqLgU3DcVAr096HhOY0H69jv9am-L2bLKUMiwbeENr0DgZDgVXsEdchpZpGYrvkPZRWLSHQ9N1xsPgiMQagQ_mlWPYtBd97QFHBhAPzfyp-bQ6KXJQ7lGcIz-NpUIBwiQYpbzchVuccof9z_p6DHv2wu05smhD1XHimbjQdg-EQ9sycW-1smRN_TySOfQx6umghpkWiCKqrhYOPotjKHR2zUwnCQnYqyUfr4JmNbdZ5uyFV2lXQfL5U3c4_4S3Cyc_AB1WMvAYbo2-rFINM0h02ltN4AK0HGfKxTXN78lZyNOIrCoNDf"
+            }
+          }
+        }
+      ],
+      "rank": 18
+    }
+  ]
+}

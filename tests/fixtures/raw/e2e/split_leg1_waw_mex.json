@@ -1,0 +1,905 @@
+{
+ "search_metadata": {
+  "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhoeEgoyMDI3LTAyLTEwagcIARIDV0FXcgcIARIDTUVYQAFIAWoCEAFwAZgBAg&tfu=EgIIAg"
+ },
+ "search_parameters": {
+  "engine": "google_flights",
+  "hl": "en",
+  "gl": "us",
+  "type": "2",
+  "departure_id": "WAW",
+  "arrival_id": "MEX",
+  "outbound_date": "2027-02-10",
+  "bags": 1,
+  "currency": "EUR",
+  "sort_by": "2"
+ },
+ "other_flights": [
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Warsaw Chopin Airport",
+      "id": "WAW",
+      "time": "2027-02-10 07:20"
+     },
+     "arrival_airport": {
+      "name": "Heathrow Airport",
+      "id": "LHR",
+      "time": "2027-02-10 09:25"
+     },
+     "duration": 185,
+     "airplane": "Airbus A320neo",
+     "airline": "British Airways",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+     "travel_class": "Economy",
+     "flight_number": "BA 851",
+     "ticket_also_sold_by": [
+      "Iberia"
+     ],
+     "legroom": "29 in",
+     "extensions": [
+      "Below average legroom (29 in)",
+      "Wi-Fi for a fee",
+      "In-seat USB outlet",
+      "Carbon emissions estimate: 135 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Heathrow Airport",
+      "id": "LHR",
+      "time": "2027-02-10 10:45"
+     },
+     "arrival_airport": {
+      "name": "Adolfo Suárez Madrid-Barajas Airport",
+      "id": "MAD",
+      "time": "2027-02-10 14:15"
+     },
+     "duration": 150,
+     "airplane": "Airbus A320",
+     "airline": "Iberia",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/IB.png",
+     "travel_class": "Economy",
+     "flight_number": "IB 714",
+     "ticket_also_sold_by": [
+      "British Airways"
+     ],
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Wi-Fi for a fee",
+      "In-seat USB outlet",
+      "Carbon emissions estimate: 134 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Adolfo Suárez Madrid-Barajas Airport",
+      "id": "MAD",
+      "time": "2027-02-10 16:50"
+     },
+     "arrival_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-10 22:10"
+     },
+     "duration": 740,
+     "airplane": "Airbus A350",
+     "airline": "Iberia",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/IB.png",
+     "travel_class": "Economy",
+     "flight_number": "IB 311",
+     "ticket_also_sold_by": [
+      "British Airways"
+     ],
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 761 kg"
+     ]
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 80,
+     "name": "Heathrow Airport",
+     "id": "LHR"
+    },
+    {
+     "duration": 155,
+     "name": "Adolfo Suárez Madrid-Barajas Airport",
+     "id": "MAD"
+    }
+   ],
+   "total_duration": 1310,
+   "carbon_emissions": {
+    "this_flight": 1031000,
+    "typical_for_this_route": 830000,
+    "difference_percent": 24
+   },
+   "price": 644,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+   "booking_token": "WyJDalJJYmtaQlJYcDNTVGxwU210QlFVOURZbWRDUnkwdExTMHRMUzB0TFc5NWVtTXlOVUZCUVVGQlIzTndhbVZyUm5aSFFrMUJFaEZDUVRnMU1YeEpRamN4Tkh4SlFqTXhNUm9MQ01EMkF4QUNHZ05GVlZJNEhIRE9tUVE9IixbWyJXQVciLCIyMDI3LTAyLTEwIiwiTEhSIixudWxsLCJCQSIsIjg1MSJdLFsiTEhSIiwiMjAyNy0wMi0xMCIsIk1BRCIsbnVsbCwiSUIiLCI3MTQiXSxbIk1BRCIsIjIwMjctMDItMTAiLCJNRVgiLG51bGwsIklCIiwiMzExIl1dXQ=="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Warsaw Chopin Airport",
+      "id": "WAW",
+      "time": "2027-02-10 07:20"
+     },
+     "arrival_airport": {
+      "name": "Heathrow Airport",
+      "id": "LHR",
+      "time": "2027-02-10 09:25"
+     },
+     "duration": 185,
+     "airplane": "Airbus A320neo",
+     "airline": "British Airways",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+     "travel_class": "Economy",
+     "flight_number": "BA 851",
+     "ticket_also_sold_by": [
+      "Iberia"
+     ],
+     "legroom": "29 in",
+     "extensions": [
+      "Below average legroom (29 in)",
+      "Wi-Fi for a fee",
+      "In-seat USB outlet",
+      "Carbon emissions estimate: 135 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Heathrow Airport",
+      "id": "LHR",
+      "time": "2027-02-10 11:25"
+     },
+     "arrival_airport": {
+      "name": "Adolfo Suárez Madrid-Barajas Airport",
+      "id": "MAD",
+      "time": "2027-02-10 14:50"
+     },
+     "duration": 145,
+     "airplane": "Airbus A320",
+     "airline": "Iberia",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/IB.png",
+     "travel_class": "Economy",
+     "flight_number": "IB 716",
+     "ticket_also_sold_by": [
+      "British Airways"
+     ],
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Wi-Fi for a fee",
+      "In-seat USB outlet",
+      "Carbon emissions estimate: 134 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Adolfo Suárez Madrid-Barajas Airport",
+      "id": "MAD",
+      "time": "2027-02-10 16:50"
+     },
+     "arrival_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-10 22:10"
+     },
+     "duration": 740,
+     "airplane": "Airbus A350",
+     "airline": "Iberia",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/IB.png",
+     "travel_class": "Economy",
+     "flight_number": "IB 311",
+     "ticket_also_sold_by": [
+      "British Airways"
+     ],
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 761 kg"
+     ]
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 120,
+     "name": "Heathrow Airport",
+     "id": "LHR"
+    },
+    {
+     "duration": 120,
+     "name": "Adolfo Suárez Madrid-Barajas Airport",
+     "id": "MAD"
+    }
+   ],
+   "total_duration": 1310,
+   "carbon_emissions": {
+    "this_flight": 1031000,
+    "typical_for_this_route": 830000,
+    "difference_percent": 24
+   },
+   "price": 644,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+   "booking_token": "WyJDalJJYmtaQlJYcDNTVGxwU210QlFVOURZbWRDUnkwdExTMHRMUzB0TFc5NWVtTXlOVUZCUVVGQlIzTndhbVZyUm5aSFFrMUJFaEZDUVRnMU1YeEpRamN4Tm54SlFqTXhNUm9MQ01EMkF4QUNHZ05GVlZJNEhIRE9tUVE9IixbWyJXQVciLCIyMDI3LTAyLTEwIiwiTEhSIixudWxsLCJCQSIsIjg1MSJdLFsiTEhSIiwiMjAyNy0wMi0xMCIsIk1BRCIsbnVsbCwiSUIiLCI3MTYiXSxbIk1BRCIsIjIwMjctMDItMTAiLCJNRVgiLG51bGwsIklCIiwiMzExIl1dXQ=="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Warsaw Chopin Airport",
+      "id": "WAW",
+      "time": "2027-02-10 12:45"
+     },
+     "arrival_airport": {
+      "name": "Heathrow Airport",
+      "id": "LHR",
+      "time": "2027-02-10 14:40"
+     },
+     "duration": 175,
+     "airplane": "Airbus A319",
+     "airline": "British Airways",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+     "travel_class": "Economy",
+     "flight_number": "BA 845",
+     "legroom": "29 in",
+     "extensions": [
+      "Below average legroom (29 in)",
+      "In-seat USB outlet",
+      "Carbon emissions estimate: 185 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Heathrow Airport",
+      "id": "LHR",
+      "time": "2027-02-10 18:45"
+     },
+     "arrival_airport": {
+      "name": "Adolfo Suárez Madrid-Barajas Airport",
+      "id": "MAD",
+      "time": "2027-02-10 22:10"
+     },
+     "duration": 145,
+     "airplane": "Airbus A330",
+     "airline": "Iberia",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/IB.png",
+     "travel_class": "Economy",
+     "flight_number": "IB 722",
+     "ticket_also_sold_by": [
+      "British Airways"
+     ],
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 139 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Adolfo Suárez Madrid-Barajas Airport",
+      "id": "MAD",
+      "time": "2027-02-10 23:55"
+     },
+     "arrival_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-11 05:10"
+     },
+     "duration": 735,
+     "airplane": "Airbus A350",
+     "airline": "Iberia",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/IB.png",
+     "travel_class": "Economy",
+     "flight_number": "IB 303",
+     "ticket_also_sold_by": [
+      "British Airways"
+     ],
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 761 kg"
+     ],
+     "overnight": true
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 245,
+     "name": "Heathrow Airport",
+     "id": "LHR"
+    },
+    {
+     "duration": 105,
+     "name": "Adolfo Suárez Madrid-Barajas Airport",
+     "id": "MAD"
+    }
+   ],
+   "total_duration": 1405,
+   "carbon_emissions": {
+    "this_flight": 1087000,
+    "typical_for_this_route": 830000,
+    "difference_percent": 31
+   },
+   "price": 644,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+   "booking_token": "WyJDalJJYmtaQlJYcDNTVGxwU210QlFVOURZbWRDUnkwdExTMHRMUzB0TFc5NWVtTXlOVUZCUVVGQlIzTndhbVZyUm5aSFFrMUJFaEZDUVRnME5YeEpRamN5TW54SlFqTXdNeG9MQ01EMkF4QUNHZ05GVlZJNEhIRE9tUVE9IixbWyJXQVciLCIyMDI3LTAyLTEwIiwiTEhSIixudWxsLCJCQSIsIjg0NSJdLFsiTEhSIiwiMjAyNy0wMi0xMCIsIk1BRCIsbnVsbCwiSUIiLCI3MjIiXSxbIk1BRCIsIjIwMjctMDItMTAiLCJNRVgiLG51bGwsIklCIiwiMzAzIl1dXQ=="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Warsaw Chopin Airport",
+      "id": "WAW",
+      "time": "2027-02-10 08:50"
+     },
+     "arrival_airport": {
+      "name": "Helsinki Airport",
+      "id": "HEL",
+      "time": "2027-02-10 11:35"
+     },
+     "duration": 105,
+     "airplane": "Airbus A320",
+     "airline": "Finnair",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AY.png",
+     "travel_class": "Economy",
+     "flight_number": "AY 1142",
+     "ticket_also_sold_by": [
+      "American"
+     ],
+     "legroom": "29 in",
+     "extensions": [
+      "Below average legroom (29 in)",
+      "Wi-Fi for a fee",
+      "Carbon emissions estimate: 132 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Helsinki Airport",
+      "id": "HEL",
+      "time": "2027-02-10 12:30"
+     },
+     "arrival_airport": {
+      "name": "Dallas Fort Worth International Airport",
+      "id": "DFW",
+      "time": "2027-02-10 15:10"
+     },
+     "duration": 640,
+     "airplane": "Airbus A350",
+     "airline": "Finnair",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AY.png",
+     "travel_class": "Economy",
+     "flight_number": "AY 19",
+     "ticket_also_sold_by": [
+      "American"
+     ],
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat USB outlet",
+      "On-demand video",
+      "Carbon emissions estimate: 677 kg"
+     ],
+     "often_delayed_by_over_30_min": true
+    },
+    {
+     "departure_airport": {
+      "name": "Dallas Fort Worth International Airport",
+      "id": "DFW",
+      "time": "2027-02-10 16:54"
+     },
+     "arrival_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-10 19:40"
+     },
+     "duration": 166,
+     "airplane": "Boeing 737",
+     "airline": "American",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+     "travel_class": "Economy",
+     "flight_number": "AA 2233",
+     "ticket_also_sold_by": [
+      "Finnair"
+     ],
+     "legroom": "30 in",
+     "extensions": [
+      "Average legroom (30 in)",
+      "Free Wi-Fi",
+      "In-seat power & USB outlets",
+      "Stream media to your device",
+      "Carbon emissions estimate: 172 kg"
+     ],
+     "often_delayed_by_over_30_min": true
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 55,
+     "name": "Helsinki Airport",
+     "id": "HEL"
+    },
+    {
+     "duration": 104,
+     "name": "Dallas Fort Worth International Airport",
+     "id": "DFW"
+    }
+   ],
+   "total_duration": 1070,
+   "carbon_emissions": {
+    "this_flight": 983000,
+    "typical_for_this_route": 830000,
+    "difference_percent": 18
+   },
+   "price": 652,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+   "booking_token": "WyJDalJJYmtaQlJYcDNTVGxwU210QlFVOURZbWRDUnkwdExTMHRMUzB0TFc5NWVtTXlOVUZCUVVGQlIzTndhbVZyUm5aSFFrMUJFaEpCV1RFeE5ESjhRVmt4T1h4QlFUSXlNek1hQ3dpRS9RTVFBaG9EUlZWU09CeHd6S0FFIixbWyJXQVciLCIyMDI3LTAyLTEwIiwiSEVMIixudWxsLCJBWSIsIjExNDIiXSxbIkhFTCIsIjIwMjctMDItMTAiLCJERlciLG51bGwsIkFZIiwiMTkiXSxbIkRGVyIsIjIwMjctMDItMTAiLCJNRVgiLG51bGwsIkFBIiwiMjIzMyJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Warsaw Chopin Airport",
+      "id": "WAW",
+      "time": "2027-02-10 08:50"
+     },
+     "arrival_airport": {
+      "name": "Helsinki Airport",
+      "id": "HEL",
+      "time": "2027-02-10 11:35"
+     },
+     "duration": 105,
+     "airplane": "Airbus A320",
+     "airline": "Finnair",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AY.png",
+     "travel_class": "Economy",
+     "flight_number": "AY 1142",
+     "ticket_also_sold_by": [
+      "Iberia",
+      "American"
+     ],
+     "legroom": "29 in",
+     "extensions": [
+      "Below average legroom (29 in)",
+      "Wi-Fi for a fee",
+      "Carbon emissions estimate: 132 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Helsinki Airport",
+      "id": "HEL",
+      "time": "2027-02-10 12:30"
+     },
+     "arrival_airport": {
+      "name": "Dallas Fort Worth International Airport",
+      "id": "DFW",
+      "time": "2027-02-10 15:10"
+     },
+     "duration": 640,
+     "airplane": "Airbus A350",
+     "airline": "Finnair",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AY.png",
+     "travel_class": "Economy",
+     "flight_number": "AY 19",
+     "ticket_also_sold_by": [
+      "Iberia",
+      "American"
+     ],
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat USB outlet",
+      "On-demand video",
+      "Carbon emissions estimate: 677 kg"
+     ],
+     "often_delayed_by_over_30_min": true
+    },
+    {
+     "departure_airport": {
+      "name": "Dallas Fort Worth International Airport",
+      "id": "DFW",
+      "time": "2027-02-10 20:32"
+     },
+     "arrival_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-10 23:21"
+     },
+     "duration": 169,
+     "airplane": "Boeing 737MAX 8 Passenger",
+     "airline": "American",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+     "travel_class": "Economy",
+     "flight_number": "AA 2417",
+     "ticket_also_sold_by": [
+      "Iberia"
+     ],
+     "legroom": "30 in",
+     "extensions": [
+      "Average legroom (30 in)",
+      "Free Wi-Fi",
+      "In-seat power & USB outlets",
+      "Stream media to your device",
+      "Carbon emissions estimate: 146 kg"
+     ],
+     "often_delayed_by_over_30_min": true
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 55,
+     "name": "Helsinki Airport",
+     "id": "HEL"
+    },
+    {
+     "duration": 322,
+     "name": "Dallas Fort Worth International Airport",
+     "id": "DFW"
+    }
+   ],
+   "total_duration": 1291,
+   "carbon_emissions": {
+    "this_flight": 957000,
+    "typical_for_this_route": 830000,
+    "difference_percent": 15
+   },
+   "price": 655,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+   "booking_token": "WyJDalJJYmtaQlJYcDNTVGxwU210QlFVOURZbWRDUnkwdExTMHRMUzB0TFc5NWVtTXlOVUZCUVVGQlIzTndhbVZyUm5aSFFrMUJFaEpCV1RFeE5ESjhRVmt4T1h4QlFUSTBNVGNhQ3dpSC93TVFBaG9EUlZWU09CeHc0YUlFIixbWyJXQVciLCIyMDI3LTAyLTEwIiwiSEVMIixudWxsLCJBWSIsIjExNDIiXSxbIkhFTCIsIjIwMjctMDItMTAiLCJERlciLG51bGwsIkFZIiwiMTkiXSxbIkRGVyIsIjIwMjctMDItMTAiLCJNRVgiLG51bGwsIkFBIiwiMjQxNyJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Warsaw Chopin Airport",
+      "id": "WAW",
+      "time": "2027-02-10 07:20"
+     },
+     "arrival_airport": {
+      "name": "Heathrow Airport",
+      "id": "LHR",
+      "time": "2027-02-10 09:25"
+     },
+     "duration": 185,
+     "airplane": "Airbus A320neo",
+     "airline": "British Airways",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+     "travel_class": "Economy",
+     "flight_number": "BA 851",
+     "ticket_also_sold_by": [
+      "Iberia"
+     ],
+     "legroom": "29 in",
+     "extensions": [
+      "Below average legroom (29 in)",
+      "Wi-Fi for a fee",
+      "In-seat USB outlet",
+      "Carbon emissions estimate: 135 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Heathrow Airport",
+      "id": "LHR",
+      "time": "2027-02-10 12:45"
+     },
+     "arrival_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-10 18:45"
+     },
+     "duration": 720,
+     "airplane": "Boeing 787",
+     "airline": "British Airways",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+     "travel_class": "Economy",
+     "flight_number": "BA 243",
+     "ticket_also_sold_by": [
+      "Iberia"
+     ],
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 632 kg"
+     ]
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 200,
+     "name": "Heathrow Airport",
+     "id": "LHR"
+    }
+   ],
+   "total_duration": 1105,
+   "carbon_emissions": {
+    "this_flight": 768000,
+    "typical_for_this_route": 830000,
+    "difference_percent": -7
+   },
+   "price": 675,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+   "booking_token": "WyJDalJJYmtaQlJYcDNTVGxwU210QlFVOURZbWRDUnkwdExTMHRMUzB0TFc5NWVtTXlOVUZCUVVGQlIzTndhbVZyUm5aSFFrMUJFZ3RDUVRnMU1YeENRVEkwTXhvTENLZVBCQkFDR2dORlZWSTRISENUdEFRPSIsW1siV0FXIiwiMjAyNy0wMi0xMCIsIkxIUiIsbnVsbCwiQkEiLCI4NTEiXSxbIkxIUiIsIjIwMjctMDItMTAiLCJNRVgiLG51bGwsIkJBIiwiMjQzIl1dXQ=="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Warsaw Chopin Airport",
+      "id": "WAW",
+      "time": "2027-02-10 06:35"
+     },
+     "arrival_airport": {
+      "name": "Aéroport de Paris-Charles de Gaulle",
+      "id": "CDG",
+      "time": "2027-02-10 09:20"
+     },
+     "duration": 165,
+     "airplane": "Airbus A220-300 Passenger",
+     "airline": "Air France",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AF.png",
+     "travel_class": "Economy",
+     "flight_number": "AF 1247",
+     "legroom": "30 in",
+     "extensions": [
+      "Average legroom (30 in)",
+      "In-seat USB outlet",
+      "Carbon emissions estimate: 158 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Aéroport de Paris-Charles de Gaulle",
+      "id": "CDG",
+      "time": "2027-02-10 12:00"
+     },
+     "arrival_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-10 17:10"
+     },
+     "duration": 730,
+     "airplane": "Airbus A350",
+     "airline": "Air France",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AF.png",
+     "travel_class": "Economy",
+     "flight_number": "AF 178",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "In-seat USB outlet",
+      "On-demand video",
+      "Carbon emissions estimate: 675 kg"
+     ]
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 160,
+     "name": "Aéroport de Paris-Charles de Gaulle",
+     "id": "CDG"
+    }
+   ],
+   "total_duration": 1055,
+   "carbon_emissions": {
+    "this_flight": 835000,
+    "typical_for_this_route": 830000,
+    "difference_percent": 1
+   },
+   "price": 1273,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AF.png",
+   "booking_token": "WyJDalJJYmtaQlJYcDNTVGxwU210QlFVOURZbWRDUnkwdExTMHRMUzB0TFc5NWVtTXlOVUZCUVVGQlIzTndhbVZyUm5aSFFrMUJFZ3hCUmpFeU5EZDhRVVl4TnpnYUN3aTM0Z2NRQWhvRFJWVlNPQnh3OUtjSSIsW1siV0FXIiwiMjAyNy0wMi0xMCIsIkNERyIsbnVsbCwiQUYiLCIxMjQ3Il0sWyJDREciLCIyMDI3LTAyLTEwIiwiTUVYIixudWxsLCJBRiIsIjE3OCJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Warsaw Chopin Airport",
+      "id": "WAW",
+      "time": "2027-02-10 09:20"
+     },
+     "arrival_airport": {
+      "name": "Frankfurt Airport",
+      "id": "FRA",
+      "time": "2027-02-10 11:10"
+     },
+     "duration": 110,
+     "airplane": "Airbus A320neo",
+     "airline": "Lufthansa",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png",
+     "travel_class": "Economy",
+     "flight_number": "LH 1343",
+     "legroom": "29 in",
+     "extensions": [
+      "Below average legroom (29 in)",
+      "In-seat USB outlet",
+      "Carbon emissions estimate: 92 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Frankfurt Airport",
+      "id": "FRA",
+      "time": "2027-02-10 13:40"
+     },
+     "arrival_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-10 19:00"
+     },
+     "duration": 740,
+     "airplane": "Boeing 747",
+     "airline": "Lufthansa",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png",
+     "travel_class": "Economy",
+     "flight_number": "LH 498",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 807 kg"
+     ]
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 150,
+     "name": "Frankfurt Airport",
+     "id": "FRA"
+    }
+   ],
+   "total_duration": 1000,
+   "carbon_emissions": {
+    "this_flight": 900000,
+    "typical_for_this_route": 830000,
+    "difference_percent": 8
+   },
+   "price": 1305,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png",
+   "booking_token": "WyJDalJJYmtaQlJYcDNTVGxwU210QlFVOURZbWRDUnkwdExTMHRMUzB0TFc5NWVtTXlOVUZCUVVGQlIzTndhbVZyUm5aSFFrMUJFZ3hNU0RFek5ETjhURWcwT1RnYUN3akQrd2NRQWhvRFJWVlNPQnh3NE1JSSIsW1siV0FXIiwiMjAyNy0wMi0xMCIsIkZSQSIsbnVsbCwiTEgiLCIxMzQzIl0sWyJGUkEiLCIyMDI3LTAyLTEwIiwiTUVYIixudWxsLCJMSCIsIjQ5OCJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Warsaw Chopin Airport",
+      "id": "WAW",
+      "time": "2027-02-10 16:55"
+     },
+     "arrival_airport": {
+      "name": "Amsterdam Airport Schiphol",
+      "id": "AMS",
+      "time": "2027-02-10 19:00"
+     },
+     "duration": 125,
+     "airplane": "Embraer 195 E2",
+     "airline": "KLM",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KL.png",
+     "travel_class": "Economy",
+     "flight_number": "KL 1316",
+     "ticket_also_sold_by": [
+      "Aeromexico"
+     ],
+     "legroom": "29 in",
+     "extensions": [
+      "Below average legroom (29 in)",
+      "In-seat USB outlet",
+      "Carbon emissions estimate: 120 kg"
+     ],
+     "plane_and_crew_by": "KLM Cityhopper"
+    },
+    {
+     "departure_airport": {
+      "name": "Amsterdam Airport Schiphol",
+      "id": "AMS",
+      "time": "2027-02-10 22:00"
+     },
+     "arrival_airport": {
+      "name": "Mexico City International Airport Benito Juárez",
+      "id": "MEX",
+      "time": "2027-02-11 03:10"
+     },
+     "duration": 730,
+     "airplane": "Boeing 787",
+     "airline": "Aeromexico",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AM.png",
+     "travel_class": "Economy",
+     "flight_number": "AM 26",
+     "ticket_also_sold_by": [
+      "KLM"
+     ],
+     "legroom": "32 in",
+     "extensions": [
+      "Above average legroom (32 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 658 kg"
+     ],
+     "overnight": true
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 180,
+     "name": "Amsterdam Airport Schiphol",
+     "id": "AMS"
+    }
+   ],
+   "total_duration": 1035,
+   "carbon_emissions": {
+    "this_flight": 779000,
+    "typical_for_this_route": 830000,
+    "difference_percent": -6
+   },
+   "price": 1386,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+   "booking_token": "WyJDalJJYmtaQlJYcDNTVGxwU210QlFVOURZbWRDUnkwdExTMHRMUzB0TFc5NWVtTXlOVUZCUVVGQlIzTndhbVZyUm5aSFFrMUJFZ3RMVERFek1UWjhRVTB5TmhvTENPSzZDQkFDR2dORlZWSTRISEMxaGdrPSIsW1siV0FXIiwiMjAyNy0wMi0xMCIsIkFNUyIsbnVsbCwiS0wiLCIxMzE2Il0sWyJBTVMiLCIyMDI3LTAyLTEwIiwiTUVYIixudWxsLCJBTSIsIjI2Il1dXQ=="
+  }
+ ],
+ "airports": [
+  {
+   "departure": [
+    {
+     "airport": {
+      "id": "WAW",
+      "name": "Warsaw Chopin Airport"
+     },
+     "city": "Warsaw",
+     "country": "Poland",
+     "country_code": "PL",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHx25TjZC37XYjd35zw7q_e_LkTtU5W8UU5aNruIEFZ8jijgQfjKJekztMYYqNnWAaSzk5IOJCZwpmhg",
+     "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpYgCZaR1AQIUNfZw69CxHGT2OB0VmzHyYCmfyHLlH1lJ2D1OlspuNu2uN7sK40UqPj5Z_kAZhiUpZUUYlMqsL3_cZdxPEjp86EGSCGi4"
+    }
+   ],
+   "arrival": [
+    {
+     "airport": {
+      "id": "MEX",
+      "name": "Mexico City International Airport Benito Juárez"
+     },
+     "city": "Mexico City",
+     "country": "Mexico",
+     "country_code": "MX",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTztdKcvB5nQQdo42oAub7gGgQl0g7UO54SilK8SferxdkUbS48kLO0i3ux7ViCML0_A0u7ZTEIHaf1Og",
+     "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRnpexU6q_C_KgKcQm8tT50ZVCPqodLaSNoRYWqB14ANHXub0M66yPBVyLg_KU7bLfsLYh3__zjm2mkaRqEmDrPgu_mMEECNXOqcEbDic"
+    }
+   ]
+  }
+ ]
+}
