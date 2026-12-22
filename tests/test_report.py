@@ -3,6 +3,7 @@ import json
 import unittest
 from urllib.parse import parse_qsl
 
+from farescout.geo import airport, land_path, project
 from farescout.report import render
 from tests.helpers import FIXTURES
 from tests.html_tree import parse
@@ -257,6 +258,23 @@ class TableTest(unittest.TestCase):
 
 
 class MapTest(unittest.TestCase):
+    def test_map_shows_the_whole_world_as_flat_land(self):
+        svg = page().find("svg", data_fs="map")
+
+        land = svg.find_all("path", data_fs="land")
+        self.assertEqual(svg.attrs["viewbox"] if "viewbox" in svg.attrs else svg.attrs["viewBox"], "0 0 1440 576")
+        self.assertEqual(len(land), 1)
+        self.assertEqual(land[0].attrs["d"], land_path())
+        self.assertFalse([p for p in svg.find_all("path") if "h0" in p.attrs.get("d", "")])
+
+    def test_airports_sit_at_their_projected_points(self):
+        svg = page().find("svg", data_fs="map")
+
+        waw = [n for n in svg.fs("airport") if n.attrs["data-iata"] == "WAW"][0].find("circle")
+        x, y = project(airport("WAW").lat, airport("WAW").lon)
+        self.assertAlmostEqual(float(waw.attrs["cx"]), x, delta=0.1)
+        self.assertAlmostEqual(float(waw.attrs["cy"]), y, delta=0.1)
+
     def test_routes_for_the_top_three_with_the_winner_selected(self):
         svg = page().find("svg", data_fs="map")
 
