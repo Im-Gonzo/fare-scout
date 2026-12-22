@@ -206,11 +206,15 @@ run's ledger lines, cache stamps and `run_id` agree). Exit codes: 0 ok, 2 bad in
 
 ### `farescout.geo`
 Data in `farescout/data/` (public domain, built by `tools/build_geodata.py`): `airports.csv`
-(`iata,city,country,lat,lon`; OurAirports, scheduled-service airports) and `land_2deg.txt`
-(Natural Earth 110m land on a 2° grid; first line is a `#` comment, then 70 rows of 180 `0/1`
-chars; row r = latitudes 80−2r…78−2r, column c = longitudes −180+2c…−178+2c).
+(`iata,city,country,lat,lon`; OurAirports, scheduled-service airports) and `land_110m.txt`
+(Natural Earth 1:110m land; first line is a `#` comment, second line is one SVG path `d` in world
+coordinates, Antarctica dropped).
 - `Airport(iata, city, country, lat, lon)`; `airport(iata) -> Airport | None` (loaded once).
-- `land_cells() -> frozenset[tuple[int, int]]` of `(row, col)` that are land.
+- World map frame: `WORLD_SCALE = 4`, `WORLD_NORTH = 84`, `WORLD_SOUTH = -60`,
+  `WORLD_WIDTH = 1440`, `WORLD_HEIGHT = 576`.
+  `project(lat, lon) -> (x, y)` = `((lon + 180) * WORLD_SCALE, (WORLD_NORTH - lat) * WORLD_SCALE)`
+  as floats (equirectangular; no clamping).
+- `land_path() -> str`: the path line of `land_110m.txt` (loaded once).
 
 ### `farescout.report`
 `render(results: dict, history: Sequence[dict] = ()) -> str` — one self-contained HTML document
@@ -242,8 +246,10 @@ Test hooks (`data-fs` attributes; markup is otherwise free):
 - `data-fs="verdict"`: `results["verdict"]` when it is a non-empty string; else, when rank 1 is
   confirmed: `"Book <airlines> through <seller>: <price> with bags included."` (airlines = distinct
   segment airlines in order joined by `" + "`); else `"No price confirmed yet."`.
-- `svg data-fs="map"`: land dots for the bounding box of every airport of the top-3 proposals
-  (padded, equirectangular); `[data-fs="airport"][data-iata=X]` per airport; one
+- `svg data-fs="map"`: the whole world, flat — `viewBox="0 0 1440 576"`, one `path
+  data-fs="land"` with `d` = `geo.land_path()` drawn as a flat fill (no stroke, no dot grid);
+  every airport and route point placed with `geo.project`. `[data-fs="airport"][data-iata=X]`
+  per airport (a `circle` at the projected point); one
   `path[data-route=N]` per top-3 card N through its airports in order (unknown airports skipped);
   the rank-1 route starts selected (`class` contains `is-on`). Selecting a card (opening it, or a
   `[data-fs="chip"][data-route=N]` button) selects route N.
