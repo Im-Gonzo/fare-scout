@@ -253,6 +253,10 @@ Test hooks (`data-fs` attributes; markup is otherwise free):
   `path[data-route=N]` per top-3 card N through its airports in order (unknown airports skipped);
   the rank-1 route starts selected (`class` contains `is-on`). Selecting a card (opening it, or a
   `[data-fs="chip"][data-route=N]` button) selects route N.
+- Focus follows the selection: exactly one card carries class `is-selected` (rank 1 at load;
+  then the card whose route is selected — chip click or opening that card). Only the selected card
+  gets the orange treatment (signal border, signal-tint background, rank in signal colour); every
+  other card, the cheapest included, uses the neutral card style. No `fs-card--winner` class.
 - `article data-fs="card"` for the first 3 proposals, with `data-rank`, `data-state`
   (`price_state`), containing:
   - `data-fs="price"`: confirmed → `"€563"`; otherwise `"€580+"`. Symbols: EUR €, USD $, GBP £;

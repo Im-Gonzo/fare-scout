@@ -138,6 +138,18 @@ class CardsTest(unittest.TestCase):
 
         self.assertEqual([b.text() for b in self.cards(data)[1].fs("badge")], ["Self-transfer"])
 
+    def test_rank_one_starts_selected_and_no_card_is_permanently_orange(self):
+        classes = [c.attrs.get("class", "").split() for c in self.cards()]
+
+        self.assertEqual(["is-selected" in c for c in classes], [True, False, False])
+        self.assertFalse([c for c in classes if "fs-card--winner" in c])
+
+    def test_selected_card_style_and_script_move_the_focus(self):
+        html = render(RESULTS)
+
+        self.assertIn(".fs-card.is-selected", html)
+        self.assertIn("is-selected", html[html.rindex("<script>"):])
+
     def test_only_the_first_card_starts_open(self):
         opened = ["open" in c.find("details").attrs for c in self.cards()]
 
